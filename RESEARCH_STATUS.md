@@ -11,3 +11,7 @@ The [component ablation report](research/reports/V1_COMPLETE_ABLATION_STUDY.md) 
 ## Remaining frozen V1 validation
 
 The cached sensitivity campaign and the independent benchmark campaign have separate frozen manifests and result branches. See [execution, progress and artifact retrieval](RESEARCH_HANDOFF.md). The original ablation study is reused.
+
+## Sensitivity results
+
+Audited 156 of 156 frozen-input trials. See [sensitivity results](research/reports/V1_HYPERPARAMETER_SENSITIVITY.md).
