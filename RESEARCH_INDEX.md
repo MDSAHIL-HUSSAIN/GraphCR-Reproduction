@@ -12,3 +12,8 @@
 | Character TF-IDF and MiniLM edge evidence | [Protocol and five-configuration pilot](research/text_edge_evidence/README.md) |
 
 The [artifact manifest](ARTIFACT_MANIFEST.json) maps each preserved file to a content ID, checksum, size and retrieval instructions. The [dataset manifest](DATASET_MANIFEST.json) records source URLs, prepared graph hashes and supervision.
+
+## V1 validation
+
+- [Component ablation study](research/reports/V1_COMPLETE_ABLATION_STUDY.md) and [per-configuration metrics](research/reports/V1_COMPLETE_ABLATION_STUDY.csv).
+- [Ablation methodology and exact input requirements](research/v1_validation/ablation.md).

@@ -17,3 +17,14 @@ The historical campaign authorization reused for V1 validation is at most USD 16
 Local work covers inventory, provenance verification, cached replay acceptance, tests and report aggregation. Cloud execution is intended for verified downstream validation and independent benchmark training. The 52 original incumbent and V1 jobs and their single-model comparators are already available as baseline evidence. The 39 repeated-seed bundles retain richer intermediates than the 13 development bundles. Where reconstruction is required, the original saved training rows and query ledgers are the compatibility reference. No repeat of active learning is planned for historical configurations.
 
 Google Cloud lists regional custom VM rates at https://cloud.google.com/products/compute/pricing/general-purpose. Use the prior conservative planning rate of USD 0.683025 per hour until the exact instance SKU and throughput are confirmed. At that planning rate USD 16.39 covers approximately 24 VM-hours before ancillary charges. The calendar deadline may bind earlier. Campaign duration is not yet measured.
+
+## Completed exact V1 component replays
+
+Seeds 41, 59 and 71 span 39 compatible cached inputs, 156 independently scored new partitions across A3–A6, and A0–A2 comparators. All 39 jobs completed. There were no new oracle queries. Seed 31 is missing the exact archived edge probabilities and regional state, so its 52 matched variants remain blocked. The compact report and the raw partitions are linked by checksum in the artifact registry.
+
+Reproduce the comparisons from retained inputs with:
+
+\`\`\`powershell
+& ./.venv-local/Scripts/python.exe -m research.v1_validation.run_cached_ablations --out research/v1_validation/results/ablation --slots 4
+& ./.venv-local/Scripts/python.exe -m research.v1_validation.summarize_ablations --out research/v1_validation/results/ablation
+\`\`\`
