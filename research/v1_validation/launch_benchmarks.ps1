@@ -58,6 +58,12 @@ try {
     $bootRequested = $true
     & $g compute instances start graphcr-worker $project $zone --quiet | Out-Host
     Assert-Exit 'Instance start'
+    for ($attempt = 1; $attempt -le 9; $attempt++) {
+        & $g compute ssh $target $project $zone --quiet --command 'true' 2>$null | Out-Null
+        if ($LASTEXITCODE -eq 0) { break }
+        if ($attempt -eq 9) { throw 'SSH was not ready after VM startup.' }
+        Start-Sleep -Seconds 7
+    }
     & $g compute scp $bundle tmp/v1-benchmark-inputs.tar.gz $hashFile tmp/graphcr-v1-known-hosts "sahil@graphcr-worker:/home/sahil/" $project $zone --quiet | Out-Host
     Assert-Exit 'Artifact upload'
     $bundleName = Split-Path $bundle -Leaf
