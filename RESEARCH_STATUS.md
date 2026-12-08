@@ -11,3 +11,7 @@ The [component ablation report](research/reports/V1_COMPLETE_ABLATION_STUDY.md) 
 ## Remaining frozen V1 validation
 
 The cached sensitivity campaign and the independent benchmark campaign have separate frozen manifests and result branches. See [execution, progress and artifact retrieval](RESEARCH_HANDOFF.md). The original ablation study is reused.
+
+All 156 prespecified sensitivity trials passed independent rescoring. The four setting means span 91.0402% to 91.0616% F1, with a largest individual regression of 0.4842 percentage points against frozen V1. See the [sensitivity report](research/reports/V1_HYPERPARAMETER_SENSITIVITY.md). Frozen settings remain fixed.
+
+The eight independent benchmark jobs started on the existing VM from commit bf88b075f6a8ca4d1efc179832ed9db91c73fc0f. The finalized reports publish on the results/v1-independent-benchmarks branch. Full checksummed outputs remain on the retained VM disk.
