@@ -64,11 +64,11 @@ try {
         if ($attempt -eq 9) { throw 'SSH was not ready after VM startup.' }
         Start-Sleep -Seconds 7
     }
-    & $g compute scp $bundle tmp/v1-benchmark-inputs.tar.gz $hashFile tmp/graphcr-v1-known-hosts "sahil@graphcr-worker:/home/sahil/" $project $zone --quiet | Out-Host
+    & $g compute scp $bundle tmp/v1-benchmark-inputs.tar.gz $hashFile tmp/graphcr-v1-known-hosts research/v1_validation/prepare_cloud_snapshot.sh "sahil@graphcr-worker:/home/sahil/" $project $zone --quiet | Out-Host
     Assert-Exit 'Artifact upload'
     $bundleName = Split-Path $bundle -Leaf
     $hashName = Split-Path $hashFile -Leaf
-    $prepare = 'cd /home/sahil && sed -i ''s/\r$//'' {0} graphcr-v1-known-hosts && sha256sum -c {0} && git clone --branch main {1} GraphCR-V1-Validation && cd GraphCR-V1-Validation && tar -xzf ../v1-benchmark-inputs.tar.gz && test "$(git rev-parse HEAD)" = {2} && mkdir -p /home/sahil/.ssh && cp ../graphcr-v1-known-hosts /home/sahil/.ssh/ && (test -s /home/sahil/.ssh/graphcr-v1-publish.pub || ssh-keygen -q -t ed25519 -N "" -f /home/sahil/.ssh/graphcr-v1-publish) && cat /home/sahil/.ssh/graphcr-v1-publish.pub' -f $hashName,$bundleName,$commit
+    $prepare = "bash /home/sahil/prepare_cloud_snapshot.sh $hashName $bundleName $commit"
     $prep = & $g compute ssh $target $project $zone --quiet --command $prepare
     Assert-Exit 'Cloud source and input verification'
     $pub = ($prep | Where-Object { $_ -like 'ssh-ed25519 *' } | Select-Object -Last 1)
