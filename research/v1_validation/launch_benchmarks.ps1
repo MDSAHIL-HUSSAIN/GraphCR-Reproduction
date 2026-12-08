@@ -37,7 +37,9 @@ foreach ($artifact in @($bundle, 'tmp/v1-benchmark-inputs.tar.gz')) {
 $hashFile = "tmp/v1-bench-transfer-$commit.sha256"
 $hashes = Get-Content $hashFile | Select-Object -Last 2
 $hashes | Set-Content $hashFile -Encoding utf8NoBOM
-$metainfo = Invoke-RestMethod 'https://api.github.com/meta'
+$secret = ((@('protocol=https','host=github.com','') | git credential fill 2>$null) | Where-Object { $_ -like 'password=*' }) -replace '^password=',''
+$headers = @{Authorization="Bearer $secret"; Accept='application/vnd.github+json'}
+$metainfo = Invoke-RestMethod 'https://api.github.com/meta' -Headers $headers
 $metainfo.ssh_keys | ForEach-Object { 'github.com ' + $_ } | Set-Content tmp/graphcr-v1-known-hosts -Encoding utf8NoBOM
 
 $started = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
@@ -65,8 +67,6 @@ try {
     Assert-Exit 'Cloud source and input verification'
     $pub = ($prep | Where-Object { $_ -like 'ssh-ed25519 *' } | Select-Object -Last 1)
     if (!$pub) { throw 'VM did not provide a repository-scoped public key.' }
-    $secret = ((@('protocol=https','host=github.com','') | git credential fill 2>$null) | Where-Object { $_ -like 'password=*' }) -replace '^password=',''
-    $headers = @{Authorization="Bearer $secret"; Accept='application/vnd.github+json'}
     $key = Invoke-WebRequest 'https://api.github.com/repos/MDSAHIL-HUSSAIN/GraphCR-Reproduction/keys' -Method Post -ContentType 'application/json' -Headers $headers -Body (@{title="GraphCR V1 benchmark $($commit.Substring(0,12))"; key=$pub; read_only=$false} | ConvertTo-Json) -SkipHttpErrorCheck
     if ($key.StatusCode -ne 201) { Write-Warning "GitHub deploy key creation returned $($key.StatusCode). Cloud reports will be retained on disk if synchronization fails." }
     $install = "sudo bash /home/sahil/GraphCR-V1-Validation/research/v1_validation/install_cloud.sh $commit $started $deadline $rate $budget"
