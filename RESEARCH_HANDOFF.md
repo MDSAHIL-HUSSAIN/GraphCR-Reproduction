@@ -29,3 +29,7 @@ While the VM is running, read `/home/sahil/GraphCR-V1-Validation-results/progres
 $g = Join-Path $env:LOCALAPPDATA 'Google\Cloud SDK\google-cloud-sdk\bin\gcloud.cmd'
 & $g compute scp --recurse sahil@graphcr-worker:/home/sahil/GraphCR-V1-Validation-results research/v1_validation/results/ --project=graphcr-reproduction --zone=us-central1-a
 ```
+
+## Benchmark completion and recovery
+
+The cloud audit passed all eight jobs. The cloud finalizer had already written the reports when an unset HOME variable blocked its publish and shutdown calls. The disk reports were recovered without rerunning experiments and published on main. The retrieval boot installed a service guard and a short shutdown timer. Any future authorized benchmark launch must explicitly remove the retrieval guard before admitting work.

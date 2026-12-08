@@ -29,9 +29,6 @@ if (( $(date +%s) < deadline - 25 )); then
         cat research/reports/V1_INDEPENDENT_BENCHMARK_VALIDATION.md "$out/audit/benchmark_results.md" >"$out/reports/V1_INDEPENDENT_BENCHMARK_VALIDATION.md"
         cp RESEARCH_STATUS.md "$out/reports/RESEARCH_STATUS.md"
         printf '\n## Independent benchmark results\n\nSee the [independently audited benchmark results](research/reports/V1_INDEPENDENT_BENCHMARK_VALIDATION.md).\n' >>"$out/reports/RESEARCH_STATUS.md"
-        if [[ -f "$HOME/.ssh/graphcr-v1-publish" ]]; then
-            echo "Unexpected root-scoped publishing key" >>"$out/finalization.log"
-        fi
         if [[ -f /home/sahil/.ssh/graphcr-v1-publish ]]; then
             timeout 90 sudo -u sahil env GIT_SSH_COMMAND='ssh -i /home/sahil/.ssh/graphcr-v1-publish -o IdentitiesOnly=yes -o BatchMode=yes -o UserKnownHostsFile=/home/sahil/.ssh/graphcr-v1-known-hosts -o StrictHostKeyChecking=yes' \
                 "$python" -B -m research.v1_validation.publish "$commit" results/v1-independent-benchmarks "$out/reports" --remote git@github.com:MDSAHIL-HUSSAIN/GraphCR-Reproduction.git >>"$out/finalization.log" 2>&1

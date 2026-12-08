@@ -54,3 +54,28 @@ PYTHONHASHSEED=0 "$PY" research/v1_validation/benchmark/run.py \
 ```
 
 Durable checkpoints save the trained classifier, input features, predictions, region inputs, oracle calls and original partition separately from the two refinement arms. Scores are recomputed from saved memberships by independent pair enumeration. Per-job results preserve pair errors by cluster size, precision, recall, F1, unique labels, wall time, peak resident memory and output hashes. Aggregation reports each corpus individually with paired, seed-level gains. Four seeds of a corpus remain dependent observations. A conventional signed-objective comparison, if the matched A3 diagnostic is compatible with these checkpoints, would test its ranking on exactly the same candidate banks without retraining.
+# Independent benchmark results
+
+Independently audited jobs completed: 8 of 8.
+
+| Dataset | Arm | Seeds | Mean F1 (%) | Mean paired gain (pp) | Paired gain SD (pp) | W/T/L |
+|---|---|---:|---:|---:|---:|---|
+| settlements | graphcr | 4 | 99.098301 | +0.000000 | 0.000000 | 0/4/0 |
+| settlements | single_model | 4 | 99.329629 | +0.231328 | 0.208453 | 4/0/0 |
+| settlements | robust | 4 | 99.329629 | +0.231328 | 0.208453 | 4/0/0 |
+| cora | graphcr | 4 | 19.908007 | +0.000000 | 0.000000 | 0/4/0 |
+| cora | single_model | 4 | 19.931406 | +0.023399 | 0.009460 | 4/0/0 |
+| cora | robust | 4 | 19.931406 | +0.023399 | 0.009460 | 4/0/0 |
+
+Seed repetitions share a corpus and graph. Interpret results within each corpus.
+
+Missing jobs: none.
+Invalid audit jobs: none.
+
+## Scientific interpretation
+
+All eight graph/seed jobs and 24 saved partitions passed the final disk audit. Each Settlements job used 2,000 downstream labels. Each Cora job used all 484 eligible labels. Both refinement arms made zero additional queries. Robust and single-model V1 had identical metrics for every job.
+
+Settlements improved in all four seeds, by 0.2313 percentage points on average, with mean precision rising from 99.6723% to 99.9654% and mean recall from 98.5311% to 98.7019%. Cora gained 0.0234 points and stayed near its 11.069% filtered-component recall ceiling. Settlements supports transfer to one independent four-source corpus. Cora is a single-source stress test of the shared graph boundary.
+
+The cloud finalizer produced the audit and reports before an unset HOME environment variable prevented GitHub publication and its normal shutdown. The audit was subsequently retrieved and synchronized locally. No benchmark runs were repeated for publication.

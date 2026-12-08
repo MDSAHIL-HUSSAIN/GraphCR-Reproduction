@@ -15,3 +15,5 @@ The cached sensitivity campaign and the independent benchmark campaign have sepa
 All 156 prespecified sensitivity trials passed independent rescoring. The four setting means span 91.0402% to 91.0616% F1, with a largest individual regression of 0.4842 percentage points against frozen V1. See the [sensitivity report](research/reports/V1_HYPERPARAMETER_SENSITIVITY.md). Frozen settings remain fixed.
 
 The eight independent benchmark jobs started on the existing VM from commit bf88b075f6a8ca4d1efc179832ed9db91c73fc0f. The finalized reports publish on the results/v1-independent-benchmarks branch. Full checksummed outputs remain on the retained VM disk.
+
+The independent benchmark audit is complete. All eight jobs passed. Mean robust F1 improved by +0.2313 pp on Settlements and +0.0234 pp on the Cora stress test. See the [benchmark report](research/reports/V1_INDEPENDENT_BENCHMARK_VALIDATION.md).
