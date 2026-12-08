@@ -24,7 +24,7 @@ Seeds 41, 59 and 71 span 39 compatible cached inputs, 156 independently scored n
 
 Reproduce the comparisons from retained inputs with:
 
-\`\`\`powershell
+```powershell
 & ./.venv-local/Scripts/python.exe -m research.v1_validation.run_cached_ablations --out research/v1_validation/results/ablation --slots 4
 & ./.venv-local/Scripts/python.exe -m research.v1_validation.summarize_ablations --out research/v1_validation/results/ablation
-\`\`\`
+```

@@ -73,3 +73,4 @@ kaggle.json
 /research/results/raw/*.artifacts.json
 /research/v2_verifier/development/
 /paper/
+/research/v1_validation/results/

@@ -5,7 +5,7 @@ All 39 repeated-seed graph-and-seed jobs passed archive linkage and output check
 | Arm | Mean F1 | Gain vs GraphCR (pp) | Gain vs robust V1 (pp) | Worst vs V1 (pp) | W/T/L vs V1 |
 |---|---:|---:|---:|---:|---:|
 | A0 Original GraphCR | 90.0157% | +0.0000 | -1.0385 | -4.1242 | 0/0/39 |
-| A1 Frozen robust V1 | 91.0542% | +1.0385 | +0.0000 | -0.0000 | 0/39/0 |
+| A1 Frozen robust V1 | 91.0542% | +1.0385 | +0.0000 | 0.0000 | 0/39/0 |
 | A2 Frozen single-model V1 | 91.0534% | +1.0377 | -0.0008 | -0.3845 | 17/4/18 |
 | A3 Expected pairwise agreement objective | 91.0492% | +1.0335 | -0.0050 | -0.0673 | 7/20/12 |
 | A4 Simple local partition proposals | 90.6619% | +0.6463 | -0.3922 | -4.0150 | 1/9/29 |
