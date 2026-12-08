@@ -1,0 +1,1 @@
+DS2-MusicBrainz	True	0.5	perfect	bootstrap	0.35	1000	20	1.0	0.502	['pagerank', 'closeness', 'betweenness', 'cluster_coefficient', 'normal_link_ratio', 'strong_link_ratio', 'sim', 'bridges', 'betweenness', 'complete_ratio']	16250	8538	1845	7712	0.8223056919965328	0.5254153846153846	0.6411594638230766

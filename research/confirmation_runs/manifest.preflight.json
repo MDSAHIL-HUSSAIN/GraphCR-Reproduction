@@ -1,0 +1,2749 @@
+{
+  "development": {
+    "COMPLETE_SCIENTIFIC_VALIDATION.csv": "3bf1aa7cd3493b0e3fb8a97b9c29b9470c6937d01231586b28daf4c845990cc9",
+    "COMPLETE_SCIENTIFIC_VALIDATION.json": "5ca741ae02eb917f4d142e6e0abfd7a8a83d84068bbf0557ba8c6fd474d21975",
+    "COMPLETE_SCIENTIFIC_VALIDATION.md": "49ee9fffbab50a5ca7324c046f2f27b673f340e363c9ea8b0bb6d34a08b111df"
+  },
+  "development_manifest_sha256": "b6cba57f548be4d0c42131ee86d2eb4228c1dde11dcc37006d3c6779f2fa5775",
+  "development_seed": 31,
+  "execution_environment": {
+    "BLIS_NUM_THREADS": "1",
+    "GRAPHCR_INNER_JOBS": "1",
+    "LOKY_MAX_CPU_COUNT": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "external_cache": "Local and cloud reproduction shards have no compatible trained models, edge scores and ledgers. Reuse only verified confirmation checkpoints.",
+  "frozen_config_sha256": "e6f9ae58fb2bddc8faf14017aff1c76e3f3ea9b72577e0b6aeecbe148923ce66",
+  "instrumentation": {
+    "confirmation_analysis.py": "e84820b09c706338a0679a03bf4765263043da356432572f36c17f2e324ad51e",
+    "confirmation_capture.py": "bfadb5e5c88d1844c6b763300d94e80427a22b4b1c2278b34a60436f04c61202",
+    "confirmation_scheduler.py": "589f22ccadc648985522180433fdbaab78abe7b41a37d815b61901c6ed7df56e",
+    "run_confirmation.py": "f9da4d44134c200a5a229e417d5d79d08617c27a7b3919824eb79c2a27d1ecb6"
+  },
+  "jobs": [
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "28acad5493d96ca943a6fc24c31be81480bfda1744effac5c02b112db2da3003",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.3_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.3",
+      "input_graph_checksum": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+      "iteration_budget": 20,
+      "learning_cache_key": "5382402836746aa42439c236a3197aa25d99c205f20f20532f972c0ce7ba2d91",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "a0551d8bddfa245f771c43f8a72eb056b9d033e5a3955b8c13bf0f77b99b7c2e",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.3_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.3",
+      "input_graph_checksum": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+      "iteration_budget": 20,
+      "learning_cache_key": "17af7f7a0a6cb8e1ed635a3170a545520d72bd88a8f1cc0d4edab088e2bc7ac7",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "c61b27da8d46d8b6b0c11c894f0d42677cfa2d941c78826006636645edc60fcc",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.3_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.3",
+      "input_graph_checksum": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+      "iteration_budget": 20,
+      "learning_cache_key": "6a8cd5f64fbe59efd8a561de0aaced52eef0ea4913fd7fc16628122e0fc655eb",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "13c4b629c42e4030584ce3d70091cbbe6a69ce5b3256fc6688019f2ca8831a14",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.5_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.5",
+      "input_graph_checksum": "fd9a3b883f097e900a9307cbed8ddb0eb7302619ca683f8b8427d63756e4ae19",
+      "iteration_budget": 20,
+      "learning_cache_key": "a8103c57bf5121ab590434caf5c19a66a8cab855fe7381dd6a57339f2efc6195",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "93c9d20271b816401aebede6d53ea2b903c65acfbd031134a29d721df933ef75",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.5_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.5",
+      "input_graph_checksum": "fd9a3b883f097e900a9307cbed8ddb0eb7302619ca683f8b8427d63756e4ae19",
+      "iteration_budget": 20,
+      "learning_cache_key": "297f3ad5397fbfc1e11d3e703ab76afa02ed24cf61246d9eb483550b31567669",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "c73fee3d799c89b2cbaeac30e4165915eb26446c8e11572a27c795332a675186",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.5_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.5",
+      "input_graph_checksum": "fd9a3b883f097e900a9307cbed8ddb0eb7302619ca683f8b8427d63756e4ae19",
+      "iteration_budget": 20,
+      "learning_cache_key": "4b94fb1a3beb9c53356b86a0372f4fae9fd8ebe1839a4e0b1296cb868f782c41",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "088c0f9466a08e88a4554256ad9a481c1ca1121a462dc6f1980b0aee0c034669",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.7_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.7",
+      "input_graph_checksum": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+      "iteration_budget": 20,
+      "learning_cache_key": "d59f9d0c2721d26061d8fca1b017d84efc16cf90177b25ff588b7277ee294796",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "641e514eb40ec8c6fc168d70e3c14378d76e8ccb9b2dd0e5dae5c4a769243792",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.7_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.7",
+      "input_graph_checksum": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+      "iteration_budget": 20,
+      "learning_cache_key": "6c9729cbb0188ec8e276f9fbf10ba84a2daefb03bf35a4d0f88f8f1b5945ac97",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "e90bcf66a52bf889fe38e724bfa3656790e02897481a948fb15c909c804bd46a",
+      "dataset": "dexter_c0",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c0_0.7_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.7",
+      "input_graph_checksum": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+      "iteration_budget": 20,
+      "learning_cache_key": "c247863517223993ef233d9db66e8bb1ec78d707cf1369bf873d34b3717bca25",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "b0fe49523d665afb2127c49edd198d3e3625149a084f5dae88bf90c89350c1a0",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.3_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.3",
+      "input_graph_checksum": "2bbd25982bb69cc3a10324026718bedfdd1d16d64759df7cb4da1195f335b5fb",
+      "iteration_budget": 20,
+      "learning_cache_key": "f20d5d7b9977f317383812b2d827029288d34dd6c305034357ea2c908f860497",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "fae84232327e03e6c5fddb1f86300dacc6f462e65ca121b2d3e1d11c0d979acb",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.3_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.3",
+      "input_graph_checksum": "2bbd25982bb69cc3a10324026718bedfdd1d16d64759df7cb4da1195f335b5fb",
+      "iteration_budget": 20,
+      "learning_cache_key": "5605be5f7cb99e4b29250be27feda477aa083b3a3203f90969744d6f23df76dc",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "dbbf84d78732de7f5654205d427f51cd149de5c430ba98eef21e7055096d160a",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.3_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.3",
+      "input_graph_checksum": "2bbd25982bb69cc3a10324026718bedfdd1d16d64759df7cb4da1195f335b5fb",
+      "iteration_budget": 20,
+      "learning_cache_key": "bca51a818c58a09a649043d1c3f3cb6f7f0b7deea99f86a557f5d705441d5e56",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "f06604427b52d9da937ee348531b287726d506b4758b42c1ed1feebf5738fcb7",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.5_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.5",
+      "input_graph_checksum": "97985ae92fb1560aa7cefb916910307222be444232ae00da1e3bc6e23dc0c37d",
+      "iteration_budget": 20,
+      "learning_cache_key": "c27897c5c4b5415d818d79d620758dac207b6b2a2f90f60314b61c029d9d5415",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "d63953a205c8e57ad57cae8002969cf9f4bbb7c6cdd54d6f62f9d0c7538aab28",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.5_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.5",
+      "input_graph_checksum": "97985ae92fb1560aa7cefb916910307222be444232ae00da1e3bc6e23dc0c37d",
+      "iteration_budget": 20,
+      "learning_cache_key": "7912fc9c75774e411365d0007d6c135d85a6098a58848eacfd3435f7e774b208",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "bcbd2abf14c69cfd344b159466dd0b321ea18efff41a88baa25153f48078fd1d",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.5_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.5",
+      "input_graph_checksum": "97985ae92fb1560aa7cefb916910307222be444232ae00da1e3bc6e23dc0c37d",
+      "iteration_budget": 20,
+      "learning_cache_key": "6147617f24c866d4dcfa147ad60191884fb9192eceff6d45709eccc2c6e9c396",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "12c86347de57e3f859bceb4e05f79d7e809858a8942c76829f55c605e4b6b7a7",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.7_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.7",
+      "input_graph_checksum": "2700de65637c4fd4aa0ea9cad386fb88c0460cb4b2d9d63b92954fae81f48c6c",
+      "iteration_budget": 20,
+      "learning_cache_key": "0c6b4487ae6adfaf21f426b2066283acee7e12304f734c17bb4d2ffabb502ce0",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "f8becd4bffceffa4649d37b0822a3e593678bc4a620cef013c4cde4d943493cf",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.7_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.7",
+      "input_graph_checksum": "2700de65637c4fd4aa0ea9cad386fb88c0460cb4b2d9d63b92954fae81f48c6c",
+      "iteration_budget": 20,
+      "learning_cache_key": "fd6cdb7da4288c2675efbb698e80e19a68d291e7531a3bab2da444ebb421e7cc",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "d95a3676a798733a72bc48ed0b912301250a535991d61081cc29c847ae877c2e",
+      "dataset": "dexter_c50",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c50_0.7_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.7",
+      "input_graph_checksum": "2700de65637c4fd4aa0ea9cad386fb88c0460cb4b2d9d63b92954fae81f48c6c",
+      "iteration_budget": 20,
+      "learning_cache_key": "35be36d6f4b21632a7ff655afdd1e63b5a934df74058f54b26dfd3f9993bb124",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap_comb",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "f7d898b1d19b3b91ea34ce917021a5a52d86f0f446e3c285a0594c7338f19074",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.3_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.3",
+      "input_graph_checksum": "a133290d87ff6678b491fa3bc08d8701f177c2c365230bf31ca37dca9f68259f",
+      "iteration_budget": 20,
+      "learning_cache_key": "30cdb5ce882b322fe438b259df43965621dde2274b87901bf3a214cba4af0530",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "d2e7caa5817618d48db4e9c370351294f3713162745c15110d75b33f9542c5de",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.3_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.3",
+      "input_graph_checksum": "a133290d87ff6678b491fa3bc08d8701f177c2c365230bf31ca37dca9f68259f",
+      "iteration_budget": 20,
+      "learning_cache_key": "df3fca18e59d7f67373d57ba3bad123c26bc050f60d886d1f34604798c2f264c",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "93cf554de2c4e3882ab1af55430edd4f07039ff0a3d4e707c20f8093a2d11c4a",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.3_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.3",
+      "input_graph_checksum": "a133290d87ff6678b491fa3bc08d8701f177c2c365230bf31ca37dca9f68259f",
+      "iteration_budget": 20,
+      "learning_cache_key": "b5f4d9d9d7bb9dfcdc27b412876d23cbc2b9b6f92f9e61287cd50cfd71cf77a3",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.3
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "190c05b5cd8412a455d0ccde16856d0bd988313d9dafe41e90a30e9d2cf32456",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.5_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.5",
+      "input_graph_checksum": "eb9bf99fade91c2561e9a9cae038d07dc624986ca9f38b6a5c79e031ddbbd2b9",
+      "iteration_budget": 20,
+      "learning_cache_key": "26929bcbbe1f2d61f725d0c9ee61030e95fb8263bf1e52cddb56954f44387746",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "0619535747f96168c1c6e7796be55357312000ed60960f5dfeb517e3983f348f",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.5_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.5",
+      "input_graph_checksum": "eb9bf99fade91c2561e9a9cae038d07dc624986ca9f38b6a5c79e031ddbbd2b9",
+      "iteration_budget": 20,
+      "learning_cache_key": "023ac7d1f727ff0930411ec16b72e635993801d437ced1a5010b0a98b9bcd975",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "3224763df45854a7967a5541677a72e305d508dfffcc4ad255fc4dd04682ab3a",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.5_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.5",
+      "input_graph_checksum": "eb9bf99fade91c2561e9a9cae038d07dc624986ca9f38b6a5c79e031ddbbd2b9",
+      "iteration_budget": 20,
+      "learning_cache_key": "00daf2138601592f8a3e3730719c19ecff1a837a63e58c5c08f93565b91a21ea",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.5
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "c0932772c551ef1290d79f6e80f0f16d4a4fd54c74739323189f3f194eba952e",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.7_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.7",
+      "input_graph_checksum": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+      "iteration_budget": 20,
+      "learning_cache_key": "7e5a3f6021c634c94a9f141a1925307de6ed5a82c5058489eb5bd8eb7b5b382d",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "bc14440b69ecc88ed23fdf62907d6b148c4bb672395172ecffd0b2858b421451",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.7_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.7",
+      "input_graph_checksum": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+      "iteration_budget": 20,
+      "learning_cache_key": "9dd44547b264ecdb34987698a804f325e359b842fbbf01bc023bf2958346db19",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "363bc5439cd328c51179b89747170624d4d29a35c6e933147510281d119c391a",
+      "dataset": "dexter_c100",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "dexter_c100_0.7_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.7",
+      "input_graph_checksum": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+      "iteration_budget": 20,
+      "learning_cache_key": "cde4671103064f232a44e7b09a75c51217d4f0764601d1a1782723389a4b73d6",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.7
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "fb8bdccfde42cd485694514dd9474e2804b84eb5e331a9bc8573094cd1ddde7d",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.35_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.35",
+      "input_graph_checksum": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+      "iteration_budget": 20,
+      "learning_cache_key": "515f4f42e54ce63fe0b340f7ba804331708fc8599ec3fe477cd67b435f69cedb",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.35
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "06fa975453dc8750935aae4a731c75225404df9e36b3bfecc14bcca65802d497",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.35_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.35",
+      "input_graph_checksum": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+      "iteration_budget": 20,
+      "learning_cache_key": "e0c87ef1db6d61549b413facfbba9fa7c520acbfada7ffd115c1fffd22d3eaf3",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.35
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "7cc4c458b1a2d52e83bc08254956c6618385b6bba12f3b5b71e40c7d3c6f8342",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.35_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.35",
+      "input_graph_checksum": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+      "iteration_budget": 20,
+      "learning_cache_key": "ad24c4e1960b82a95f70ba1b137a455ef8c5d0acd04bc9c87120cc43305d7d68",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.35
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "ba938976a2bf02bcb6d2a080c6c0ef72f31075a6c9e0bdfa8ab9e943d9c5956d",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.4_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.40",
+      "input_graph_checksum": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+      "iteration_budget": 20,
+      "learning_cache_key": "58ccbf047dca272206526f66c571ba8c2283980fd3dadbe86550b878e3fcbf04",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.4
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "8dc81a769b6398f45996f238a8b074bfe171b5c94f439ec45cd18ed79f86d798",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.4_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.40",
+      "input_graph_checksum": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+      "iteration_budget": 20,
+      "learning_cache_key": "dc3641554e0f4dceff48a52794def76b25d15b022a8e742577d8d7908818c15e",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.4
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "85822d2a612c7e9a736fab804158381d04a7bf44b5c7cbc0d09d789dee32cb2f",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.4_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.40",
+      "input_graph_checksum": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+      "iteration_budget": 20,
+      "learning_cache_key": "0df5bee49a90cc7e383d148b9a24915c22fa0932be3387bd8193c5ab746047ce",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.4
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "95ba0f0f5ef80d11c14e20b66e8440088a275dd60ad6667060a199613bad3b19",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.45_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.45",
+      "input_graph_checksum": "462d5e267123a396b0d0484375469aa1a67ca95e5ac72630a5793b82f5c787fd",
+      "iteration_budget": 20,
+      "learning_cache_key": "e25694520bf105f8566c2030482907a03adc6491d2dfedd50227cf47070999eb",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.45
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "bfc94a1f30259830e821727d3444bbfc16bd4d369e8d086e4d3295ea90f9c107",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.45_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.45",
+      "input_graph_checksum": "462d5e267123a396b0d0484375469aa1a67ca95e5ac72630a5793b82f5c787fd",
+      "iteration_budget": 20,
+      "learning_cache_key": "28625ea164720974f035ce5d40cdd9281d7d84c3eec6214dc1a98e2c96f910dc",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.45
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "ac836be71b8ca300e29e26eeb25d7ac45e55a6a560213e0a6e1ea0012268980d",
+      "dataset": "musicbrainz",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "musicbrainz_0.45_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.45",
+      "input_graph_checksum": "462d5e267123a396b0d0484375469aa1a67ca95e5ac72630a5793b82f5c787fd",
+      "iteration_budget": 20,
+      "learning_cache_key": "41e0797f88c6791bd4b58f2f301b86ccfb00e59dfa0c250a0cd5eafb93e28b78",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": 0.45
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 41,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "e9dab3fe85046b064c8454924222350f65aef50469eeaf174dc9918e5f8c4f18",
+      "dataset": "wdc",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "wdc_-1_41",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-WDC/threshold_-1",
+      "input_graph_checksum": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+      "iteration_budget": 20,
+      "learning_cache_key": "ecddcb905f27b34cea6362bc3a55d820b8d9e7c67b3ab77152dd46012fb3a045",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": -1
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 59,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "8c5363edc99029ef6f79aaa18e6c65b5fb150c52e207f9147d6acd9a151c97a4",
+      "dataset": "wdc",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "wdc_-1_59",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-WDC/threshold_-1",
+      "input_graph_checksum": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+      "iteration_budget": 20,
+      "learning_cache_key": "e240ad3b7385242a9f29a5522f3dddd45a4eb26c81f5240820e568f7c134cad5",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": -1
+    },
+    {
+      "bootstrap_classifier_count": 100,
+      "code": {
+        "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+        "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+        "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+        "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+        "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+      },
+      "config": {
+        "draws": 96,
+        "exact_limit": 5,
+        "labeling_budget": 2000,
+        "minimum_gain": 1e-06,
+        "models": [
+          {
+            "center": 0.48,
+            "size_penalty": 0.04,
+            "strength": 0.85
+          },
+          {
+            "center": 0.5,
+            "size_penalty": 0.08,
+            "strength": 1.0
+          },
+          {
+            "center": 0.52,
+            "size_penalty": 0.12,
+            "strength": 1.15
+          }
+        ],
+        "restarts": 3,
+        "seed": 71,
+        "sweeps": 2,
+        "version": "0.1.0-development"
+      },
+      "config_hash": "3c7a50d46b04ac33aa920defa90b8543ac915fc9bfdf983b09ad3db00ce2bcb3",
+      "dataset": "wdc",
+      "edge_features": [
+        "bridges",
+        "betweenness",
+        "complete_ratio"
+      ],
+      "evaluation": "paired_confirmation",
+      "feature_combination": "f01",
+      "graph_features": [
+        "pagerank",
+        "closeness",
+        "betweenness",
+        "cluster_coefficient"
+      ],
+      "id": "wdc_-1_71",
+      "initial_training_size": 20,
+      "input_graph": "data/graphs/DS-WDC/threshold_-1",
+      "input_graph_checksum": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+      "iteration_budget": 20,
+      "learning_cache_key": "f8a8030744c15d93ed56356408fdf88f4774ea079035ac66ec08b32dad9db763",
+      "noise_ratio": 0.0,
+      "oracle_type": "perfect",
+      "selection_strategy": "bootstrap",
+      "software": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "python": "3.10.11",
+        "scikit-learn": "1.1.2",
+        "scipy": "1.9.3"
+      },
+      "threshold": -1
+    }
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "primary": "robust minus paired GraphCR",
+  "schema": 1,
+  "secondary": "single minus paired GraphCR and robust minus single",
+  "seeds": [
+    41,
+    59,
+    71
+  ],
+  "software": {
+    "PyYAML": "6.0.1",
+    "joblib": "1.2.0",
+    "matplotlib": "3.6.2",
+    "pandas": "1.5.0",
+    "threadpoolctl": "3.1.0"
+  },
+  "source": {
+    "graphcr_incumbent.py": "eeaf6df15518a8b168088b1939f88a132252e94e1847bdd291de2a2748a67eaa",
+    "partition_refinement.py": "bd820b75f9b7ac22ce5059bdda9533ca0b4363b347b2c7240f22ab8502fb00f1",
+    "run_experiments.py": "33b4cf4e0dc22f4e265c7820bf457e987a5f6db3879293f42bb104164ea7b17e",
+    "run_partition_refinement.py": "e7eccc8a367951e58a924f27f110837a9bc168fdaeb0c72b110e195555df430d",
+    "vendor": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9"
+  },
+  "wdc_provenance": {
+    "fixed_graph_gold_conditioned_population": true,
+    "trace_sha256": "2f6f0652cb319483343b68e833d1a97fe8db8fb72bfcb6515fcb1552dc12f04d",
+    "upstream_supervised_pairs": 1000,
+    "upstream_task_sha256": "b9f4f67f65cc502d7bcdf218e4714e7c172cd30f57a4b7c051bf176bd01e939b"
+  }
+}

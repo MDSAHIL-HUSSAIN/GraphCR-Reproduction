@@ -1,0 +1,24 @@
+{
+  "version": "2.2.0-development",
+  "top_k": 16,
+  "max_identifier_block": 64,
+  "max_ngram_df": 512,
+  "verifier_c": 1,
+  "minimum_per_class": 10,
+  "neighbors": 5,
+  "support_quantile": 0.95,
+  "scale_floor": 0.1,
+  "title_similarity": 0.75,
+  "context_similarity": 0.5,
+  "rare_token_weight": 0.125,
+  "local_gate": {
+    "macro_gain_pp": 0.5,
+    "product_gain_pp": 0.2,
+    "improving_product_variants": 2,
+    "worst_graph_pp": -0.5,
+    "musicbrainz_loss_pp": 0.25,
+    "harmful_exposure_pairs": 10000,
+    "harmful_exposure_precision": 0.1,
+    "oversized_cluster": 500
+  }
+}

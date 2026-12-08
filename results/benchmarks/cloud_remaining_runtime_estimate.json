@@ -1,0 +1,219 @@
+{
+  "aggregate_throughput_snapshot": {
+    "completed_experiments": 10,
+    "completed_experiments_per_hour_lower_bound": 8.035182797875303,
+    "elapsed_seconds_so_far": 4480.296329975128,
+    "note": "Three healthy stress workers continue; this snapshot does not wait for their batch report.",
+    "status": "partial_nonblocking_snapshot"
+  },
+  "authorized_24h_compute_ceiling_usd_before_credits_disk_tax": 16.388222400000004,
+  "by_dataset": {
+    "dexter_c0": {
+      "estimated_cloud_worker_hours": 45.19394699122066,
+      "estimated_elapsed_hours_at_12_dynamic_workers": 3.7661622492683886,
+      "local_serial_equivalent_hours": 38.609594639672174,
+      "measured_cloud_to_local_runtime_ratio_median": 1.170536686877902,
+      "observed_kaggle_reference_seconds": 1343.87,
+      "paper_budget_2000_seconds_range": [
+        479.36,
+        572.23
+      ],
+      "remaining_experiments": 239
+    },
+    "dexter_c100": {
+      "estimated_cloud_worker_hours": 10.582554668602016,
+      "estimated_elapsed_hours_at_12_dynamic_workers": 0.8818795557168347,
+      "local_serial_equivalent_hours": 5.2062688175174925,
+      "measured_cloud_to_local_runtime_ratio_median": 2.03265621494514,
+      "observed_kaggle_reference_seconds": 238.8,
+      "paper_budget_2000_seconds_range": [
+        111.37,
+        150.55
+      ],
+      "remaining_experiments": 228
+    },
+    "dexter_c50": {
+      "estimated_cloud_worker_hours": 9.312684024208123,
+      "estimated_elapsed_hours_at_12_dynamic_workers": 0.7760570020173434,
+      "local_serial_equivalent_hours": 5.9530056473281645,
+      "measured_cloud_to_local_runtime_ratio_median": 1.5643667377315276,
+      "observed_kaggle_reference_seconds": 126.0,
+      "paper_budget_2000_seconds_range": [
+        96.04,
+        138.75
+      ],
+      "remaining_experiments": 238
+    },
+    "musicbrainz": {
+      "estimated_cloud_worker_hours": 14.260407345957226,
+      "estimated_elapsed_hours_at_12_dynamic_workers": 1.1883672788297688,
+      "local_serial_equivalent_hours": 8.699082102775574,
+      "measured_cloud_to_local_runtime_ratio_median": 1.6393002362177072,
+      "observed_kaggle_reference_seconds": 136.2,
+      "paper_budget_2000_seconds_range": [
+        48.17,
+        89.16
+      ],
+      "remaining_experiments": 238
+    }
+  },
+  "cloud_timing_observations": 22,
+  "combined_local_and_kaggle": {
+    "estimate": "Cloud-only for pending canonical work because Kaggle currently owns no pending IDs.",
+    "pending_kaggle_assignments": 0
+  },
+  "estimated_completion_utc_epoch": 1796654897.7202032,
+  "estimated_followup_hours": 0.08568055555555555,
+  "estimated_remaining_cloud_hours": 6.698146641387891,
+  "estimated_remaining_cost_usd_before_credits_disk_tax": 4.573779867786575,
+  "estimated_remaining_graphcr_hours": 6.612466085832335,
+  "followup_scope": {
+    "baseline_runtime_basis": "Measured WDC 0.49 s and paper upper bound <1.3 s per run; 12 dynamic workers.",
+    "e01_validations": "already materialized",
+    "postprocessing_allowance_seconds": 300,
+    "remaining_official_louvain_experiments": 78
+  },
+  "limitations": [
+    "Runtime still varies by feature combination and selection strategy beyond labeling-budget scaling.",
+    "The estimate is recalibrated from a deliberately expensive mixed benchmark and is therefore not optimistic.",
+    "Billing credits and taxes are not available reliably through the gcloud CLI and are not subtracted."
+  ],
+  "method": "Configuration-specific local reference runtime scaled by labeling budget and the measured median cloud/local runtime ratio for each dataset, summed as worker-hours and divided across 12 dynamically scheduled single-thread workers.",
+  "observations": [
+    {
+      "cloud_to_local_runtime_ratio": 1.5098624691223146,
+      "dataset": "dexter_c100",
+      "elapsed_seconds": 82.62394046783447,
+      "experiment_id": "cfg-01e2528d2a7a730d"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.9913862038614243,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 396.5498721599579,
+      "experiment_id": "cfg-018b04878f1fc94c"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.8064040073593208,
+      "dataset": "musicbrainz",
+      "elapsed_seconds": 158.90619206428528,
+      "experiment_id": "cfg-03d34ae1b1b8f885"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.5643667377315276,
+      "dataset": "dexter_c50",
+      "elapsed_seconds": 93.77807688713074,
+      "experiment_id": "cfg-01395eeebc3e7021"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.5878702065816213,
+      "dataset": "wdc",
+      "elapsed_seconds": 54.70433163642883,
+      "experiment_id": "cfg-0244687e70d6b626"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 0.724849815661592,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 577.3648550510406,
+      "experiment_id": "cfg-06a2894db79f958e"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.2532918117625211,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 499.14246344566345,
+      "experiment_id": "cfg-08eb05fb47729246"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 3.112100901233302,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 1239.4413621425629,
+      "experiment_id": "cfg-04b505d472dfe1fc"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.6393002362177072,
+      "dataset": "musicbrainz",
+      "elapsed_seconds": 288.41273283958435,
+      "experiment_id": "cfg-02591033ea151cb9"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 0.9389342906866274,
+      "dataset": "musicbrainz",
+      "elapsed_seconds": 165.19280529022217,
+      "experiment_id": "cfg-026fc20769fb7988"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.4376058954151396,
+      "dataset": "dexter_c50",
+      "elapsed_seconds": 172.35845398902893,
+      "experiment_id": "cfg-041cf0f89138e1e6"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 2.03265621494514,
+      "dataset": "dexter_c100",
+      "elapsed_seconds": 222.46538281440735,
+      "experiment_id": "cfg-0bd881e6baad1454"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.9114951430164648,
+      "dataset": "dexter_c50",
+      "elapsed_seconds": 229.17431592941284,
+      "experiment_id": "cfg-02dada60f5c69fd2"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.0164822220993222,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 809.6589088439941,
+      "experiment_id": "cfg-09411ad9a78a56a6"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 2.6904598848710557,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 1607.2746531963348,
+      "experiment_id": "cfg-00965758fd999462"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.0877815619932827,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 649.8382461071014,
+      "experiment_id": "cfg-11cfb24ce96a4753"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 0.7270235260618721,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 579.0962812900543,
+      "experiment_id": "cfg-08fb2eee1437b67f"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 4.985547023815123,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 3971.139362335205,
+      "experiment_id": "cfg-0398b62031a5b557"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 1.5027335647593894,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 598.4864230155945,
+      "experiment_id": "cfg-0e3a032584f107e2"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 2.037951206410222,
+      "dataset": "dexter_c100",
+      "elapsed_seconds": 223.04489660263062,
+      "experiment_id": "cfg-09b8ebfa9a1c088e"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 0.33237267403557347,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 264.744912147522,
+      "experiment_id": "cfg-09f894581d9b5f16"
+    },
+    {
+      "cloud_to_local_runtime_ratio": 0.4410153487837075,
+      "dataset": "dexter_c0",
+      "elapsed_seconds": 263.46157240867615,
+      "experiment_id": "cfg-06fcc30d66ff8075"
+    }
+  ],
+  "on_demand_hourly_compute_usd": 0.6828426000000001,
+  "pricing_basis": "Google Cloud us-central1 E2 custom on-demand list rates: $0.03319155/vCPU-hour and $0.004446/GiB-hour.",
+  "remaining_cloud_experiments": 943
+}

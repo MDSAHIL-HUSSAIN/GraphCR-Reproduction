@@ -1,0 +1,12 @@
+{
+  "files": {
+    "classifier.joblib": "b51545d6d5e25b388e128295b40e5502248016dd49857fa289a776af2d8e5bd7",
+    "incumbent.json.gz": "42ff931451ccb81a139cc28632125ae03fbd36b52044b88f03cf6c460ca34fb9",
+    "learning.json": "e9a0300c4f51680d821d7b344cacf4ab953892332991afd81c143a62b1d31796",
+    "oracle.json.gz": "6a12e63fa74edd4beb5d084a657ee39545b1a59477d75a68d55001a72f69e06a",
+    "query_trace.json.gz": "c566e092db2591a165d557b0a4df899cb52efdd988487e63a9afe8b817147e4b",
+    "region_inputs.joblib": "b721262fa9d71e436e84457b015bf263d555e02655acdf12968da21018beb525",
+    "training.jsonl.gz": "fd0bdeb41527e4cf9f62dfe8401a5ee811527d464b98e732a946cec59902b0a4"
+  },
+  "key": "d8b2b67335dcb4f3e280c00a8ab2eefc7d3f9cc96439c3f798f7a2fc2d6bb73a"
+}

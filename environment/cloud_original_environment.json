@@ -1,0 +1,18 @@
+{
+  "python": "3.10.11 (main, May  7 2023, 19:26:31) [Clang 16.0.3 ]",
+  "executable": "/home/sahil/GraphCR-Reproduction/.venv-cloud/bin/python",
+  "platform": "Linux-7.0.0-1021-gcp-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 12,
+  "numpy": "1.23.3",
+  "pandas": "1.5.0",
+  "scipy": "1.9.3",
+  "scikit_learn": "1.1.2",
+  "networkx": "2.8.7",
+  "paper_reference": {
+    "scikit_learn": "1.1.2",
+    "networkx": "2.8.2",
+    "cpu": "AMD Ryzen 7 PRO 7840U, 8 cores",
+    "ram_gb": 32
+  }
+}

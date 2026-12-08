@@ -1,0 +1,77 @@
+{
+  "arm": "minilm",
+  "dataset": "musicbrainz",
+  "edge_count": 12012,
+  "embedding": {
+    "artifact_sha256": "f96f2c21f0462bf21103a178444c60085ebce03f8920bf1219940abe8c12b425",
+    "key": "3d08f09debb1913a40a1966bec966d659b3222bcf86d7eb6518be8fe6f0ad754",
+    "original_seconds": 65.84952980000526
+  },
+  "evidence_seconds": 66.04092229995877,
+  "feature_count": 11,
+  "feature_sha256": "00ce77f09b9ecd623960954e30467105fce3c299e6d03e2da8de9e25613d71cc",
+  "fit_seconds": 0.03999880002811551,
+  "fitted_rows": 2000,
+  "historical": {
+    "graphcr": {
+      "f1": 0.8072190319934373,
+      "fn": 4934,
+      "fp": 471,
+      "precision": 0.9600407228302367,
+      "recall": 0.6963692307692307,
+      "tp": 11316
+    },
+    "robust": {
+      "f1": 0.8217590092522591,
+      "fn": 4837,
+      "fp": 114,
+      "precision": 0.9901101761082676,
+      "recall": 0.7023384615384616,
+      "tp": 11413
+    }
+  },
+  "id": "musicbrainz_0.45_31",
+  "identity": "392167acd3c102692cddfc12d20580ed0626830cce680fd6ae02c86eaced086a",
+  "input_graph_sha256": "462d5e267123a396b0d0484375469aa1a67ca95e5ac72630a5793b82f5c787fd",
+  "metrics": {
+    "graphcr": {
+      "f1": 0.8152118797537125,
+      "fn": 4996,
+      "fp": 106,
+      "precision": 0.990669014084507,
+      "recall": 0.6925538461538462,
+      "tp": 11254
+    },
+    "robust": {
+      "f1": 0.8211326216754116,
+      "fn": 4904,
+      "fp": 39,
+      "precision": 0.9965744400527009,
+      "recall": 0.6982153846153846,
+      "tp": 11346
+    }
+  },
+  "new_queries": 0,
+  "oracle_labels": 2000,
+  "oracle_sha256": "bff8e889b160d072fa9d5f2646b51c42f1394bc69c2ddd965fff75ddf9e18ef4",
+  "params": {
+    "bootstrap": true,
+    "max_depth": 10,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 18,
+    "n_estimators": 20,
+    "n_jobs": 1,
+    "random_state": 31
+  },
+  "params_source": "research/refinement_runs/parallel_stage/logs/musicbrainz_0.45_31.log",
+  "prepared_seconds": 4.605058399960399,
+  "records": 19375,
+  "records_with_text": 19375,
+  "repair_seconds": 1.5202162999194115,
+  "seed": 31,
+  "threshold": 0.45,
+  "training_rows_sha256": "6a9333439e9836d5bd31d192f089e5e39d987af0bf4dc74bd11ac630d046c958",
+  "training_source": "verified classifier-campaign receipt (4c0e234c3f30ecd3f81d67fc6c076c70f5f17d263348862e3a582344fb246dd4)",
+  "unique_texts": 19368
+}

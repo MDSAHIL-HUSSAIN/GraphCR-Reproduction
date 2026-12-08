@@ -1,0 +1,653 @@
+{
+  "archived_sha256": "ef78088a777168dbf2aca322f3941f76eee7df6b65d6ae7d319407f5d080131c",
+  "bank_artifact_sha256": "33fa415b8b959b821a5750256fb70ab82a54d732d0080977453c2d1ea50521ea",
+  "graph": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+  "incumbent": {
+    "f1": 0.9086600459120402,
+    "fn": 56041,
+    "fp": 6786,
+    "precision": 0.9787466605698251,
+    "recall": 0.8479402842521694,
+    "tp": 312505
+  },
+  "job": "dexter_c0_0.7_31",
+  "legacy_curve": [
+    {
+      "accepted": 0,
+      "budget": 25,
+      "maximum_join_exposure": 0,
+      "metrics": {
+        "f1": 0.9086600459120402,
+        "fn": 56041,
+        "fp": 6786,
+        "precision": 0.9787466605698251,
+        "recall": 0.8479402842521694,
+        "tp": 312505
+      },
+      "new_false_pairs": 0,
+      "outcomes": {
+        "join_query_limit": 29,
+        "queried_nonmatch": 25,
+        "total_query_limit": 417
+      },
+      "pairs_per_label": 0.0,
+      "queries": 25,
+      "true_pairs_recovered": 0
+    },
+    {
+      "accepted": 7,
+      "budget": 50,
+      "maximum_join_exposure": 7,
+      "metrics": {
+        "f1": 0.9087044696270343,
+        "fn": 56013,
+        "fp": 6786,
+        "precision": 0.9787485242030697,
+        "recall": 0.8480162584860506,
+        "tp": 312533
+      },
+      "new_false_pairs": 0,
+      "outcomes": {
+        "accepted": 7,
+        "join_query_limit": 29,
+        "queried_nonmatch": 43,
+        "total_query_limit": 373
+      },
+      "pairs_per_label": 0.56,
+      "queries": 50,
+      "true_pairs_recovered": 28
+    },
+    {
+      "accepted": 18,
+      "budget": 100,
+      "maximum_join_exposure": 52,
+      "metrics": {
+        "f1": 0.9088567520542589,
+        "fn": 55917,
+        "fp": 6786,
+        "precision": 0.978754911322261,
+        "recall": 0.8482767415736434,
+        "tp": 312629
+      },
+      "new_false_pairs": 0,
+      "outcomes": {
+        "accepted": 18,
+        "join_query_limit": 29,
+        "queried_nonmatch": 52,
+        "total_query_limit": 334
+      },
+      "pairs_per_label": 1.24,
+      "queries": 100,
+      "true_pairs_recovered": 124
+    },
+    {
+      "accepted": 29,
+      "budget": 150,
+      "maximum_join_exposure": 52,
+      "metrics": {
+        "f1": 0.9090074063738998,
+        "fn": 55822,
+        "fp": 6786,
+        "precision": 0.978761228130575,
+        "recall": 0.8485345112957405,
+        "tp": 312724
+      },
+      "new_false_pairs": 0,
+      "outcomes": {
+        "accepted": 29,
+        "join_query_limit": 29,
+        "known_nonmatch": 1,
+        "queried_nonmatch": 58,
+        "total_query_limit": 308
+      },
+      "pairs_per_label": 1.46,
+      "queries": 150,
+      "true_pairs_recovered": 219
+    },
+    {
+      "accepted": 34,
+      "budget": 200,
+      "maximum_join_exposure": 52,
+      "metrics": {
+        "f1": 0.9090961936428953,
+        "fn": 55766,
+        "fp": 6786,
+        "precision": 0.9787649499633878,
+        "recall": 0.8486864597635031,
+        "tp": 312780
+      },
+      "new_false_pairs": 0,
+      "outcomes": {
+        "accepted": 34,
+        "join_query_limit": 29,
+        "known_nonmatch": 1,
+        "queried_nonmatch": 66,
+        "total_query_limit": 294
+      },
+      "pairs_per_label": 1.375,
+      "queries": 200,
+      "true_pairs_recovered": 275
+    }
+  ],
+  "preparation": {
+    "total_seconds": 44.61416779994033,
+    "vector_seconds": 38.27578580006957
+  },
+  "row_provenance": "record-level masks: 1 text, 2 identifier, 4 raw, 8 profile",
+  "rows": [
+    {
+      "all_false_joins_across_raw": 0,
+      "all_false_joins_within_raw": 188,
+      "arbitrary_connected_f1_ceiling_pp": 1.115150562205347,
+      "arbitrary_connected_pair_ceiling": 7101,
+      "bank": "A",
+      "budget_curve": [
+        {
+          "accepted": 2,
+          "budget": 25,
+          "maximum_join_exposure": 56,
+          "metrics": {
+            "f1": 0.9087615805181268,
+            "fn": 55977,
+            "fp": 6786,
+            "precision": 0.9787509198227677,
+            "recall": 0.8481139396438979,
+            "tp": 312569
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 1716,
+          "outcomes": {
+            "accepted": 2,
+            "join_query_limit": 29,
+            "queried_nonmatch": 3,
+            "total_query_limit": 437
+          },
+          "pairs_per_label": 2.56,
+          "queries": 25,
+          "true_pairs_recovered": 64
+        },
+        {
+          "accepted": 3,
+          "budget": 50,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9089027456794431,
+            "fn": 55888,
+            "fp": 6786,
+            "precision": 0.9787568400095166,
+            "recall": 0.8483554291730204,
+            "tp": 312658
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 2651,
+          "outcomes": {
+            "accepted": 3,
+            "join_query_limit": 29,
+            "queried_nonmatch": 3,
+            "total_query_limit": 433
+          },
+          "pairs_per_label": 3.06,
+          "queries": 50,
+          "true_pairs_recovered": 153
+        },
+        {
+          "accepted": 7,
+          "budget": 100,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9091928919036347,
+            "fn": 55705,
+            "fp": 6786,
+            "precision": 0.9787690026186774,
+            "recall": 0.8488519750587443,
+            "tp": 312841
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 3368,
+          "outcomes": {
+            "accepted": 7,
+            "join_query_limit": 29,
+            "queried_nonmatch": 4,
+            "total_query_limit": 428
+          },
+          "pairs_per_label": 3.36,
+          "queries": 100,
+          "true_pairs_recovered": 336
+        },
+        {
+          "accepted": 11,
+          "budget": 150,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9093814834401678,
+            "fn": 55586,
+            "fp": 6786,
+            "precision": 0.9787769041676831,
+            "recall": 0.8491748655527397,
+            "tp": 312960
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 3761,
+          "outcomes": {
+            "accepted": 11,
+            "join_query_limit": 29,
+            "queried_nonmatch": 7,
+            "total_query_limit": 416
+          },
+          "pairs_per_label": 3.033333333333333,
+          "queries": 150,
+          "true_pairs_recovered": 455
+        },
+        {
+          "accepted": 17,
+          "budget": 200,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9097141330017923,
+            "fn": 55376,
+            "fp": 6786,
+            "precision": 0.9787908337396392,
+            "recall": 0.849744672306849,
+            "tp": 313170
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 4077,
+          "outcomes": {
+            "accepted": 17,
+            "join_query_limit": 27,
+            "queried_nonmatch": 12,
+            "total_query_limit": 402
+          },
+          "pairs_per_label": 3.325,
+          "queries": 200,
+          "true_pairs_recovered": 665
+        }
+      ],
+      "candidate_fragment_joins": 471,
+      "candidate_precision": 0.7666318355973528,
+      "candidate_record_pairs": 5742,
+      "candidate_seconds": 0.0001674999948590994,
+      "channels": {
+        "4": 5742
+      },
+      "contaminated_joins": 249,
+      "correct_joins": 222,
+      "correct_joins_across_raw": 0,
+      "correct_joins_within_raw": 222,
+      "dataset": "dexter_c0",
+      "five_budget_replays_seconds": 0.43354250001721084,
+      "fn_pair_coverage": 0.078549633304188,
+      "fragment_joins_across_raw": 0,
+      "fragment_joins_within_raw": 471,
+      "implied_true_pairs_across_raw": 0,
+      "implied_true_pairs_within_raw": 6577,
+      "incremental_pure_ceiling_vs_A": 0,
+      "incremental_true_record_pairs_vs_A": 0,
+      "job": "dexter_c0_0.7_31",
+      "mixed_joins_across_raw": 0,
+      "mixed_joins_within_raw": 61,
+      "optimistic_f1_gain_pp": 0.7570849702144389,
+      "pure_connected_pair_ceiling": 4805,
+      "pure_direct_pair_mass_across_raw": 0,
+      "pure_direct_pair_mass_within_raw": 4635,
+      "ranking_seconds": 0.03723689983598888,
+      "record_pairs_across_raw": 0,
+      "record_pairs_within_raw": 5742,
+      "threshold": 0.7,
+      "true_candidate_record_pairs": 4402,
+      "true_record_pairs_across_raw": 0,
+      "true_record_pairs_within_raw": 4402,
+      "worker_peak_ram_bytes": 266911744
+    },
+    {
+      "all_false_joins_across_raw": 72936,
+      "all_false_joins_within_raw": 255,
+      "arbitrary_connected_f1_ceiling_pp": 8.221749045817106,
+      "arbitrary_connected_pair_ceiling": 56041,
+      "bank": "B",
+      "budget_curve": [
+        {
+          "accepted": 5,
+          "budget": 25,
+          "maximum_join_exposure": 56,
+          "metrics": {
+            "f1": 0.9088646822662748,
+            "fn": 55912,
+            "fp": 6786,
+            "precision": 0.9787552438795316,
+            "recall": 0.8482903084011223,
+            "tp": 312634
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 8149,
+          "outcomes": {
+            "accepted": 5,
+            "join_query_limit": 30529,
+            "known_nonmatch": 5,
+            "total_query_limit": 44069
+          },
+          "pairs_per_label": 5.16,
+          "queries": 25,
+          "true_pairs_recovered": 129
+        },
+        {
+          "accepted": 5,
+          "budget": 50,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.908966178800343,
+            "fn": 55848,
+            "fp": 6786,
+            "precision": 0.9787594996932554,
+            "recall": 0.8484639637928508,
+            "tp": 312698
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 13277,
+          "outcomes": {
+            "accepted": 5,
+            "join_query_limit": 30511,
+            "known_nonmatch": 5,
+            "queried_nonmatch": 3,
+            "total_query_limit": 44096
+          },
+          "pairs_per_label": 3.86,
+          "queries": 50,
+          "true_pairs_recovered": 193
+        },
+        {
+          "accepted": 8,
+          "budget": 100,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9092911578167341,
+            "fn": 55643,
+            "fp": 6786,
+            "precision": 0.9787731201261226,
+            "recall": 0.8490202037194814,
+            "tp": 312903
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 20092,
+          "outcomes": {
+            "accepted": 8,
+            "join_query_limit": 30464,
+            "known_nonmatch": 5,
+            "queried_nonmatch": 4,
+            "total_query_limit": 44108
+          },
+          "pairs_per_label": 3.98,
+          "queries": 100,
+          "true_pairs_recovered": 398
+        },
+        {
+          "accepted": 11,
+          "budget": 150,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9094908049700666,
+            "fn": 55517,
+            "fp": 6786,
+            "precision": 0.9787814830448853,
+            "recall": 0.8493620877719471,
+            "tp": 313029
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 23930,
+          "outcomes": {
+            "accepted": 11,
+            "join_query_limit": 30428,
+            "known_nonmatch": 6,
+            "queried_nonmatch": 8,
+            "total_query_limit": 44111
+          },
+          "pairs_per_label": 3.493333333333333,
+          "queries": 150,
+          "true_pairs_recovered": 524
+        },
+        {
+          "accepted": 14,
+          "budget": 200,
+          "maximum_join_exposure": 255,
+          "metrics": {
+            "f1": 0.9100592403298873,
+            "fn": 55158,
+            "fp": 6786,
+            "precision": 0.9788052746319189,
+            "recall": 0.8503361859849246,
+            "tp": 313388
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 26730,
+          "outcomes": {
+            "accepted": 14,
+            "join_query_limit": 30348,
+            "known_nonmatch": 7,
+            "queried_nonmatch": 13,
+            "total_query_limit": 44144
+          },
+          "pairs_per_label": 4.415,
+          "queries": 200,
+          "true_pairs_recovered": 883
+        }
+      ],
+      "candidate_fragment_joins": 74644,
+      "candidate_precision": 0.06322313564528056,
+      "candidate_record_pairs": 255571,
+      "candidate_seconds": 0.3130555001553148,
+      "channels": {
+        "1": 246768,
+        "2": 1764,
+        "3": 1297,
+        "4": 1722,
+        "5": 1047,
+        "6": 1134,
+        "7": 1839
+      },
+      "contaminated_joins": 73555,
+      "correct_joins": 1089,
+      "correct_joins_across_raw": 853,
+      "correct_joins_within_raw": 236,
+      "dataset": "dexter_c0",
+      "five_budget_replays_seconds": 7.577040300006047,
+      "fn_pair_coverage": 0.2883246194750272,
+      "fragment_joins_across_raw": 74086,
+      "fragment_joins_within_raw": 558,
+      "implied_true_pairs_across_raw": 42135,
+      "implied_true_pairs_within_raw": 6780,
+      "incremental_pure_ceiling_vs_A": 32923,
+      "incremental_true_record_pairs_vs_A": 11756,
+      "job": "dexter_c0_0.7_31",
+      "mixed_joins_across_raw": 297,
+      "mixed_joins_within_raw": 67,
+      "optimistic_f1_gain_pp": 5.674760192102779,
+      "pure_connected_pair_ceiling": 37728,
+      "pure_direct_pair_mass_across_raw": 30501,
+      "pure_direct_pair_mass_within_raw": 4758,
+      "ranking_seconds": 1.2103204000741243,
+      "record_pairs_across_raw": 248251,
+      "record_pairs_within_raw": 7320,
+      "threshold": 0.7,
+      "true_candidate_record_pairs": 16158,
+      "true_record_pairs_across_raw": 10653,
+      "true_record_pairs_within_raw": 5505,
+      "worker_peak_ram_bytes": 295473152
+    },
+    {
+      "all_false_joins_across_raw": 53822,
+      "all_false_joins_within_raw": 310,
+      "arbitrary_connected_f1_ceiling_pp": 8.221749045817106,
+      "arbitrary_connected_pair_ceiling": 56041,
+      "bank": "C",
+      "budget_curve": [
+        {
+          "accepted": 6,
+          "budget": 25,
+          "maximum_join_exposure": 56,
+          "metrics": {
+            "f1": 0.9088377190751059,
+            "fn": 55929,
+            "fp": 6786,
+            "precision": 0.9787541131423312,
+            "recall": 0.8482441811876943,
+            "tp": 312617
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 8149,
+          "outcomes": {
+            "accepted": 6,
+            "join_query_limit": 6578,
+            "total_query_limit": 49221
+          },
+          "pairs_per_label": 4.48,
+          "queries": 25,
+          "true_pairs_recovered": 112
+        },
+        {
+          "accepted": 4,
+          "budget": 50,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9090169199868616,
+            "fn": 55816,
+            "fp": 6786,
+            "precision": 0.9787616269607782,
+            "recall": 0.8485507914887152,
+            "tp": 312730
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 13277,
+          "outcomes": {
+            "accepted": 4,
+            "join_query_limit": 6575,
+            "total_query_limit": 49249
+          },
+          "pairs_per_label": 4.5,
+          "queries": 50,
+          "true_pairs_recovered": 225
+        },
+        {
+          "accepted": 6,
+          "budget": 100,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9091659449310912,
+            "fn": 55722,
+            "fp": 6786,
+            "precision": 0.97876787334564,
+            "recall": 0.8488058478453164,
+            "tp": 312824
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 20092,
+          "outcomes": {
+            "accepted": 6,
+            "join_query_limit": 6571,
+            "queried_nonmatch": 4,
+            "total_query_limit": 49217
+          },
+          "pairs_per_label": 3.19,
+          "queries": 100,
+          "true_pairs_recovered": 319
+        },
+        {
+          "accepted": 11,
+          "budget": 150,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9095224882732091,
+            "fn": 55497,
+            "fp": 6786,
+            "precision": 0.9787828098863477,
+            "recall": 0.8494163550818622,
+            "tp": 313049
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 24142,
+          "outcomes": {
+            "accepted": 11,
+            "join_query_limit": 6545,
+            "known_nonmatch": 2,
+            "queried_nonmatch": 8,
+            "total_query_limit": 49152
+          },
+          "pairs_per_label": 3.6266666666666665,
+          "queries": 150,
+          "true_pairs_recovered": 544
+        },
+        {
+          "accepted": 18,
+          "budget": 200,
+          "maximum_join_exposure": 77,
+          "metrics": {
+            "f1": 0.9098423864661196,
+            "fn": 55295,
+            "fp": 6786,
+            "precision": 0.9787962016891797,
+            "recall": 0.8499644549120056,
+            "tp": 313251
+          },
+          "new_false_pairs": 0,
+          "oracle_assisted_upper_true_pairs": 26920,
+          "outcomes": {
+            "accepted": 18,
+            "join_query_limit": 6529,
+            "known_nonmatch": 9,
+            "queried_nonmatch": 13,
+            "total_query_limit": 49031
+          },
+          "pairs_per_label": 3.73,
+          "queries": 200,
+          "true_pairs_recovered": 746
+        }
+      ],
+      "candidate_fragment_joins": 55875,
+      "candidate_precision": 0.11558841458649202,
+      "candidate_record_pairs": 63977,
+      "candidate_seconds": 3.008841099916026,
+      "channels": {
+        "10": 223,
+        "12": 156,
+        "14": 250,
+        "2": 2853,
+        "4": 2586,
+        "6": 2750,
+        "8": 55159
+      },
+      "contaminated_joins": 54518,
+      "correct_joins": 1357,
+      "correct_joins_across_raw": 1114,
+      "correct_joins_within_raw": 243,
+      "dataset": "dexter_c0",
+      "five_budget_replays_seconds": 3.7338653998449445,
+      "fn_pair_coverage": 0.13195696008279653,
+      "fragment_joins_across_raw": 55255,
+      "fragment_joins_within_raw": 620,
+      "implied_true_pairs_across_raw": 41907,
+      "implied_true_pairs_within_raw": 6793,
+      "incremental_pure_ceiling_vs_A": 32648,
+      "incremental_true_record_pairs_vs_A": 2993,
+      "job": "dexter_c0_0.7_31",
+      "mixed_joins_across_raw": 319,
+      "mixed_joins_within_raw": 67,
+      "optimistic_f1_gain_pp": 5.635532724904024,
+      "pure_connected_pair_ceiling": 37453,
+      "pure_direct_pair_mass_across_raw": 30752,
+      "pure_direct_pair_mass_within_raw": 4771,
+      "ranking_seconds": 0.3814886000473052,
+      "record_pairs_across_raw": 57334,
+      "record_pairs_within_raw": 6643,
+      "threshold": 0.7,
+      "true_candidate_record_pairs": 7395,
+      "true_record_pairs_across_raw": 2291,
+      "true_record_pairs_within_raw": 5104,
+      "worker_peak_ram_bytes": 295473152
+    }
+  ],
+  "source": {
+    "retrieval.py": "ee9457d7930584883b5fff85453e02ecec5815fb63fccca3fc33416d9086c269",
+    "study.py": "fdc702cafa24e7ba2d2ffa00c759176333b93f1568d485cebcef1c72efc0c5b9"
+  },
+  "worker_peak_ram_bytes": 295473152,
+  "worker_seconds": 66.81764830020256
+}

@@ -1,0 +1,26 @@
+[Unit]
+Description=GraphCR canonical cloud experiment campaign
+After=network-online.target
+Wants=network-online.target
+OnSuccess=graphcr-paper-followup.service
+
+[Service]
+Type=simple
+User=sahil
+WorkingDirectory=/home/sahil/GraphCR-Reproduction
+Environment=OMP_NUM_THREADS=1
+Environment=MKL_NUM_THREADS=1
+Environment=OPENBLAS_NUM_THREADS=1
+Environment=NUMEXPR_NUM_THREADS=1
+Environment=GRAPHCR_INNER_JOBS=1
+Environment=GRAPHCR_COSINE_BLOCK_ROWS=4096
+Environment=PYTHONHASHSEED=0
+ExecStart=/home/sahil/GraphCR-Reproduction/.venv-cloud/bin/python scripts/run_local_campaign.py --workers 12 --max-c0-workers 12 --prioritize-c0 --reserve-gb 6 --assignment cloud --progress-path results/cloud/progress.json --output-dir results/cloud/shards --artifact-dir results/cloud/legacy --log-dir logs/cloud/experiments --deadline-hours 24 --drain-before-deadline-minutes 30 --max-retries 1 --resume
+Restart=no
+TimeoutStopSec=30
+KillSignal=SIGINT
+StandardOutput=append:/home/sahil/GraphCR-Reproduction/logs/cloud/scheduler.out.log
+StandardError=append:/home/sahil/GraphCR-Reproduction/logs/cloud/scheduler.err.log
+
+[Install]
+WantedBy=multi-user.target

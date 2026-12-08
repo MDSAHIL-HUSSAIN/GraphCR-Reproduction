@@ -1,0 +1,49 @@
+{
+  "scope": "Frozen V1 benchmark inputs",
+  "upstream": {
+    "url": "https://github.com/vicolinho/graphCR",
+    "commit": "68c0df6c774b2ff08edc9ae2491301deb00cc583",
+    "license": "No explicit license found in the pinned GraphCR tree."
+  },
+  "downstream_unique_label_cap": 2000,
+  "sources": [
+    {
+      "name": "Dexter C0, C50, C100",
+      "url": "https://www.dropbox.com/scl/fo/xtawtr2qbeckt0esu5v0h/h?rlkey=6lkz7hwsyhnqgyhg9quh7pp96&dl=0",
+      "local_archive": "data/downloads/DEXTER.zip",
+      "sha256": "3171d39bacdbc29e84ed629054c392c23ba691532a0a0e0cc7f20b92cd11ec6c",
+      "redistribution": "Terms for the benchmark archive could not be verified."
+    },
+    {
+      "name": "MusicBrainz",
+      "url": "https://github.com/vicolinho/graphCR/tree/68c0df6c774b2ff08edc9ae2491301deb00cc583/test_data/DS2-MusicBrainz",
+      "redistribution": "Terms for the packaged test graph could not be verified."
+    },
+    {
+      "name": "WDC",
+      "url": "https://data.dws.informatik.uni-mannheim.de/benchmarkmatchingtasks/almser_gen_data/benchmark_tasks.zip",
+      "local_archive": "data/downloads/benchmark_tasks.zip",
+      "sha256": "1ba98499c8e60478c11d9dca4f8bd4e8dcb3ee3e265f9d7362b23303d9c28791",
+      "redistribution": "Terms for the benchmark archive could not be verified.",
+      "upstream_labels": 1000,
+      "gold_conditioned_eligibility": true,
+      "graph_construction": "scripts/prepare_wdc.py"
+    }
+  ],
+  "prepared_graph_identity_algorithm": "Frozen V1 graph directory identity",
+  "prepared_graphs": {
+    "data/graphs/DS-C0/DS-C0/SW_0.3": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+    "data/graphs/DS-C0/DS-C0/SW_0.5": "fd9a3b883f097e900a9307cbed8ddb0eb7302619ca683f8b8427d63756e4ae19",
+    "data/graphs/DS-C0/DS-C0/SW_0.7": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+    "data/graphs/DS-C100/DS-C100/SW_0.3": "a133290d87ff6678b491fa3bc08d8701f177c2c365230bf31ca37dca9f68259f",
+    "data/graphs/DS-C100/DS-C100/SW_0.5": "eb9bf99fade91c2561e9a9cae038d07dc624986ca9f38b6a5c79e031ddbbd2b9",
+    "data/graphs/DS-C100/DS-C100/SW_0.7": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+    "data/graphs/DS-C50/DS-C50/SW_0.3": "2bbd25982bb69cc3a10324026718bedfdd1d16d64759df7cb4da1195f335b5fb",
+    "data/graphs/DS-C50/DS-C50/SW_0.5": "97985ae92fb1560aa7cefb916910307222be444232ae00da1e3bc6e23dc0c37d",
+    "data/graphs/DS-C50/DS-C50/SW_0.7": "2700de65637c4fd4aa0ea9cad386fb88c0460cb4b2d9d63b92954fae81f48c6c",
+    "data/graphs/DS-WDC/threshold_-1": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+    "data/graphs/DS2-MusicBrainz/threshold_0.35": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+    "data/graphs/DS2-MusicBrainz/threshold_0.40": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+    "data/graphs/DS2-MusicBrainz/threshold_0.45": "462d5e267123a396b0d0484375469aa1a67ca95e5ac72630a5793b82f5c787fd"
+  }
+}

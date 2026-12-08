@@ -1,0 +1,8 @@
+{
+  "lastStopTimestamp": "2026-12-07T14:47:27.548-08:00",
+  "status": "TERMINATED",
+  "bootDisk": "https://www.googleapis.com/compute/v1/projects/graphcr-reproduction/zones/us-central1-a/disks/graphcr-worker",
+  "name": "graphcr-worker",
+  "machineType": "https://www.googleapis.com/compute/v1/projects/graphcr-reproduction/zones/us-central1-a/machineTypes/e2-custom-12-65536",
+  "lastStartTimestamp": "2026-12-06T16:02:24.533-08:00"
+}

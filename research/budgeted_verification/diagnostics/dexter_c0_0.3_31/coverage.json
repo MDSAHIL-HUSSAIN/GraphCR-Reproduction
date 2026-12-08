@@ -1,0 +1,11 @@
+{
+  "candidate_connected_additional_true_pair_ceiling": 4603,
+  "candidate_fragment_pairs": 328,
+  "direct_candidate_true_pair_mass": 4136,
+  "id": "dexter_c0_0.3_31",
+  "identity": "334b6d6f34b0f32fe460acefd226df585a9314d0582c857a7def48005ff451d2",
+  "missed_across_filtered_within_raw": 4155,
+  "missed_across_raw": 40550,
+  "missed_within_filtered": 7599,
+  "raw_component_recall_ceiling": 0.8899730291469722
+}

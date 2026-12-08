@@ -1,0 +1,82 @@
+{
+  "baseline_method": "graphcr",
+  "bootstrap_classifier_count": 100,
+  "budget": 2000,
+  "canonical_hash": "09b8ebfa9a1c088ebb130e2149fe1be482573667c8e7468c8ab436fc6d550751",
+  "completed_source_experiment_ids": [],
+  "dataset": "dexter_c100",
+  "duplicate_count": 0,
+  "edge_features": [
+    "bridges",
+    "betweenness",
+    "complete_ratio"
+  ],
+  "elapsed_seconds": 223.04489660263062,
+  "execution_dependencies": [
+    "dataset_verified"
+  ],
+  "execution_environment": {
+    "GRAPHCR_COSINE_BLOCK_ROWS": "4096",
+    "GRAPHCR_INNER_JOBS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "execution_finished_utc": 1796626527.4200213,
+  "execution_hardware": {
+    "cpu": "AMD EPYC 7B12",
+    "hostname": "graphcr-worker.us-central1-a.c.graphcr-reproduction.internal",
+    "logical_cpu_count": 12,
+    "platform": "Linux-7.0.0-1021-gcp-x86_64-with-glibc2.39",
+    "python": "3.10.11 (main, May  7 2023, 19:26:31) [Clang 16.0.3 ]"
+  },
+  "execution_implementation_hash": "6a8dad8ba50dba3a3a00f3b1ba6319e16cd52df2f579e654a770df52a28886ef",
+  "execution_started_utc": 1796626304.3751247,
+  "execution_status": "completed",
+  "expected_output_artifacts": [
+    "results/raw/e07.jsonl"
+  ],
+  "experiment_id": "cfg-09b8ebfa9a1c088e",
+  "f1": 0.8856529635132904,
+  "feature_combination": "f01",
+  "feature_ids": null,
+  "fn": 2603,
+  "fp": 860,
+  "graph_features": [
+    "pagerank",
+    "closeness",
+    "betweenness",
+    "cluster_coefficient"
+  ],
+  "implementation_dataset_label": "DS-C100",
+  "implementation_hash": "b5bed73d9b4e3719e20f3099b8946fc4c34f22592b279ba1d8ac13a9079881aa",
+  "initial_training_size": 20,
+  "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.5",
+  "input_graph_checksum": "eb9bf99fade91c2561e9a9cae038d07dc624986ca9f38b6a5c79e031ddbbd2b9",
+  "iteration_budget": 20,
+  "labeling_budget": 2000,
+  "noise_ratio": 0.5,
+  "oracle": "perfect",
+  "oracle_type": "perfect",
+  "paper_targets": [
+    {
+      "group": "E07",
+      "paper_section": "5.6 / Figure 9"
+    }
+  ],
+  "precision": 0.93973793006797,
+  "recall": 0.8374547271137754,
+  "repetition": 3,
+  "runtime_profile_required": false,
+  "runtime_seconds": 221.51483784599986,
+  "seed": 59,
+  "selection_strategy": "bootstrap",
+  "source_commit": "68c0df6c774b2ff08edc9ae2491301deb00cc583",
+  "source_experiment_ids": [
+    "e07-dexter_c100-0p5-f01-bootstrap-2000-0p5-graphcr-59"
+  ],
+  "status": "pending",
+  "threshold": 0.5,
+  "tp": 13411
+}

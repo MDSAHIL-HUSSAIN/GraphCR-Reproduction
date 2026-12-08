@@ -1,0 +1,29 @@
+{
+  "completed": {
+    "e03-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-41": {
+      "configuration_hash": "6ec513dfd36d1551a6b2a0cd22d1df2b58605d1d1c3f190f60f11de8c94c3ec0",
+      "finished": 1796587732.9780438
+    },
+    "e03-dexter_c50-0p7-f01-bootstrap-1000-0p0-graphcr-41": {
+      "configuration_hash": "7e7f23f4d3f444cb9a1ba31ff97ad3323bc6e3e709d3448439fbbfac6ccf49c0",
+      "finished": 1796587816.0622196
+    },
+    "e03-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-59": {
+      "configuration_hash": "2f4cdc1cc29a5ed19fae1d6f474cade710d5077aa3ffb0c24cf8bdc6021b12a0",
+      "finished": 1796587918.8090541
+    }
+  },
+  "environment": {
+    "cpu_count": 4,
+    "networkx": "3.7",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1"
+  },
+  "failed": {},
+  "running": {}
+}

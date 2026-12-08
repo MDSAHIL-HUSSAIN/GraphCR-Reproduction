@@ -1,0 +1,73 @@
+{
+  "arm": "graph_only",
+  "dataset": "wdc",
+  "edge_count": 4718,
+  "embedding": {},
+  "evidence_seconds": 2.998858690261841e-07,
+  "feature_count": 10,
+  "feature_sha256": "34404f15d26417f3b4c24dd4d59c1a2314c57b6b53dd2152786d5a19983c62f0",
+  "fit_seconds": 0.015318100107833743,
+  "fitted_rows": 1988,
+  "historical": {
+    "graphcr": {
+      "f1": 0.97876233418284,
+      "fn": 314,
+      "fp": 11,
+      "precision": 0.9985333333333334,
+      "recall": 0.9597590670255031,
+      "tp": 7489
+    },
+    "robust": {
+      "f1": 0.9803998431987456,
+      "fn": 300,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9615532487504805,
+      "tp": 7503
+    }
+  },
+  "id": "wdc_-1_31",
+  "identity": "873fdb779aaf5c845d0deb301198ad56a615b1e5c69bbffd128bda2cee8bcf89",
+  "input_graph_sha256": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+  "metrics": {
+    "graphcr": {
+      "f1": 0.9777922926192031,
+      "fn": 318,
+      "fp": 22,
+      "precision": 0.9970694018915679,
+      "recall": 0.9592464436755094,
+      "tp": 7485
+    },
+    "robust": {
+      "f1": 0.9803998431987456,
+      "fn": 300,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9615532487504805,
+      "tp": 7503
+    }
+  },
+  "new_queries": 0,
+  "oracle_labels": 2000,
+  "oracle_sha256": "1a48b099ce22926017382b9d34162469f693cf7c6182fd2209ecc4d08fb5a821",
+  "params": {
+    "bootstrap": false,
+    "max_depth": 18,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 7,
+    "n_jobs": 1,
+    "random_state": 31
+  },
+  "params_source": "research/refinement_runs/parallel_stage/logs/wdc_-1_31.log",
+  "prepared_seconds": 2.55368490004912,
+  "records": 5534,
+  "records_with_text": 5534,
+  "repair_seconds": 0.4300539998803288,
+  "seed": 31,
+  "threshold": -1,
+  "training_rows_sha256": "210823b3af0f18a595551febfa85d3c74c141ad600e783391ce8842db507456d",
+  "training_source": "verified classifier-campaign receipt (a8829203a6555728d34f76a8f27f822239a6532c18b4d07115ab1c16b7253493)",
+  "unique_texts": 5452
+}

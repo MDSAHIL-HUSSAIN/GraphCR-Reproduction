@@ -1,0 +1,127 @@
+{
+  "baseline": {
+    "graphcr": {
+      "f1": 0.9052763325450246,
+      "fn": 57527,
+      "fp": 7560,
+      "precision": 0.9762696222914882,
+      "recall": 0.8439082231254714,
+      "tp": 311019
+    },
+    "v1": {
+      "f1": 0.9086600459120402,
+      "fn": 56041,
+      "fp": 6786,
+      "precision": 0.9787466605698251,
+      "recall": 0.8479402842521694,
+      "tp": 312505
+    }
+  },
+  "cache": {
+    "cache_seconds": 35.92195839993656,
+    "candidate_channel_counts": {
+      "1": 246768,
+      "2": 1764,
+      "3": 1297,
+      "4": 1722,
+      "5": 1047,
+      "6": 1134,
+      "7": 1839
+    },
+    "candidate_title_cosine": 0.06508664041757584,
+    "candidates": 255571,
+    "evidence_seconds": 32.0603038999252,
+    "evidence_sha256": "ef78088a777168dbf2aca322f3941f76eee7df6b65d6ae7d319407f5d080131c",
+    "fragment_candidates": 74644,
+    "identity": {
+      "config": {
+        "max_atomic_pairs": 16384,
+        "max_group_added_pairs": 100000,
+        "max_identifier_block": 64,
+        "max_ngram_df": 512,
+        "max_verified_pairs": 3000000,
+        "min_candidate_pair_precision": 0.5,
+        "min_feasible_mean_gain_pp": 0.5,
+        "min_label_class": 10,
+        "min_ledger_cv_ap_lift": 0.05,
+        "seed": 31,
+        "tau": 0.5,
+        "top_k": 16,
+        "verifier_c": 1.0
+      },
+      "frozen_artifact": "b25bb11dd5f0c335dc64263653a5071eaa0cacad61cdf79a6eb29101b3f5cbca",
+      "graph": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+      "implementation": "e9a075d9a631a014c2d951fde6f927b35ce044e9d6b480ce59154e7be8de0fe5",
+      "job": "1fe5eb0373fafb5209bd845b679c2e507935882d9b11653335b896c22683c0aa"
+    },
+    "ledger_sha256": "25e39e3421dc56b97a5fc16103490192083e9d250491fa7813c2bb2b5c24f0b5",
+    "pairs": 2999942,
+    "peak_ram_bytes": 547266560,
+    "retained_ledger_title_cosine": 0.35568752884864807,
+    "skipped_fragment_candidates": {
+      "atomic_verification_cap": 69,
+      "total_verification_cap": 19768
+    },
+    "verified_fragment_pairs": 54807,
+    "verifier": {
+      "cv_ap": 0.8151412593119549,
+      "cv_ap_lift": 0.14014125931195487,
+      "cv_brier": 0.18600681741754926,
+      "groups": 802,
+      "labels": 2000,
+      "positive": 1350
+    },
+    "verifier_software": {
+      "numpy": "1.26.4",
+      "scikit-learn": "1.3.2",
+      "scipy": "1.11.4"
+    },
+    "zero_additional_oracle_queries": true
+  },
+  "cross_scope_f1_ceiling": 0.9875921150588566,
+  "dataset": "dexter_c0",
+  "eligible_fragment_tp": 46282,
+  "eligible_implied_pairs": 1091824,
+  "eligible_pool_pair_precision": 0.04238961590879116,
+  "empirical_precision_validates_target_distribution": false,
+  "id": "dexter_c0_0.7_31",
+  "identity": {
+    "config": {
+      "max_atomic_pairs": 16384,
+      "max_group_added_pairs": 100000,
+      "max_identifier_block": 64,
+      "max_ngram_df": 512,
+      "max_verified_pairs": 3000000,
+      "min_candidate_pair_precision": 0.5,
+      "min_feasible_mean_gain_pp": 0.5,
+      "min_label_class": 10,
+      "min_ledger_cv_ap_lift": 0.05,
+      "seed": 31,
+      "tau": 0.5,
+      "top_k": 16,
+      "verifier_c": 1.0
+    },
+    "frozen_artifact": "b25bb11dd5f0c335dc64263653a5071eaa0cacad61cdf79a6eb29101b3f5cbca",
+    "graph": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+    "implementation": "e9a075d9a631a014c2d951fde6f927b35ce044e9d6b480ce59154e7be8de0fe5",
+    "job": "1fe5eb0373fafb5209bd845b679c2e507935882d9b11653335b896c22683c0aa"
+  },
+  "missed_by_scope": {
+    "discarded_scope": 6813,
+    "disconnected_raw": 46814,
+    "inside_filtered": 2414
+  },
+  "outside": 53627,
+  "peak_ram_bytes": 547266560,
+  "retrieval_recall": 0.30130344789005536,
+  "retrieved_by_scope": {
+    "discarded_scope": 5505,
+    "disconnected_raw": 10653
+  },
+  "retrieved_tp": 16158,
+  "seconds": 45.68425220018253,
+  "threshold": 0.7,
+  "true_pairs_excluded_at_gate": 2208,
+  "verified_fragment_tp": 48490,
+  "verified_gate_f1_ceiling": 0.9774627819195526
+}

@@ -1,0 +1,3356 @@
+[
+  {
+    "canonical_hash": "00965758fd99946259fbdf673da28eb9d4f748e657650019663b43a097e1e9de",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "02cb754954067c52731de588c00b75fec4ffc93a33119043cc2a70aee684594f",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "04b505d472dfe1fc823b56e9634118f26c391c6d4b0ed7f92102de58c08537c3",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "04fa3dc5897b422ce6fc4ce7029e8527debd549067f2d58d491d47ee4c584a46",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-41",
+      "e05-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr_2000-41",
+      "e07-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-41",
+      "e08-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "07fbe6d3c1c5d14f6c8d8091797d09244ca1ed80ead6eaeba0708ad86c0a738d",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "082cfc21fc4e9f15103562ca0e5612600a46068ffb7bfd722f75b19feb2be12b",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-41",
+      "e05-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr_1000-41",
+      "e07-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "09411ad9a78a56a649b2ff8a03dea35a748f17307c29d29fd4ff098b81bf26f8",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e08-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "0b01c959f9b89e2574511810672bd85e9211f5e7870b3a85c20763d7d854e025",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-59",
+      "e05-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "0b2c9ae6e176345ba69f85dbc17fdac4d45b0363cf4d34dcfc27871a93e31618",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-41",
+      "e05-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "0f5beb9d6220de2ce4fc69b6f2ca940713fa89db2d3ec6cc37cf7055db83e543",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "0fe87723fbdad72555888ed80b20f118ffcf672b306d1fc6ca8ef6144122745e",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-1500-0p0-graphcr-41",
+      "e04f6-wdc--1-f01-bootstrap-1500-0p0-graphcr-41",
+      "e05-wdc--1-f01-bootstrap-1500-0p0-graphcr_1500-41",
+      "e07-wdc--1-f01-bootstrap-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "15837f3700585ebe1d050a311f39483030f2964d1c138634dcab5fd8a2f47677",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-41",
+      "e05-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr_1500-41",
+      "e07-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "193ac64bee5bf5a9394faa10534150037b5f98cbe657458b6f866cd397ebfc69",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-41",
+      "e05-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-41",
+      "e08-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "19c2caeb235764d853998536939f23de50639f486c9133bdd42fcc44ad9f5a5e",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-1000-0p0-graphcr-59",
+      "e04f6-wdc--1-f01-bootstrap-1000-0p0-graphcr-59",
+      "e05-wdc--1-f01-bootstrap-1000-0p0-graphcr_1000-59",
+      "e07-wdc--1-f01-bootstrap-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "1a26b5e3324adc22c27d19ff7f8f2255b6742d2cccd3d270acf2cb71e1817932",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-31",
+      "e05-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr_1500-31",
+      "e07-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "1b1a153577ce66219724d3494be12737e8957573f55b34fcde649fd7f00978e3",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "1e068d54db3473e29b74da9334a2a171f4de706549d74ecb42cf76f62923ed84",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e08-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "21624850facef9c4dffe041f69204692d0f27954eaf3791a83cf1201c3a7e69e",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-31",
+      "e05-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr_1500-31",
+      "e07-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "241f4ae7d8f088156b14836a0f06dd6f38f08de70943bce7191189d5a844c359",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "25610fd420faf140f8c9cb8c14765220283cd5b000427e28b8bc6d01655155d8",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-41",
+      "e05-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "28eedef41ce678fb322de0ee547a31ceff85f5cfec5344bb18d19842fabf5847",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-59",
+      "e05-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "2a23408cb4b2651ae99a93225b8379a17146c5b95ea815e04bea4868436fefb1",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-31",
+      "e05-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-31",
+      "e08-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "2a48792930e03a0f7f1d9f29ab5229cb689e0efe28e15c337b2affc792b79662",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-41",
+      "e05-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr_1000-41",
+      "e07-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "2d313e9aacba3c413cb41061407447202969b45a9959ac5efb0e21bd31851337",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-31",
+      "e05-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c100-0p7-f01-bootstrap-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "309b172899a6855e97074b189a945af0c22cadbfd97486e1ed4712afa5b8fd1a",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-31",
+      "e05-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "31acb4323d13a1e3ae46353e5e3bc6b1af3b8b45e1d8d25031e70d1fbf1e4357",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e08-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "330916f07176eea380026d15faa3fc35866ad7dfb9e39ac416953c3ca6a82e58",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-59",
+      "e05-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "3a7f0f63dc29399772d4225f7c6cc8bac909b25a6a354555eb01f16278d0e71b",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e08-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "3de6b51874805cf1e06eb45fc88ffc0708bb03fab48ba9c3ac2c8e1293264c80",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "3fc2f0e2b84373231ad70b7879f7bc962bb0dfbe22d9080fb7a39e8ebf54ee4d",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "4074a62e7db67064f8764cfe414fb7f3557e265fefd1e8b74751bc11ce9c9bc1",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "41bc886adb92c1054987ab403f4156abb921c7af553521cf1daac9e7db20e2f3",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e08-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "46e49f5ee052bd0206cfe13a79406555a126a1ea854173e586e2d4cd7f6369c2",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-59",
+      "e05-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "494f72c229648fe6809aa755686722a82311cb4c9ee13a64bc0db2bafc088ca8",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "4dfbdb7ec2060ec7e76b94939de2ed7c1e8227bf7a3e0a28beb9fd443a45d101",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-41",
+      "e05-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr_1000-41",
+      "e07-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "4e63a2c24a921555adc69d4093520d7b5d500d314ddcca2d4376b19fba4cb566",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "4ea0a534661b9c6c2b703f5d5e2aa40b532df90d6fce5bdbcf05cde85ca6a04b",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "4f517091ca1905842d4f9ccf83b7eaa2c087b6d25b1aef5447936c7280ba1d9d",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "52df6513a6bea79cd765c5d6701a36088da5b3a83cce98e2e7d50034fcdd59aa",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "54ff52aeec0dcf8f68bf5444458919da3de5f79342b3c4c68f532172c283e77a",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e08-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "5521c5ff49e6886b2fde31934ac1b7bff864e9268fdf93957debebc0a171283a",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-31",
+      "e05-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr_2000-31",
+      "e07-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-31",
+      "e08-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "584e11d6575349b87cc4dc4692519144b7bec3be057d50890381323c6532decd",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "5ea3665dcffbe6d0836a0db95691e9c6c516e0ce72b3d96f1c8a8b8bb5141489",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-41",
+      "e05-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr_1500-41",
+      "e07-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "60b7a50083f88db4d82a39776e760ed65d4ac8bf8a9b776aa01cddc52217f2c2",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e08-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "618c54a1b7edc6de211476c4d872f3eca60e39b6d1975e0123d67106ae8fad8a",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e08-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "64a980ab2104dc3af4d222f9a3bc18c495ff703fb84d77f7265e9c795ac704fc",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-59",
+      "e05-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr_2000-59",
+      "e07-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-59",
+      "e08-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "6862280971e43ea98c73d1449d6fbdb837042536102902091f1550eda3ee02ed",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "688003b874ebddc9d0be8844ecbcbc4b56b918454a6ba9eecee9d9bcc0ee39fb",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "6ce5b8906dd86c0d5ef9d8a195f4eacd5233bbdf5422106f4c6695a54587b1c7",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "71c2ef33e3a0b6267876c692f829534bb65c4472117c55b73a4fc1088be221ef",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-59",
+      "e05-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr_1000-59",
+      "e07-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "72c7bd1d5ef4b43ace8aa2f421acca20417f2b0ef6dd1e7a11588f01c01ae314",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-41",
+      "e05-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "74cfaf5b0b6fb4f0545eb41a17966a2d673df8077af98dcb7e59d799fcb19b0e",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-31",
+      "e05-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr_2000-31",
+      "e07-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-31",
+      "e08-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "767621c30e4788078c0f339ee616fd772e23dd0ecfe572a1d1e16561798a5d3b",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-1500-0p0-graphcr-59",
+      "e04f6-wdc--1-f01-bootstrap-1500-0p0-graphcr-59",
+      "e05-wdc--1-f01-bootstrap-1500-0p0-graphcr_1500-59",
+      "e07-wdc--1-f01-bootstrap-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "7b16d6c0737832b590d006efd15b28394315d0dfe345394cd7ea13b24ac5987f",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-59",
+      "e05-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr_1500-59",
+      "e07-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "7da9d296b836c3c521a9b4fb85bc9459a7a5f1560645edbbb6c0201ed30bc1bd",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "7f2a6bd07d252f2ea46314bb25b40d3668f92686bdbd9b6d3783e99552dc213b",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "801caa9e5c0b0b4df3af440bd4eb4b4e89d1f926a3f0019da4211b9f79b43c07",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-41",
+      "e05-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr_2000-41",
+      "e07-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-41",
+      "e08-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "8028f3540766796f2030fd8c2d0057f2b20fa3662428a23359b56c2400270f35",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-2000-0p0-graphcr-41",
+      "e04f6-wdc--1-f01-bootstrap-2000-0p0-graphcr-41",
+      "e05-wdc--1-f01-bootstrap-2000-0p0-graphcr_2000-41",
+      "e07-wdc--1-f01-bootstrap-2000-0p0-graphcr-41",
+      "e08-wdc--1-f01-bootstrap-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "84737c16d88b9d7bc059db37dfa28172563010cc88246ebc53276a1f5cd87ddb",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "84f64851decd789ea5a913e38e2a2b33ee394d552a195d1048041e4d52894b43",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-2000-0p0-graphcr-59",
+      "e04f6-wdc--1-f01-bootstrap-2000-0p0-graphcr-59",
+      "e05-wdc--1-f01-bootstrap-2000-0p0-graphcr_2000-59",
+      "e07-wdc--1-f01-bootstrap-2000-0p0-graphcr-59",
+      "e08-wdc--1-f01-bootstrap-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "8b3c2ba54e6827e07a49d04f4cca310155fad7b37c1a7adfafafc10490b5323a",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "8b5c6a92bf5b9e1806457b2eefc39af017db6659cbdb60b1be9ba19b9762c8ec",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-1500-0p0-graphcr-31",
+      "e04f6-wdc--1-f01-bootstrap-1500-0p0-graphcr-31",
+      "e05-wdc--1-f01-bootstrap-1500-0p0-graphcr_1500-31",
+      "e07-wdc--1-f01-bootstrap-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "8e79529517c6e7adddc4ce1bed67ea42b878600a4640efca8470f6d3e6b4525f",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-59",
+      "e05-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr_1000-59",
+      "e07-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "90de6801d9d0e4bb89a82fb44f151e2353a046795521be2bac1026dbe804f889",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "931749c55ba57d4039cb77e3377765582581a0dbbe6ded2554f296cc15a016c7",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-59",
+      "e05-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr_1500-59",
+      "e07-musicbrainz-0p35-f01-bootstrap-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "9b697462a309b45b34a231cea2c0fc7c67d50beb24efbe5729275a27c0d111d7",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-59",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "a14799ddc24da6aeca6b0789ae787e6caeed0f91b6431d37aaa202ae205d319e",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e05-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e08-dexter_c50-0p5-f01-bootstrap_comb-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "a1562f271d039227b804abe667ff111841098bc1cd001a842dfd918ef8643c65",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-31",
+      "e05-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr_1000-31",
+      "e07-musicbrainz-0p4-f01-bootstrap-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "a2895b373c9ff42008b7522f35cf2bb37b70dfe86f70e6e63a1d25fa640c2f7b",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-41",
+      "e05-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "a684b1110a7895f1081eac3ada782bf80225c2c1babbd926c40a39785e360f7b",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-1000-0p0-graphcr-31",
+      "e04f6-wdc--1-f01-bootstrap-1000-0p0-graphcr-31",
+      "e05-wdc--1-f01-bootstrap-1000-0p0-graphcr_1000-31",
+      "e07-wdc--1-f01-bootstrap-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "a7ef7eacb70d99f76a7075df2a9dc33b771c9e02a74e133a49dadcd2e6affce0",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-41",
+      "e05-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-41",
+      "e08-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "a889ad607c815220f86b3e93b8c12abb612d87c419f1426abfd451d3b72c40bc",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-59",
+      "e05-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "aa585b8d8c807e34692e9923adcd0f11b3f07bbce759969c94bf8810ed6a9a05",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e08-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "aa9fdb8b2d60398af74c9a184683dc4aead213484f7392974d3ebf36c2a1e20c",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-31",
+      "e05-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-31",
+      "e08-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "add06e337f757c973d3b22a646a66a0a9c009f828326d8ceab1a836bbb9c27c5",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-31",
+      "e05-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "aef1324d305c235edb4009d2ca49bf7fd62fc49632aa36cbd430ce56567c4990",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "afb046fce4aa41f5deb0a01bfb9d554f43c53f6f248bc94d4bce99e8f1ca2535",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-31",
+      "e05-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr_1000-31",
+      "e07-musicbrainz-0p35-f01-bootstrap-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "b0077743c69ba0dc75f508683d28dc709bfe4fe0f66241e7fe6b55db6ce91bda",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-31",
+      "e05-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c100-0p3-f01-bootstrap-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "b66c6fc5c86d45483e9efa0d8fca9dd33e7999768e1d204da6b92c89425f5106",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "b9486e70e2f1ffd9f8aadd9dc3bd4d1060816ff1f5ffc812babd129b17cbf36c",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-59",
+      "e05-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr_1500-59",
+      "e07-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "b9cb3afb2e307c731c28d21cffe2d00d78d8f8b8cc012fb1535c1bcff03d714c",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e08-dexter_c0-0p7-f01-bootstrap_comb-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "bdfbd3f0b3ad7d6d06ba95069116496d8efe3eabe8b91c34b9410579c03e2590",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-31",
+      "e05-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr_1000-31",
+      "e07-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "bf24f0485ce56d98c96135f32d10cc09ef2ce3d4145f1d8a232ff35c2d6df8e6",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-59",
+      "e05-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr_1500-59",
+      "e07-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "c5b95100b9c0746788ecbf65cc42f5456626253f598bdd3357f48c2ec3b4eb8f",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-1000-0p0-graphcr-41",
+      "e04f6-wdc--1-f01-bootstrap-1000-0p0-graphcr-41",
+      "e05-wdc--1-f01-bootstrap-1000-0p0-graphcr_1000-41",
+      "e07-wdc--1-f01-bootstrap-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "cdc89b929a11f5fe0ff8e4bbc953e152de9d6f2b87b07270840ac09dafaff412",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-41",
+      "e08-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "ceeb6078e72df0a3365b92f0454ab93514637e98ca12719e71f9b3e2d7b903fe",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e05-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e08-dexter_c50-0p3-f01-bootstrap_comb-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d0063009db5e8bc1184dcbf4f0415d9338ce84bac83a7ab178732f05f1acf857",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-41",
+      "e05-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c100-0p3-f01-bootstrap-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d0248be040fb8bc4b1fb26323f4a885ee5c9b19e80ca3a2aa8d6846c3a7e905d",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e08-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d0b10081d510a6a7bac6414d59750262644cebae397a5ebbf772394f3027dc75",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-59",
+      "e05-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr_2000-59",
+      "e07-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-59",
+      "e08-musicbrainz-0p35-f01-bootstrap-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d1e09aa1461f4d8702205afd67d888da6e0b2e27cb55717facb87056bd324368",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d2d9cf9832a41d5fe160877072f58623b8107ce90458e9dc1a115b2b7fe5e04d",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-41",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr_1000-41",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-1000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d479d83a5d0ed3f143d5b5bb98a76ae09df2a3a6291d705cf0cede107273b553",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-59",
+      "e05-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-59",
+      "e08-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d62eb99c32e8b3484689cfc1506cd7562d1e06307c033952f7cfeead281fb0cb",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-31",
+      "e05-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr_2000-31",
+      "e07-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-31",
+      "e08-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d75646b505151446d9171f7b86d7b72b0e895d91f9bdba8adf184eff3e1d9e4a",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e08-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "d8c17dcfb95e426c3b3d771d34e44cc5ca30d6d5cf055bd43d16b970d1458da7",
+    "source_experiment_ids": [
+      "e03-wdc--1-f01-bootstrap-2000-0p0-graphcr-31",
+      "e04f6-wdc--1-f01-bootstrap-2000-0p0-graphcr-31",
+      "e05-wdc--1-f01-bootstrap-2000-0p0-graphcr_2000-31",
+      "e07-wdc--1-f01-bootstrap-2000-0p0-graphcr-31",
+      "e08-wdc--1-f01-bootstrap-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "db4d339972596005a292b835232abd0dc79efcd8f7dcc07818436a8273b2caf9",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-31",
+      "e05-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c100-0p7-f01-bootstrap-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "dbb309001d3a26002d0ac621500fcfc041817ca9592e6df0cf96ca885049a614",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "dd57fc1693896884ec5d4221dc042fc507b0b34cfb2832f36267e3daa15b3980",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "ddfd6de4da4e13f91e0fa560548a8a1eeece5b2b0d0cd6360ba88c5a2c0ef60c",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-59",
+      "e05-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr_2000-59",
+      "e07-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-59",
+      "e08-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "e10ff1a742641f95eb2313b033e11d90dc51dfca9a7a8d58cbe170e551285b87",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-31",
+      "e05-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c100-0p5-f01-bootstrap-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "e787da6fcee8fd9e29f1bca45be68ce1a18335305158cd71d27a4a02cae63c9a",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-31",
+      "e08-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "e9fbd2dfab4d60b78b8dfeeecedf54efdfe66f828997c06a34dca21989e1c647",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-31",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr_1000-31",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "ed5473c8ff52b0b76d5689e16449dbdb8b36f507c45679ac21f7552fc72f4243",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-31",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-31",
+      "e05-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr_2000-31",
+      "e07-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-31",
+      "e08-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "ee2b1849bda02d735a9e1a23d2954d3d50786727fdda5c23e1cb69009f04fc28",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-59",
+      "e05-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-59",
+      "e08-dexter_c100-0p7-f01-bootstrap-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "ee32117ecdbeadf2a465bc0ca8b6436546443c08b5edff484e809b71d5493711",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-41",
+      "e05-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr_2000-41",
+      "e07-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-41",
+      "e08-musicbrainz-0p45-f01-bootstrap-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "ef6530cd5e1a97ccbc2460b51145710ade47622bac7e4ae5848e3d8640833030",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-31",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-31",
+      "e05-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr_1500-31",
+      "e07-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "f05a385e740a458ee2f0a68508a66c171b3a19bb28c13c9d998d4db8fb9af752",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-41",
+      "e05-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr_2000-41",
+      "e07-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-41",
+      "e08-dexter_c100-0p3-f01-bootstrap-2000-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "f10893b3e8c14411c5dda2418ee8372a28e9d8c61a5550820d817fcfc5372dec",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-41",
+      "e04f6-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-41",
+      "e05-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr_1500-41",
+      "e07-musicbrainz-0p4-f01-bootstrap-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "f2c10008738598fda97dba8d19548703f5a237ebb7b12637c863bfc857e648e3",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e05-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e08-dexter_c0-0p5-f01-bootstrap_comb-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "f4916055912a23913a51baaf2aef977ed7459c25cc03bc7f8ea814a5290d7c67",
+    "source_experiment_ids": [
+      "e03-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-59",
+      "e04f6-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-59",
+      "e05-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr_1000-59",
+      "e07-musicbrainz-0p45-f01-bootstrap-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "f5a2c02314b6e00657b78f051f2950bb21469f38458ba0f4b8e98b2f632bcbd9",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-59",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr_1000-59",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-1000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "f5b9310e141ed821d56c5455f560a8cfe8425715d9f9215f1e125eff6f91c3f1",
+    "source_experiment_ids": [
+      "e03-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e04f6-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e05-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-59",
+      "e08-dexter_c50-0p7-f01-bootstrap_comb-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "f7c8d30e68e80c0b24724e3ec19ccb45fc4511880f7a3f13acc299b712bd76b0",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-41",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-41",
+      "e05-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c100-0p5-f01-bootstrap-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "f88d3234b8cfaf0bcf936db591b42231946cd72dbceeb892419a333a8d9831b5",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "fa6505f2193942b1f68e269b66d1cbd538d776a33ef0b5845d8c5450a146cb86",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e04f6-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-41",
+      "e05-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr_1500-41",
+      "e07-dexter_c0-0p7-f01-bootstrap_comb-1500-0p0-graphcr-41"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "fe098f93129c840c5200de965a985d7f1d8a9f546edbf1cf6b2ff5d3a69ce6c5",
+    "source_experiment_ids": [
+      "e03-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e04f6-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-31",
+      "e05-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr_1500-31",
+      "e07-dexter_c0-0p3-f01-bootstrap_comb-1500-0p0-graphcr-31"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      }
+    ]
+  },
+  {
+    "canonical_hash": "fec67ce06d046eea32f9b0262d10c0a7c835c8932ca46c77161500db8a2b4410",
+    "source_experiment_ids": [
+      "e03-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-59",
+      "e04f6-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-59",
+      "e05-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr_2000-59",
+      "e07-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-59",
+      "e08-dexter_c100-0p5-f01-bootstrap-2000-0p0-graphcr-59"
+    ],
+    "paper_targets": [
+      {
+        "group": "E03",
+        "paper_section": "5.3 / Figure 5"
+      },
+      {
+        "group": "E04F6",
+        "paper_section": "5.4 / Figure 6 perfect-oracle portion"
+      },
+      {
+        "group": "E05",
+        "paper_section": "5.5 / Figure 7"
+      },
+      {
+        "group": "E07",
+        "paper_section": "5.6 / Figure 9"
+      },
+      {
+        "group": "E08",
+        "paper_section": "5.7 / Table 5"
+      }
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+# Published GraphCR reference
+
+Figure 7 on physical PDF page 18, article page 7:18, provides preliminary F1. Using the existing 507 × 750 PNG render of this local PDF, locate the dark green GraphCR-2000 bars by their fill RGB (27, 79, 14). The top panels have F1 axis anchors at pixel rows 88 (1.0) and 183 (0.5). Read the bottom panels against rows 215 and 310, respectively. The left-to-right first solid-color rows are 108, 107, 108 for C0, 104, 106, 104 for C50, 105, 102, 104 for C100, 241, 244, 251 for MusicBrainz, and 232 for WDC. Apply the linear axis mapping and round to 0.01. Use about ±0.01 to allow for antialiasing, pixel precision, and rounding. This tolerance is a digitization allowance, with no claim about experimental variability.
+
+Table 5 on article page 7:20 reports exact published wall-clock seconds for the listed conditions. It provides hardware-dependent context. Use the untouched reproduced baseline for a stronger accuracy comparison when available. No precision/recall or exact numerical F1 values were inferred from Figure 7.

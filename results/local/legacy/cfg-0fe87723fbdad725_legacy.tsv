@@ -1,0 +1,1 @@
+DS-WDC	True	0.0	perfect	bootstrap	-1.0	1500	20	1.0	0.97	['pagerank', 'closeness', 'betweenness', 'cluster_coefficient', 'normal_link_ratio', 'strong_link_ratio', 'sim', 'bridges', 'betweenness', 'complete_ratio']	7803	7486	26	317	0.9965388711395101	0.9593745995130079	0.9776036565458701

@@ -1,0 +1,131 @@
+{
+  "by_dataset": {
+    "dexter_c0": {
+      "estimated_hours": 40.54560583220588,
+      "estimated_seconds": 145964.18099594116,
+      "experiments": 250
+    },
+    "dexter_c100": {
+      "estimated_hours": 5.5026841224564444,
+      "estimated_seconds": 19809.6628408432,
+      "experiments": 241
+    },
+    "dexter_c50": {
+      "estimated_hours": 6.019612703522046,
+      "estimated_seconds": 21670.605732679367,
+      "experiments": 240
+    },
+    "musicbrainz": {
+      "estimated_hours": 8.796824598312378,
+      "estimated_seconds": 31668.56855392456,
+      "experiments": 240
+    },
+    "wdc": {
+      "estimated_hours": 1.110100260840522,
+      "estimated_seconds": 3996.360939025879,
+      "experiments": 77
+    }
+  },
+  "by_paper_group": {
+    "E02": {
+      "canonical_experiments": 466,
+      "estimated_hours": 27.531165393326017,
+      "estimated_seconds": 99112.19541597366
+    },
+    "E03": {
+      "canonical_experiments": 226,
+      "estimated_hours": 13.382311278184256,
+      "estimated_seconds": 48176.32060146332
+    },
+    "E04F6": {
+      "canonical_experiments": 112,
+      "estimated_hours": 6.54677221748564,
+      "estimated_seconds": 23568.379982948303
+    },
+    "E04T4": {
+      "canonical_experiments": 8,
+      "estimated_hours": 0.44251684400770397,
+      "estimated_seconds": 1593.0606384277344
+    },
+    "E05": {
+      "canonical_experiments": 112,
+      "estimated_hours": 6.54677221748564,
+      "estimated_seconds": 23568.379982948303
+    },
+    "E07": {
+      "canonical_experiments": 460,
+      "estimated_hours": 27.165606219304934,
+      "estimated_seconds": 97796.18238949776
+    },
+    "E08": {
+      "canonical_experiments": 36,
+      "estimated_hours": 2.7726625580257838,
+      "estimated_seconds": 9981.585208892822
+    }
+  },
+  "combined_local_and_kaggle": {
+    "currently_assigned_kaggle_experiments": 0,
+    "estimate": "Same as local-only until canonical IDs are explicitly reserved for Kaggle."
+  },
+  "estimated_completion_days_continuous": 2.582284479889053,
+  "estimated_total_hours_local": 61.97482751733727,
+  "limitations": [
+    "Runtime scaling with labeling budget is approximate and will be recalibrated from completed shards.",
+    "Feature configurations can change preprocessing cost; estimates intentionally do not claim core-linear speedup.",
+    "Blocked unpublished feature definitions and missing official baseline implementations are excluded."
+  ],
+  "local_workers": 1,
+  "method": "Measured local full-dataset runtime scaled linearly by labeling budget; single-worker estimate, not a core-count projection.",
+  "observed_kaggle_reference_seconds": {
+    "dexter_c0": 1343.87,
+    "dexter_c100": 238.8,
+    "dexter_c50": 126.0,
+    "musicbrainz": 136.2,
+    "wdc": 114.6
+  },
+  "observed_local_reference": {
+    "dexter_c0": {
+      "budget": 500,
+      "seconds": 199.1325798034668
+    },
+    "dexter_c100": {
+      "budget": 1000,
+      "seconds": 54.72282552719116
+    },
+    "dexter_c50": {
+      "budget": 1000,
+      "seconds": 59.94635057449341
+    },
+    "musicbrainz": {
+      "budget": 1000,
+      "seconds": 87.96824598312378
+    },
+    "wdc": {
+      "budget": 1000,
+      "seconds": 34.45138740539551
+    }
+  },
+  "paper_budget_2000_seconds_range": {
+    "dexter_c0": [
+      479.36,
+      572.23
+    ],
+    "dexter_c100": [
+      111.37,
+      150.55
+    ],
+    "dexter_c50": [
+      96.04,
+      138.75
+    ],
+    "musicbrainz": [
+      48.17,
+      89.16
+    ],
+    "wdc": [
+      17.96,
+      17.96
+    ]
+  },
+  "remaining_graphcr_experiments": 1048
+}

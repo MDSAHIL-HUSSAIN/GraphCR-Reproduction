@@ -1,0 +1,118 @@
+{
+  "full_budget": {
+    "f1": 0.9803998431987456,
+    "fn": 300,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.9615532487504805,
+    "tp": 7503
+  },
+  "job": "wdc_-1_31",
+  "policies": {
+    "A_legacy": {
+      "accepted": 33,
+      "budget": 200,
+      "maximum_join_exposure": 16,
+      "metrics": {
+        "f1": 0.9970444615780005,
+        "fn": 44,
+        "fp": 2,
+        "precision": 0.999742301249839,
+        "recall": 0.9943611431500705,
+        "tp": 7759
+      },
+      "net_gain_pp": 1.6644618379254905,
+      "new_false_pairs": 0,
+      "outcomes": {
+        "accepted": 33,
+        "queried_nonmatch": 8
+      },
+      "pairs_per_label": 1.85,
+      "queries": 140,
+      "total_answers": 1940,
+      "true_pairs_recovered": 259
+    },
+    "A_reranked": {
+      "accepted": 33,
+      "budget": 200,
+      "maximum_join_exposure": 16,
+      "metrics": {
+        "f1": 0.9970444615780005,
+        "fn": 44,
+        "fp": 2,
+        "precision": 0.999742301249839,
+        "recall": 0.9943611431500705,
+        "tp": 7759
+      },
+      "net_gain_pp": 1.6644618379254905,
+      "new_false_pairs": 0,
+      "outcomes": {
+        "accepted": 33,
+        "queried_nonmatch": 8
+      },
+      "pairs_per_label": 1.85,
+      "queries": 140,
+      "total_answers": 1940,
+      "true_pairs_recovered": 259
+    },
+    "B": {
+      "accepted": 4,
+      "budget": 200,
+      "maximum_join_exposure": 16,
+      "metrics": {
+        "f1": 0.9832606005340976,
+        "fn": 255,
+        "fp": 2,
+        "precision": 0.9997350993377483,
+        "recall": 0.9673202614379085,
+        "tp": 7548
+      },
+      "net_gain_pp": 0.286075733535196,
+      "new_false_pairs": 0,
+      "outcomes": {
+        "accepted": 4,
+        "known_nonmatch": 2,
+        "queried_nonmatch": 183,
+        "total_query_limit": 17921
+      },
+      "pairs_per_label": 0.24,
+      "queries": 200,
+      "total_answers": 2000,
+      "true_pairs_recovered": 48
+    },
+    "C": {
+      "accepted": 17,
+      "budget": 200,
+      "maximum_join_exposure": 16,
+      "metrics": {
+        "f1": 0.9905587170201758,
+        "fn": 144,
+        "fp": 2,
+        "precision": 0.9997389374755253,
+        "recall": 0.9815455594002307,
+        "tp": 7659
+      },
+      "net_gain_pp": 1.0158873821430214,
+      "new_false_pairs": 0,
+      "outcomes": {
+        "accepted": 17,
+        "known_nonmatch": 3,
+        "queried_nonmatch": 131,
+        "total_query_limit": 20328
+      },
+      "pairs_per_label": 0.795,
+      "queries": 200,
+      "total_answers": 2000,
+      "true_pairs_recovered": 159
+    }
+  },
+  "reduced_budget": {
+    "f1": 0.9800718719372754,
+    "fn": 303,
+    "fp": 2,
+    "precision": 0.9997334044254865,
+    "recall": 0.9611687812379854,
+    "tp": 7500
+  },
+  "training_supervision_change_pp": -0.03279712614702168
+}

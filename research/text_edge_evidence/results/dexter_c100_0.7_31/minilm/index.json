@@ -1,0 +1,11 @@
+{
+  "files": {
+    "decisions.json.gz": "2617060b45a40c59b7ec48bdfbf80be6dc78978c77b094f2364de607a4ba0851",
+    "graphcr.json.gz": "f9bc0f9d5aa425b7d76e4c8e4cae35526ab2a3ea738fd1b3122abcac57ab8909",
+    "result.json": "b3dce62cf8826e8bfbf50ecce40e64691247a44d26845e4ee57e69d6fb0b6e79",
+    "retained_edges.npz": "aa74c5353ac149003b89c407cd8f5c09640db37cc89a4ac57ca1c699736ac35d",
+    "rf.joblib": "187aaf0095f75f65bc2b2e14f716d1bde36de1c35f46b4a402dca4b541a3f009",
+    "v1.json.gz": "0e0ba2068ad1375a179ca07a137beb1de000b558abaeac70c7389cd55bd1f21a"
+  },
+  "key": "1a65982d9ddb029ed0b622361a8d232e30e2d82baa26bb16e5435bbc87eca3df"
+}

@@ -1,0 +1,1 @@
+DS-WDC	True	0.0	perfect	bootstrap_comb	-1.0	2000	20	1.0	0.981	['pagerank', 'closeness', 'betweenness', 'cluster_coefficient', 'normal_link_ratio', 'strong_link_ratio', 'sim', 'bridges', 'betweenness', 'complete_ratio']	7803	7494	51	309	0.9932405566600397	0.960399846212995	0.9765441751368257

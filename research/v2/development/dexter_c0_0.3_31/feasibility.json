@@ -1,0 +1,127 @@
+{
+  "baseline": {
+    "graphcr": {
+      "f1": 0.9026754241958324,
+      "fn": 56506,
+      "fp": 10781,
+      "precision": 0.9666037835208986,
+      "recall": 0.8466785692966414,
+      "tp": 312040
+    },
+    "v1": {
+      "f1": 0.9116387138434219,
+      "fn": 52304,
+      "fp": 9000,
+      "precision": 0.9723282970834025,
+      "recall": 0.8580801311098207,
+      "tp": 316242
+    }
+  },
+  "cache": {
+    "cache_seconds": 35.75660609989427,
+    "candidate_channel_counts": {
+      "1": 248875,
+      "2": 778,
+      "3": 576,
+      "4": 2241,
+      "5": 949,
+      "6": 1116,
+      "7": 1400
+    },
+    "candidate_title_cosine": 0.06366129219532013,
+    "candidates": 255935,
+    "evidence_seconds": 31.914678799919784,
+    "evidence_sha256": "88281aaf6c1d598a117a50802850601635316607c761493f2bd279c2c9c9c7ae",
+    "fragment_candidates": 71237,
+    "identity": {
+      "config": {
+        "max_atomic_pairs": 16384,
+        "max_group_added_pairs": 100000,
+        "max_identifier_block": 64,
+        "max_ngram_df": 512,
+        "max_verified_pairs": 3000000,
+        "min_candidate_pair_precision": 0.5,
+        "min_feasible_mean_gain_pp": 0.5,
+        "min_label_class": 10,
+        "min_ledger_cv_ap_lift": 0.05,
+        "seed": 31,
+        "tau": 0.5,
+        "top_k": 16,
+        "verifier_c": 1.0
+      },
+      "frozen_artifact": "d86d559131ddc4c930a5dede964304d276b3d417ecb8e0e240ade02ab8c84fb2",
+      "graph": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+      "implementation": "e9a075d9a631a014c2d951fde6f927b35ce044e9d6b480ce59154e7be8de0fe5",
+      "job": "658a73e837e73e4e6aa679069cddf7bfef79ac2f6db9b7063af0f45ab3e547a4"
+    },
+    "ledger_sha256": "87d6eeb86a7fdd7d8474470848700d24029735e80cf41819258d17f70d8beccf",
+    "pairs": 2999925,
+    "peak_ram_bytes": 556306432,
+    "retained_ledger_title_cosine": 0.29216888546943665,
+    "skipped_fragment_candidates": {
+      "atomic_verification_cap": 72,
+      "total_verification_cap": 20920
+    },
+    "verified_fragment_pairs": 50245,
+    "verifier": {
+      "cv_ap": 0.7777122357303682,
+      "cv_ap_lift": 0.1857122357303682,
+      "cv_brier": 0.19141510155863517,
+      "groups": 769,
+      "labels": 2000,
+      "positive": 1184
+    },
+    "verifier_software": {
+      "numpy": "1.26.4",
+      "scikit-learn": "1.3.2",
+      "scipy": "1.11.4"
+    },
+    "zero_additional_oracle_queries": true
+  },
+  "cross_scope_f1_ceiling": 0.977523145107672,
+  "dataset": "dexter_c0",
+  "eligible_fragment_tp": 15831,
+  "eligible_implied_pairs": 457964,
+  "eligible_pool_pair_precision": 0.034568219336017676,
+  "empirical_precision_validates_target_distribution": false,
+  "id": "dexter_c0_0.3_31",
+  "identity": {
+    "config": {
+      "max_atomic_pairs": 16384,
+      "max_group_added_pairs": 100000,
+      "max_identifier_block": 64,
+      "max_ngram_df": 512,
+      "max_verified_pairs": 3000000,
+      "min_candidate_pair_precision": 0.5,
+      "min_feasible_mean_gain_pp": 0.5,
+      "min_label_class": 10,
+      "min_ledger_cv_ap_lift": 0.05,
+      "seed": 31,
+      "tau": 0.5,
+      "top_k": 16,
+      "verifier_c": 1.0
+    },
+    "frozen_artifact": "d86d559131ddc4c930a5dede964304d276b3d417ecb8e0e240ade02ab8c84fb2",
+    "graph": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+    "implementation": "e9a075d9a631a014c2d951fde6f927b35ce044e9d6b480ce59154e7be8de0fe5",
+    "job": "658a73e837e73e4e6aa679069cddf7bfef79ac2f6db9b7063af0f45ab3e547a4"
+  },
+  "missed_by_scope": {
+    "discarded_scope": 4155,
+    "disconnected_raw": 40550,
+    "inside_filtered": 7599
+  },
+  "outside": 44705,
+  "peak_ram_bytes": 556306432,
+  "retrieval_recall": 0.2741080416060843,
+  "retrieved_by_scope": {
+    "discarded_scope": 3782,
+    "disconnected_raw": 8472
+  },
+  "retrieved_tp": 12254,
+  "seconds": 46.06074780016206,
+  "threshold": 0.3,
+  "true_pairs_excluded_at_gate": 24662,
+  "verified_fragment_tp": 40493,
+  "verified_gate_f1_ceiling": 0.9359191340705364
+}

@@ -1,0 +1,79 @@
+{
+  "baseline": {
+    "graphcr": {
+      "f1": 0.9783617702817546,
+      "fn": 320,
+      "fp": 11,
+      "precision": 0.9985321590605818,
+      "recall": 0.9589901320005126,
+      "tp": 7483
+    },
+    "robust": {
+      "f1": 0.9800718719372754,
+      "fn": 303,
+      "fp": 2,
+      "precision": 0.9997334044254865,
+      "recall": 0.9611687812379854,
+      "tp": 7500
+    }
+  },
+  "cached_features_sha256": "887b1cf5935732a70c5b67f6e294e30250d698f5fc910e06403ad8d64f5077d4",
+  "components": 1817,
+  "dataset": "wdc",
+  "edge_diagnostics": {
+    "average_precision": 0.9993754131875516,
+    "bins": [
+      [
+        9,
+        2718,
+        0.9975101650624365,
+        0.9966887417218543
+      ]
+    ],
+    "brier": 0.0032926966665981537,
+    "expected_calibration_error": 0.0008214233405822168,
+    "f1": 0.9983416252072969,
+    "fn": 0,
+    "fp": 9,
+    "log_loss": 0.020401081648628167,
+    "positives": 2709,
+    "precision": 0.9966887417218543,
+    "recall": 1.0,
+    "roc_auc": 0.8346663385423074,
+    "tp": 2709,
+    "unqueried_edges": 2718
+  },
+  "feature_seconds": 0.8318283140000062,
+  "feature_sha256": "f919d3faf8268b3121e1c945f10e783b14e5149e895b2a80328caa8d3e59eef0",
+  "fit_seconds": 3.2158460320000017,
+  "graphcr": {
+    "f1": 0.9749155185859111,
+    "fn": 302,
+    "fp": 84,
+    "precision": 0.9889255108767304,
+    "recall": 0.9612969370754838,
+    "tp": 7501
+  },
+  "id": "wdc_-1_41",
+  "inference_resolution_seconds": 0.2595376940000165,
+  "input_graph_checksum": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+  "model": "catboost",
+  "new_queries": 0,
+  "oracle_labels": 2000,
+  "original_config_hash": "218179f088e3e62f2a2d6219233052db29d6c9012c3d6922343f48448340c3ac",
+  "peak_worker_bytes": 232505344,
+  "records": 5534,
+  "reference_sha256": "4af4cdfed2c89346189b4aa37e60b156d00874b69c2bdd3718eabe861943bdc7",
+  "refine_seconds": 1.4072804589999919,
+  "robust": {
+    "f1": 0.9801999607920016,
+    "fn": 303,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.9611687812379854,
+    "tp": 7500
+  },
+  "seed": 41,
+  "supervised_rows": 2000,
+  "threshold": -1
+}

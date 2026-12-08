@@ -1,0 +1,68 @@
+{
+  "config_hash": "da44b54e3de909be56a0d2e37165fff01c83e001164366a3b9682beb31e681de",
+  "dataset": "musicbrainz",
+  "id": "musicbrainz_0.35_31",
+  "input_graph_checksum": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+  "learning": {
+    "counterfactual_cache_hits": 237,
+    "counterfactual_computations": 3723,
+    "counterfactual_seconds": 101.60727131500019,
+    "feature_cache_reused": false,
+    "feature_seconds": 37.019807413999985,
+    "labels": 2000,
+    "model_search_fallback": false,
+    "seed_fallback": false,
+    "stage_seconds": {
+      "active_learning": 160.721196301,
+      "classifier_training": 75.19956973199999,
+      "cluster_resolution_and_predictions": 11.964208130998543,
+      "feature_generation": 0.0006025899999997364
+    },
+    "training_rows": 2000,
+    "wall_seconds": 285.819682286
+  },
+  "metrics": {
+    "graphcr_cpal": {
+      "f1": 0.8656342132908604,
+      "fn": 3478,
+      "fp": 487,
+      "precision": 0.9632702315408402,
+      "recall": 0.7859692307692308,
+      "tp": 12772
+    },
+    "graphcr_cpal_v1": {
+      "f1": 0.8725490196078431,
+      "fn": 3345,
+      "fp": 425,
+      "precision": 0.9681170292573144,
+      "recall": 0.7941538461538461,
+      "tp": 12905
+    }
+  },
+  "oracle_labels": 2000,
+  "original": {
+    "graphcr": {
+      "f1": 0.8594480981761475,
+      "fn": 3574,
+      "fp": 572,
+      "precision": 0.9568236714975845,
+      "recall": 0.7800615384615385,
+      "tp": 12676
+    },
+    "robust": {
+      "f1": 0.8727469114966584,
+      "fn": 3322,
+      "fp": 448,
+      "precision": 0.9665071770334929,
+      "recall": 0.7955692307692308,
+      "tp": 12928
+    }
+  },
+  "peak_memory_bytes": 237948928,
+  "records": 19375,
+  "refinement_oracle_queries": 0,
+  "refinement_seconds": 3.1697177209999836,
+  "seed": 31,
+  "threshold": 0.35,
+  "warm_start_verified": true
+}

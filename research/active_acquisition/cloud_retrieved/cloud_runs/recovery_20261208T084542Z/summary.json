@@ -1,0 +1,243 @@
+{
+  "all_oracle_budgets_verified": true,
+  "completed": 2,
+  "failed": {
+    "dexter_c0_0.3_31": "worker exit 1, inspect dexter_c0_0.3_31/worker.log",
+    "dexter_c0_0.5_31": "worker exit 1, inspect dexter_c0_0.5_31/worker.log",
+    "dexter_c0_0.7_31": "worker exit 1, inspect dexter_c0_0.7_31/worker.log",
+    "dexter_c100_0.3_31": "worker exit 1, inspect dexter_c100_0.3_31/worker.log",
+    "dexter_c100_0.5_31": "worker exit 1, inspect dexter_c100_0.5_31/worker.log",
+    "dexter_c100_0.7_31": "worker exit 1, inspect dexter_c100_0.7_31/worker.log",
+    "dexter_c50_0.3_31": "worker exit 1, inspect dexter_c50_0.3_31/worker.log",
+    "dexter_c50_0.5_31": "worker exit 1, inspect dexter_c50_0.5_31/worker.log",
+    "dexter_c50_0.7_31": "worker exit 1, inspect dexter_c50_0.7_31/worker.log"
+  },
+  "groups": {
+    "all": {
+      "cpal_v1_mean_f1": 0.8651573247366275,
+      "jobs": 2,
+      "losses": 1,
+      "mean_gain_pp": 0.01976119818627997,
+      "original_v1_mean_f1": 0.8649597127547648,
+      "sd_gain_pp": 0.055932693788395146,
+      "ties": 0,
+      "wins": 1
+    },
+    "musicbrainz": {
+      "cpal_v1_mean_f1": 0.8651573247366275,
+      "jobs": 2,
+      "losses": 1,
+      "mean_gain_pp": 0.01976119818627997,
+      "original_v1_mean_f1": 0.8649597127547648,
+      "sd_gain_pp": 0.055932693788395146,
+      "ties": 0,
+      "wins": 1
+    },
+    "musicbrainz_0.35": {
+      "cpal_v1_mean_f1": 0.8725490196078431,
+      "jobs": 1,
+      "losses": 1,
+      "mean_gain_pp": -0.01978918888152492,
+      "original_v1_mean_f1": 0.8727469114966584,
+      "sd_gain_pp": 0.0,
+      "ties": 0,
+      "wins": 0
+    },
+    "musicbrainz_0.4": {
+      "cpal_v1_mean_f1": 0.8577656298654119,
+      "jobs": 1,
+      "losses": 0,
+      "mean_gain_pp": 0.059311585254084864,
+      "original_v1_mean_f1": 0.8571725140128711,
+      "sd_gain_pp": 0.0,
+      "ties": 0,
+      "wins": 1
+    },
+    "seed_31": {
+      "cpal_v1_mean_f1": 0.8651573247366275,
+      "jobs": 2,
+      "losses": 1,
+      "mean_gain_pp": 0.01976119818627997,
+      "original_v1_mean_f1": 0.8649597127547648,
+      "sd_gain_pp": 0.055932693788395146,
+      "ties": 0,
+      "wins": 1
+    }
+  },
+  "methodology": "Repeated seeds on the known benchmarks. WDC uses the reconstructed graph with 1,000 upstream supervised pairs and gold-conditioned eligibility.",
+  "results": [
+    {
+      "config_hash": "af545cc038227c402fb849ca4fb60246dc352f5f3d4fd37f7bc29a55ccdd44fc",
+      "dataset": "musicbrainz",
+      "gains": {
+        "graphcr": {
+          "f1": 0.008762583617835107,
+          "fn": -133,
+          "fp": -118,
+          "precision": 0.009361027918108333,
+          "recall": 0.008184615384615346,
+          "tp": 133
+        },
+        "robust": {
+          "f1": 0.0005931158525408486,
+          "fn": -9,
+          "fp": -8,
+          "precision": 0.0006339164866110414,
+          "recall": 0.000553846153846127,
+          "tp": 9
+        }
+      },
+      "id": "musicbrainz_0.4_31",
+      "input_graph_checksum": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+      "learning": {
+        "counterfactual_cache_hits": 425,
+        "counterfactual_computations": 3535,
+        "counterfactual_seconds": 22.798499621000076,
+        "feature_cache_reused": false,
+        "feature_seconds": 16.409563488999993,
+        "labels": 2000,
+        "model_search_fallback": false,
+        "seed_fallback": false,
+        "stage_seconds": {
+          "active_learning": 77.992197573,
+          "classifier_training": 69.33736297399994,
+          "cluster_resolution_and_predictions": 13.394760571998518,
+          "feature_generation": 0.0011723279999955594
+        },
+        "training_rows": 2000,
+        "wall_seconds": 178.049917381
+      },
+      "metrics": {
+        "graphcr_cpal": {
+          "f1": 0.8468480929492721,
+          "fn": 4005,
+          "fp": 424,
+          "precision": 0.9665324808587892,
+          "recall": 0.7535384615384615,
+          "tp": 12245
+        },
+        "graphcr_cpal_v1": {
+          "f1": 0.8577656298654119,
+          "fn": 3854,
+          "fp": 257,
+          "precision": 0.9796886113965068,
+          "recall": 0.7628307692307692,
+          "tp": 12396
+        }
+      },
+      "oracle_labels": 2000,
+      "original": {
+        "graphcr": {
+          "f1": 0.8490030462475768,
+          "fn": 3987,
+          "fp": 375,
+          "precision": 0.9703275834783984,
+          "recall": 0.7546461538461539,
+          "tp": 12263
+        },
+        "robust": {
+          "f1": 0.8571725140128711,
+          "fn": 3863,
+          "fp": 265,
+          "precision": 0.9790546949098957,
+          "recall": 0.7622769230769231,
+          "tp": 12387
+        }
+      },
+      "peak_memory_bytes": 236032000,
+      "records": 19375,
+      "refinement_oracle_queries": 0,
+      "refinement_seconds": 2.279002546000015,
+      "seed": 31,
+      "threshold": 0.4,
+      "warm_start_verified": true
+    },
+    {
+      "config_hash": "da44b54e3de909be56a0d2e37165fff01c83e001164366a3b9682beb31e681de",
+      "dataset": "musicbrainz",
+      "gains": {
+        "graphcr": {
+          "f1": 0.013100921431695611,
+          "fn": -229,
+          "fp": -147,
+          "precision": 0.011293357759729838,
+          "recall": 0.014092307692307626,
+          "tp": 229
+        },
+        "robust": {
+          "f1": -0.00019789188881524922,
+          "fn": 23,
+          "fp": -23,
+          "precision": 0.001609852223821484,
+          "recall": -0.0014153846153847072,
+          "tp": -23
+        }
+      },
+      "id": "musicbrainz_0.35_31",
+      "input_graph_checksum": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+      "learning": {
+        "counterfactual_cache_hits": 237,
+        "counterfactual_computations": 3723,
+        "counterfactual_seconds": 101.60727131500019,
+        "feature_cache_reused": false,
+        "feature_seconds": 37.019807413999985,
+        "labels": 2000,
+        "model_search_fallback": false,
+        "seed_fallback": false,
+        "stage_seconds": {
+          "active_learning": 160.721196301,
+          "classifier_training": 75.19956973199999,
+          "cluster_resolution_and_predictions": 11.964208130998543,
+          "feature_generation": 0.0006025899999997364
+        },
+        "training_rows": 2000,
+        "wall_seconds": 285.819682286
+      },
+      "metrics": {
+        "graphcr_cpal": {
+          "f1": 0.8656342132908604,
+          "fn": 3478,
+          "fp": 487,
+          "precision": 0.9632702315408402,
+          "recall": 0.7859692307692308,
+          "tp": 12772
+        },
+        "graphcr_cpal_v1": {
+          "f1": 0.8725490196078431,
+          "fn": 3345,
+          "fp": 425,
+          "precision": 0.9681170292573144,
+          "recall": 0.7941538461538461,
+          "tp": 12905
+        }
+      },
+      "oracle_labels": 2000,
+      "original": {
+        "graphcr": {
+          "f1": 0.8594480981761475,
+          "fn": 3574,
+          "fp": 572,
+          "precision": 0.9568236714975845,
+          "recall": 0.7800615384615385,
+          "tp": 12676
+        },
+        "robust": {
+          "f1": 0.8727469114966584,
+          "fn": 3322,
+          "fp": 448,
+          "precision": 0.9665071770334929,
+          "recall": 0.7955692307692308,
+          "tp": 12928
+        }
+      },
+      "peak_memory_bytes": 237948928,
+      "records": 19375,
+      "refinement_oracle_queries": 0,
+      "refinement_seconds": 3.1697177209999836,
+      "seed": 31,
+      "threshold": 0.35,
+      "warm_start_verified": true
+    }
+  ],
+  "status": "scientific_or_worker_failure"
+}

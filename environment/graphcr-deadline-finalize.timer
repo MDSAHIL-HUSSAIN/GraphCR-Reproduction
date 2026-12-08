@@ -1,0 +1,11 @@
+[Unit]
+Description=Enforce the authorized GraphCR cloud deadline
+
+[Timer]
+OnCalendar=2026-12-08 07:29:10 UTC
+Persistent=true
+AccuracySec=1s
+Unit=graphcr-finalize.service
+
+[Install]
+WantedBy=timers.target

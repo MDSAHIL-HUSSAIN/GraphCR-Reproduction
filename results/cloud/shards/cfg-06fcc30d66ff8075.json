@@ -1,0 +1,73 @@
+{
+  "baseline_method": "graphcr",
+  "bootstrap_classifier_count": 100,
+  "budget": 1500,
+  "canonical_hash": "06fcc30d66ff80753bf66d507b9a039973168515c719079898f373f3bd23c741",
+  "completed_source_experiment_ids": [],
+  "dataset": "dexter_c0",
+  "duplicate_count": 0,
+  "edge_features": [],
+  "elapsed_seconds": 263.46157240867615,
+  "execution_dependencies": [
+    "dataset_verified"
+  ],
+  "execution_environment": {
+    "GRAPHCR_COSINE_BLOCK_ROWS": "4096",
+    "GRAPHCR_INNER_JOBS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "execution_finished_utc": 1796628824.2256923,
+  "execution_hardware": {
+    "cpu": "AMD EPYC 7B12",
+    "hostname": "graphcr-worker.us-central1-a.c.graphcr-reproduction.internal",
+    "logical_cpu_count": 12,
+    "platform": "Linux-7.0.0-1021-gcp-x86_64-with-glibc2.39",
+    "python": "3.10.11 (main, May  7 2023, 19:26:31) [Clang 16.0.3 ]"
+  },
+  "execution_implementation_hash": "6a8dad8ba50dba3a3a00f3b1ba6319e16cd52df2f579e654a770df52a28886ef",
+  "execution_started_utc": 1796628560.7641199,
+  "execution_status": "completed",
+  "expected_output_artifacts": [
+    "results/raw/e02.jsonl"
+  ],
+  "experiment_id": "cfg-06fcc30d66ff8075",
+  "f1": 0.8784734972327048,
+  "feature_combination": "f04",
+  "feature_ids": "4/5/6",
+  "fn": 70700,
+  "fp": 11707,
+  "graph_features": [],
+  "implementation_dataset_label": "DS-C0",
+  "implementation_hash": "b5bed73d9b4e3719e20f3099b8946fc4c34f22592b279ba1d8ac13a9079881aa",
+  "initial_training_size": 20,
+  "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.3",
+  "input_graph_checksum": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+  "iteration_budget": 20,
+  "labeling_budget": 1500,
+  "noise_ratio": 0.0,
+  "oracle": "perfect",
+  "oracle_type": "perfect",
+  "paper_targets": [
+    {
+      "group": "E02",
+      "paper_section": "5.2 / Figure 4"
+    }
+  ],
+  "precision": 0.9621809512425982,
+  "recall": 0.808165059449838,
+  "repetition": 1,
+  "runtime_profile_required": false,
+  "runtime_seconds": 261.8473833099997,
+  "seed": 31,
+  "selection_strategy": "bootstrap",
+  "source_commit": "68c0df6c774b2ff08edc9ae2491301deb00cc583",
+  "source_experiment_ids": [
+    "e02-dexter_c0-0p3-f04-bootstrap-1500-0p0-graphcr-31"
+  ],
+  "status": "pending",
+  "threshold": 0.3,
+  "tp": 297846
+}

@@ -1,0 +1,58 @@
+{
+  "log_directory": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction\\research\\logs",
+  "measured_anchor_estimate_remaining_at_launch_seconds": 129.0,
+  "per_dataset_estimated_seconds": {
+    "dexter_c50": 21.0,
+    "dexter_c100": 13.0,
+    "musicbrainz": 14.0,
+    "dexter_c0": 131.5,
+    "wdc": 2.8
+  },
+  "per_job_estimated_seconds": {
+    "wdc_-1_31": 2.8,
+    "musicbrainz_0.4_31": 5.0,
+    "dexter_c50_0.3_31": 8.0,
+    "dexter_c0_0.3_31": 50.5,
+    "dexter_c50_0.5_31": 7.0,
+    "dexter_c0_0.5_31": 44.0,
+    "dexter_c100_0.7_31": 4.0,
+    "musicbrainz_0.45_31": 4.0,
+    "musicbrainz_0.35_31": 5.0,
+    "dexter_c100_0.5_31": 4.0,
+    "dexter_c50_0.7_31": 6.0,
+    "dexter_c100_0.3_31": 5.0,
+    "dexter_c0_0.7_31": 37.0
+  },
+  "version": "0.1.0",
+  "coordinator_pid": 119804,
+  "working_directory": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction",
+  "benchmark_seconds": {
+    "dexter_c0_0.3_31": 50.50683180009946,
+    "wdc_-1_31": 2.7684321000706404
+  },
+  "command": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction\\.venv-local\\Scripts\\python.exe -u research/run_experiments.py",
+  "initial_status": "running",
+  "limitations": [
+    "Two-point estimate based on measured WDC and Dexter C0 runtimes and on-disk edge bytes.",
+    "Estimates exclude coordinator startup, other workloads and memory admission waits.",
+    "Missing pairs are query-eligible, so comparison to published GraphCR is preliminary.",
+    "Oracle usage is capped at 2000 unique answers. Some configurations may use fewer.",
+    "Pair recovery is confined to each original component. Evaluation counts all gold pairs."
+  ],
+  "coordinator_stderr": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction\\research\\logs\\coordinator-20261207-211902-936.err.log",
+  "manifest": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction\\research\\checkpoints\\manifest.json",
+  "checkpoints": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction\\research\\results\\raw",
+  "method": "Impact GraphCR",
+  "coordinator_stdout": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction\\research\\logs\\coordinator-20261207-211902-936.out.log",
+  "progress_file": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction\\research\\checkpoints\\progress.json",
+  "process_launcher_pid": 107584,
+  "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+  "estimated_three_seed_seconds": 546.9000000000001,
+  "measured_anchor_estimate_initial_seconds": 182.3,
+  "first_active_worker": {
+    "id": "musicbrainz_0.35_31",
+    "log": "D:\\E Drive\\Project\\ERmodel\\GraphCR-Reproduction\\research\\logs\\musicbrainz_0.35_31.log",
+    "pid": 55536
+  },
+  "launch_epoch": 1796658542.94
+}

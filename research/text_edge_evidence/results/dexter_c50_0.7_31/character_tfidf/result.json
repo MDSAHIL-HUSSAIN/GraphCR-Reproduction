@@ -1,0 +1,73 @@
+{
+  "arm": "character_tfidf",
+  "dataset": "dexter_c50",
+  "edge_count": 32862,
+  "embedding": {},
+  "evidence_seconds": 1.153843400068581,
+  "feature_count": 11,
+  "feature_sha256": "bc16110632c1b46a31cb5199a49423438b76b8f14c6ee413a42ea899e9a57fe5",
+  "fit_seconds": 0.06708909990265965,
+  "fitted_rows": 2000,
+  "historical": {
+    "graphcr": {
+      "f1": 0.9159541188738269,
+      "fn": 5144,
+      "fp": 901,
+      "precision": 0.9733754912679885,
+      "recall": 0.8649301543955467,
+      "tp": 32940
+    },
+    "robust": {
+      "f1": 0.9233094068757084,
+      "fn": 5090,
+      "fp": 391,
+      "precision": 0.9882881533622885,
+      "recall": 0.866348072681441,
+      "tp": 32994
+    }
+  },
+  "id": "dexter_c50_0.7_31",
+  "identity": "05e126230846e802c2051112013260f5814a679c90e08ffb49d78931edc739bd",
+  "input_graph_sha256": "2700de65637c4fd4aa0ea9cad386fb88c0460cb4b2d9d63b92954fae81f48c6c",
+  "metrics": {
+    "graphcr": {
+      "f1": 0.914896284635638,
+      "fn": 5247,
+      "fp": 862,
+      "precision": 0.9744206059526989,
+      "recall": 0.8622256065539334,
+      "tp": 32837
+    },
+    "robust": {
+      "f1": 0.9232771286643812,
+      "fn": 5093,
+      "fp": 390,
+      "precision": 0.9883167071088343,
+      "recall": 0.8662692994433357,
+      "tp": 32991
+    }
+  },
+  "new_queries": 0,
+  "oracle_labels": 2000,
+  "oracle_sha256": "d713ed57aac38fb649385344ff192ab6e2cb25dadea54c987d7efac64e06b0eb",
+  "params": {
+    "bootstrap": false,
+    "max_depth": 20,
+    "max_features": "sqrt",
+    "min_samples_leaf": 4,
+    "min_samples_split": 7,
+    "n_estimators": 15,
+    "n_jobs": 1,
+    "random_state": 31
+  },
+  "params_source": "research/refinement_runs/parallel_stage/logs/dexter_c50_0.7_31.log",
+  "prepared_seconds": 7.138344400096685,
+  "records": 9608,
+  "records_with_text": 9608,
+  "repair_seconds": 2.23955489997752,
+  "seed": 31,
+  "threshold": 0.7,
+  "training_rows_sha256": "7daa04966a289aece953738883fe702694add851fbdc3ce7897381bf58f3fa6a",
+  "training_source": "verified classifier-campaign receipt (957198df3b8f743ba0e9c420ae3228ba8b0bf1b12ec69be58d909992a3b1c84b)",
+  "unique_texts": 8473
+}

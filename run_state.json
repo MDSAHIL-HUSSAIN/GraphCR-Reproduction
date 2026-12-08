@@ -1,0 +1,50 @@
+{
+  "completed": {
+    "e03-dexter_c50-0p5-f01-bootstrap_comb-1000-0p0-graphcr-41": {
+      "configuration_hash": "6ec513dfd36d1551a6b2a0cd22d1df2b58605d1d1c3f190f60f11de8c94c3ec0",
+      "finished": 1796587732.9780438,
+      "source": "kaggle_version_4"
+    },
+    "e03-dexter_c50-0p7-f01-bootstrap-1000-0p0-graphcr-41": {
+      "configuration_hash": "7e7f23f4d3f444cb9a1ba31ff97ad3323bc6e3e709d3448439fbbfac6ccf49c0",
+      "finished": 1796587816.0622196,
+      "source": "kaggle_version_4"
+    },
+    "e03-musicbrainz-0p45-f01-bootstrap-1500-0p0-graphcr-59": {
+      "configuration_hash": "2f4cdc1cc29a5ed19fae1d6f474cade710d5077aa3ffb0c24cf8bdc6021b12a0",
+      "finished": 1796587918.8090541,
+      "source": "kaggle_version_4"
+    }
+  },
+  "failed": {
+    "kaggle_version_1": {
+      "status": "error",
+      "stage": "notebook_bootstrap",
+      "cause": "input dataset not visible at the hard-coded mount path",
+      "log": "kaggle/failed_output/graphcr-02-cluster-aware-active-learning.log"
+    },
+    "kaggle_version_2": {
+      "status": "error",
+      "stage": "dataset_validation_output",
+      "cause": "Kaggle omitted the empty results/tables directory",
+      "log": "kaggle/failed_output_v2_log/graphcr-02-cluster-aware-active-learning.log"
+    },
+    "kaggle_version_3": {
+      "status": "error",
+      "stage": "package_import",
+      "cause": "recursive data-directory exclusion removed vendor/graphCR/graphCR/data",
+      "log": "kaggle/failed_output_v3_log/graphcr-02-cluster-aware-active-learning.log"
+    }
+  },
+  "running": {},
+  "submission": {
+    "slug": "mdsahilhussain/graphcr-02-cluster-aware-active-learning",
+    "url": "https://www.kaggle.com/code/mdsahilhussain/graphcr-02-cluster-aware-active-learning",
+    "version": 5,
+    "submitted_at": "2026-12-07T01:49:49+05:30",
+    "status": "running",
+    "batch_count": 32,
+    "batch_index": 1,
+    "groups": ["E03"]
+  }
+}

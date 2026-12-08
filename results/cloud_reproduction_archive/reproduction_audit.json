@@ -1,0 +1,336 @@
+{
+  "logical_rows": 2207,
+  "canonical_rows": 1817,
+  "duplicates": 390,
+  "canonical_completed_shards": 1145,
+  "shard_breakdown": {
+    "cloud:err_louvain": 39,
+    "cloud:err_louvain_sim": 39,
+    "cloud:graphcr": 960,
+    "cloud:input_graph": 13,
+    "local:graphcr": 94
+  },
+  "kaggle_imports": 8,
+  "blocked": {
+    "graphcr": 468,
+    "mscd_slink": 39,
+    "mscd_alink": 39,
+    "clip": 39,
+    "mscd_clink": 39,
+    "mscd_ap": 39
+  },
+  "outstanding": [],
+  "e06": {
+    "status": "blocked_partial",
+    "available_methods": [
+      "err_louvain",
+      "err_louvain_sim",
+      "graphcr"
+    ],
+    "required_methods": [
+      "clip",
+      "mscd_ap",
+      "mscd_slink",
+      "mscd_clink",
+      "mscd_alink",
+      "err_louvain",
+      "err_louvain_sim",
+      "graphcr"
+    ],
+    "reason": "Bayesian Figure 8 is not claimed complete until all official E05 baselines are reproduced."
+  },
+  "input_graph_checksums": {
+    "data/graphs/DS-C100/DS-C100/SW_0.5": "eb9bf99fade91c2561e9a9cae038d07dc624986ca9f38b6a5c79e031ddbbd2b9",
+    "data/graphs/DS-C0/DS-C0/SW_0.5": "fd9a3b883f097e900a9307cbed8ddb0eb7302619ca683f8b8427d63756e4ae19",
+    "data/graphs/DS-C50/DS-C50/SW_0.7": "2700de65637c4fd4aa0ea9cad386fb88c0460cb4b2d9d63b92954fae81f48c6c",
+    "data/graphs/DS-WDC/threshold_-1": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+    "data/graphs/DS-C100/DS-C100/SW_0.3": "a133290d87ff6678b491fa3bc08d8701f177c2c365230bf31ca37dca9f68259f",
+    "data/graphs/DS-C0/DS-C0/SW_0.3": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+    "data/graphs/DS-C50/DS-C50/SW_0.5": "97985ae92fb1560aa7cefb916910307222be444232ae00da1e3bc6e23dc0c37d",
+    "data/graphs/DS-C0/DS-C0/SW_0.7": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+    "data/graphs/DS-C50/DS-C50/SW_0.3": "2bbd25982bb69cc3a10324026718bedfdd1d16d64759df7cb4da1195f335b5fb",
+    "data/graphs/DS2-MusicBrainz/threshold_0.40": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+    "data/graphs/DS2-MusicBrainz/threshold_0.45": "462d5e267123a396b0d0484375469aa1a67ca95e5ac72630a5793b82f5c787fd",
+    "data/graphs/DS2-MusicBrainz/threshold_0.35": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+    "data/graphs/DS-C100/DS-C100/SW_0.7": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501"
+  },
+  "metric_arithmetic_checked": 1140,
+  "harmonic_mean_only_checked": 0,
+  "issues": [],
+  "manifest_sha256": "f31facf7d22d04bbbe8dd2e9bd9afccf0644d4b381e11b636970a103c1d93486",
+  "figure7": [
+    {
+      "group": "E05",
+      "dataset": "dexter_c0",
+      "threshold": 0.3,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap_comb",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.9011314583836579,
+      "f1_std": 0.0006979227443236612,
+      "published_f1": 0.8961001348547941,
+      "digitization_tolerance": 0.001,
+      "delta_pp": 0.5031323528863818
+    },
+    {
+      "group": "E05",
+      "dataset": "dexter_c0",
+      "threshold": 0.5,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap_comb",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.9027236173589636,
+      "f1_std": 0.0032110958426880957,
+      "published_f1": 0.9063200823256155,
+      "digitization_tolerance": 0.001,
+      "delta_pp": -0.3596464966651891
+    },
+    {
+      "group": "E05",
+      "dataset": "dexter_c0",
+      "threshold": 0.7,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap_comb",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.8996479368838258,
+      "f1_std": 0.0074276884780247075,
+      "published_f1": 0.9008195322706098,
+      "digitization_tolerance": 0.001,
+      "delta_pp": -0.1171595386784019
+    },
+    {
+      "group": "E05",
+      "dataset": "dexter_c50",
+      "threshold": 0.3,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap_comb",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.9136300448296589,
+      "f1_std": 0.00045323051725016647,
+      "published_f1": 0.9172552960252081,
+      "digitization_tolerance": 0.001,
+      "delta_pp": -0.36252511955491284
+    },
+    {
+      "group": "E05",
+      "dataset": "dexter_c50",
+      "threshold": 0.5,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap_comb",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.9157655021565527,
+      "f1_std": 0.0014427526286657358,
+      "published_f1": 0.9079263678320957,
+      "digitization_tolerance": 0.001,
+      "delta_pp": 0.7839134324457042
+    },
+    {
+      "group": "E05",
+      "dataset": "dexter_c50",
+      "threshold": 0.7,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap_comb",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.9194353304824504,
+      "f1_std": 0.002343263744977511,
+      "published_f1": 0.9203079770867713,
+      "digitization_tolerance": 0.001,
+      "delta_pp": -0.0872646604320848
+    },
+    {
+      "group": "E05",
+      "dataset": "dexter_c100",
+      "threshold": 0.3,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.9240925029726808,
+      "f1_std": 0.0017862626356955629,
+      "published_f1": 0.9156105697850059,
+      "digitization_tolerance": 0.001,
+      "delta_pp": 0.8481933187674873
+    },
+    {
+      "group": "E05",
+      "dataset": "dexter_c100",
+      "threshold": 0.5,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.931670195123721,
+      "f1_std": 0.0024697738864903457,
+      "published_f1": 0.9287788711732502,
+      "digitization_tolerance": 0.001,
+      "delta_pp": 0.2891323950470759
+    },
+    {
+      "group": "E05",
+      "dataset": "dexter_c100",
+      "threshold": 0.7,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.9154605278067859,
+      "f1_std": 0.004359706036922585,
+      "published_f1": 0.9189823592954999,
+      "digitization_tolerance": 0.001,
+      "delta_pp": -0.3521831488713989
+    },
+    {
+      "group": "E05",
+      "dataset": "musicbrainz",
+      "threshold": 0.35,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.8632960851979212,
+      "f1_std": 0.003366829148311136,
+      "published_f1": 0.8644004279578349,
+      "digitization_tolerance": 0.001,
+      "delta_pp": -0.11043427599136679
+    },
+    {
+      "group": "E05",
+      "dataset": "musicbrainz",
+      "threshold": 0.4,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.8508775589782019,
+      "f1_std": 0.0016316380108537339,
+      "published_f1": 0.8504345233107296,
+      "digitization_tolerance": 0.001,
+      "delta_pp": 0.04430356674723912
+    },
+    {
+      "group": "E05",
+      "dataset": "musicbrainz",
+      "threshold": 0.45,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.8109916546424449,
+      "f1_std": 0.0032738110870914237,
+      "published_f1": 0.8098075358072917,
+      "digitization_tolerance": 0.001,
+      "delta_pp": 0.11841188351532361
+    },
+    {
+      "group": "E05",
+      "dataset": "wdc",
+      "threshold": -1.0,
+      "method": "graphcr",
+      "features": "f01",
+      "strategy": "bootstrap",
+      "budget": 2000,
+      "noise": 0.0,
+      "repetitions": 3,
+      "seeds": [
+        31,
+        41,
+        59
+      ],
+      "f1_mean": 0.9783747994058745,
+      "f1_std": 0.00034220057352580657,
+      "published_f1": 0.9128713395021143,
+      "digitization_tolerance": 0.001,
+      "delta_pp": 6.550345990376016
+    }
+  ]
+}

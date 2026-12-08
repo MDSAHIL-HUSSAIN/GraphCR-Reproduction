@@ -1,0 +1,229 @@
+{
+  "arms": {
+    "character_tfidf": {
+      "arm": "character_tfidf",
+      "dataset": "dexter_c100",
+      "edge_count": 14083,
+      "embedding": {},
+      "evidence_seconds": 0.9194678999483585,
+      "feature_count": 11,
+      "feature_sha256": "b1461addb3929ad7c6adc85149e4326a4b45df3b99d0487cb233c05f5493bae4",
+      "fit_seconds": 0.046456600073724985,
+      "fitted_rows": 2000,
+      "historical": {
+        "graphcr": {
+          "f1": 0.9161071594761683,
+          "fn": 2233,
+          "fp": 291,
+          "precision": 0.9793206367254121,
+          "recall": 0.8605595104283752,
+          "tp": 13781
+        },
+        "robust": {
+          "f1": 0.9228104074357864,
+          "fn": 2164,
+          "fp": 153,
+          "precision": 0.9890737699064486,
+          "recall": 0.8648682402897465,
+          "tp": 13850
+        }
+      },
+      "id": "dexter_c100_0.7_31",
+      "identity": "1a65982d9ddb029ed0b622361a8d232e30e2d82baa26bb16e5435bbc87eca3df",
+      "input_graph_sha256": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+      "metrics": {
+        "graphcr": {
+          "f1": 0.9134344205182654,
+          "fn": 2249,
+          "fp": 360,
+          "precision": 0.9745132743362832,
+          "recall": 0.8595603846634196,
+          "tp": 13765
+        },
+        "robust": {
+          "f1": 0.9229590647170502,
+          "fn": 2159,
+          "fp": 154,
+          "precision": 0.9890070668855736,
+          "recall": 0.8651804670912951,
+          "tp": 13855
+        }
+      },
+      "new_queries": 0,
+      "oracle_labels": 2000,
+      "oracle_sha256": "793c7ac547df169a5a1be816fd7570f0653d7f3d221156499fa156214d9516d4",
+      "params": {
+        "bootstrap": false,
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "min_samples_split": 7,
+        "n_estimators": 14,
+        "n_jobs": 1,
+        "random_state": 31
+      },
+      "params_source": "research/refinement_runs/parallel_stage/logs/dexter_c100_0.7_31.log",
+      "prepared_seconds": 3.267794100102037,
+      "records": 8123,
+      "records_with_text": 8123,
+      "repair_seconds": 1.065803999779746,
+      "seed": 31,
+      "threshold": 0.7,
+      "training_rows_sha256": "b2b3c12a9fd37a22fdbf65f1d1b3255eae8ce88ebbb99e2cb026f9134683b770",
+      "training_source": "verified classifier-campaign receipt (cb4a260cb8005ee314bbf6361486f807ad8f2d14ca6829a262419fc65dfc2e3a)",
+      "unique_texts": 7555
+    },
+    "graph_only": {
+      "arm": "graph_only",
+      "dataset": "dexter_c100",
+      "edge_count": 14083,
+      "embedding": {},
+      "evidence_seconds": 8.00006091594696e-07,
+      "feature_count": 10,
+      "feature_sha256": "b1461addb3929ad7c6adc85149e4326a4b45df3b99d0487cb233c05f5493bae4",
+      "fit_seconds": 0.040528499986976385,
+      "fitted_rows": 2000,
+      "historical": {
+        "graphcr": {
+          "f1": 0.9161071594761683,
+          "fn": 2233,
+          "fp": 291,
+          "precision": 0.9793206367254121,
+          "recall": 0.8605595104283752,
+          "tp": 13781
+        },
+        "robust": {
+          "f1": 0.9228104074357864,
+          "fn": 2164,
+          "fp": 153,
+          "precision": 0.9890737699064486,
+          "recall": 0.8648682402897465,
+          "tp": 13850
+        }
+      },
+      "id": "dexter_c100_0.7_31",
+      "identity": "1a65982d9ddb029ed0b622361a8d232e30e2d82baa26bb16e5435bbc87eca3df",
+      "input_graph_sha256": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+      "metrics": {
+        "graphcr": {
+          "f1": 0.9143881072471463,
+          "fn": 2236,
+          "fp": 344,
+          "precision": 0.9756408440730775,
+          "recall": 0.860372174347446,
+          "tp": 13778
+        },
+        "robust": {
+          "f1": 0.9229898074745186,
+          "fn": 2159,
+          "fp": 153,
+          "precision": 0.9890776699029126,
+          "recall": 0.8651804670912951,
+          "tp": 13855
+        }
+      },
+      "new_queries": 0,
+      "oracle_labels": 2000,
+      "oracle_sha256": "793c7ac547df169a5a1be816fd7570f0653d7f3d221156499fa156214d9516d4",
+      "params": {
+        "bootstrap": false,
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "min_samples_split": 7,
+        "n_estimators": 14,
+        "n_jobs": 1,
+        "random_state": 31
+      },
+      "params_source": "research/refinement_runs/parallel_stage/logs/dexter_c100_0.7_31.log",
+      "prepared_seconds": 3.267794100102037,
+      "records": 8123,
+      "records_with_text": 8123,
+      "repair_seconds": 0.9078359000850469,
+      "seed": 31,
+      "threshold": 0.7,
+      "training_rows_sha256": "b2b3c12a9fd37a22fdbf65f1d1b3255eae8ce88ebbb99e2cb026f9134683b770",
+      "training_source": "verified classifier-campaign receipt (cb4a260cb8005ee314bbf6361486f807ad8f2d14ca6829a262419fc65dfc2e3a)",
+      "unique_texts": 7555
+    },
+    "minilm": {
+      "arm": "minilm",
+      "dataset": "dexter_c100",
+      "edge_count": 14083,
+      "embedding": {
+        "artifact_sha256": "4712b5a27a9281f301692681dfb425092a85cf1e784f6a7f34a5ae343dd0e026",
+        "key": "c091e55bdba44cfc52679fcbc8c653dfc30725e719018ff379d11ac92dae0119",
+        "original_seconds": 25.780234100064263
+      },
+      "evidence_seconds": 25.91566860000603,
+      "feature_count": 11,
+      "feature_sha256": "b1461addb3929ad7c6adc85149e4326a4b45df3b99d0487cb233c05f5493bae4",
+      "fit_seconds": 0.05119209992699325,
+      "fitted_rows": 2000,
+      "historical": {
+        "graphcr": {
+          "f1": 0.9161071594761683,
+          "fn": 2233,
+          "fp": 291,
+          "precision": 0.9793206367254121,
+          "recall": 0.8605595104283752,
+          "tp": 13781
+        },
+        "robust": {
+          "f1": 0.9228104074357864,
+          "fn": 2164,
+          "fp": 153,
+          "precision": 0.9890737699064486,
+          "recall": 0.8648682402897465,
+          "tp": 13850
+        }
+      },
+      "id": "dexter_c100_0.7_31",
+      "identity": "1a65982d9ddb029ed0b622361a8d232e30e2d82baa26bb16e5435bbc87eca3df",
+      "input_graph_sha256": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+      "metrics": {
+        "graphcr": {
+          "f1": 0.9153815474607817,
+          "fn": 2243,
+          "fp": 303,
+          "precision": 0.9784709393207333,
+          "recall": 0.8599350568252779,
+          "tp": 13771
+        },
+        "robust": {
+          "f1": 0.9228975076636012,
+          "fn": 2165,
+          "fp": 149,
+          "precision": 0.9893556222317474,
+          "recall": 0.8648057949294368,
+          "tp": 13849
+        }
+      },
+      "new_queries": 0,
+      "oracle_labels": 2000,
+      "oracle_sha256": "793c7ac547df169a5a1be816fd7570f0653d7f3d221156499fa156214d9516d4",
+      "params": {
+        "bootstrap": false,
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "min_samples_split": 7,
+        "n_estimators": 14,
+        "n_jobs": 1,
+        "random_state": 31
+      },
+      "params_source": "research/refinement_runs/parallel_stage/logs/dexter_c100_0.7_31.log",
+      "prepared_seconds": 3.267794100102037,
+      "records": 8123,
+      "records_with_text": 8123,
+      "repair_seconds": 1.097643399843946,
+      "seed": 31,
+      "threshold": 0.7,
+      "training_rows_sha256": "b2b3c12a9fd37a22fdbf65f1d1b3255eae8ce88ebbb99e2cb026f9134683b770",
+      "training_source": "verified classifier-campaign receipt (cb4a260cb8005ee314bbf6361486f807ad8f2d14ca6829a262419fc65dfc2e3a)",
+      "unique_texts": 7555
+    }
+  },
+  "id": "dexter_c100_0.7_31",
+  "status": "verified"
+}

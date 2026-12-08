@@ -1,0 +1,12 @@
+{
+  "active": null,
+  "completed_seconds": {},
+  "failed": {},
+  "pid": 104848,
+  "queued": [
+    "wdc_-1_31",
+    "dexter_c0_0.3_31"
+  ],
+  "status": "waiting_for_memory",
+  "updated_epoch": 1796658340.9115798
+}

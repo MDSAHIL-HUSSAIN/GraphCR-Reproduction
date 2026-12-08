@@ -1,0 +1,34 @@
+{
+  "active_count": 12,
+  "authorized_deadline_utc": 1796714950.7175448,
+  "baseline_active_count": 0,
+  "campaign_status": "running",
+  "completed_count": 111,
+  "dry_run": true,
+  "failed_count": 0,
+  "generated_utc": 1796630436.4806864,
+  "paper_followup_service_active": false,
+  "preservation": {
+    "logs": [
+      "logs/cloud/scheduler.out.log",
+      "logs/cloud/scheduler.err.log",
+      "logs/cloud/experiments/"
+    ],
+    "progress": "results/cloud/progress.json",
+    "result_disk": "persistent boot disk retained",
+    "vm_resource": "instance retained; poweroff only"
+  },
+  "queued_count": 931,
+  "reason": "post_scope_verification",
+  "shutdown_eligible": false,
+  "shutdown_will_execute": false,
+  "validation": {
+    "cloud_owned_remaining": 943,
+    "cloud_owned_total": 960,
+    "issues": [],
+    "missing_progress_shards": [],
+    "valid": true,
+    "valid_cloud_completed_shards": 17,
+    "valid_completed_shards": 124
+  }
+}

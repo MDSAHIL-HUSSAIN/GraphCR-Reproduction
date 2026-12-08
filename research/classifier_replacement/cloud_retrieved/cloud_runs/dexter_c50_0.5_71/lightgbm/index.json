@@ -1,0 +1,11 @@
+{
+  "files": {
+    "classifier.joblib": "f109efefd0c57feb4e01415ee2c77c60b67e56bad45be813525c5279a00b3aaf",
+    "decisions.json.gz": "0d7ad05486d9adce7f93f09fac6b6403d0ac873449e73e093cb76528e5732587",
+    "graphcr.json.gz": "c22fdbe6e7b70d6671ef6e7c1ef3c7cfbcba24d9896d6cbcd2bd25a1933d5208",
+    "result.json": "d59bc62bd6c45c28e778dd4ba64d65dfcb0290a1bdf49f630c66e750b8a4545e",
+    "training.json.gz": "f4fa97c82cc6c48e24dbb0ce06c9cce4eb41626232573e0434dcd9e14bf49797",
+    "v1.json.gz": "871ff20320ac95f81c9a7a71c17ef6eba067e7f7343cdea39aef715b36f1e7b8"
+  },
+  "key": "573579859bcd22c99c4513218103bb30756cbb1f8252be57d0a9399dc7926d10"
+}

@@ -1,0 +1,34 @@
+{
+  "by_seed": {},
+  "by_seed_f1_sd": null,
+  "development": {
+    "average_over_v1": {},
+    "consistent_average_over_average": {},
+    "consistent_average_over_v1": {},
+    "f1_over_consistent_average": {},
+    "f1_over_graphcr": {},
+    "f1_over_signed": {},
+    "f1_over_v1": {},
+    "signed_over_consistent_average": {},
+    "signed_over_v1": {}
+  },
+  "development_arms": 0,
+  "repeated": {
+    "average_over_v1": {},
+    "consistent_average_over_average": {},
+    "consistent_average_over_v1": {},
+    "f1_over_consistent_average": {},
+    "f1_over_graphcr": {},
+    "f1_over_signed": {},
+    "f1_over_v1": {},
+    "signed_over_consistent_average": {},
+    "signed_over_v1": {}
+  },
+  "repeated_arms": 0,
+  "repeated_strata": {
+    "corpus": {},
+    "dataset": {}
+  },
+  "rows": [],
+  "status": "feasibility_failed"
+}

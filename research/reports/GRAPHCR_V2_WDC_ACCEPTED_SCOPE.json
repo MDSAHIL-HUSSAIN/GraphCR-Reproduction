@@ -1,0 +1,149 @@
+{
+  "A": {
+    "scopes": {
+      "discarded_direct": {
+        "fp": 5,
+        "tp": 76
+      },
+      "disconnected": {
+        "fp": 40193,
+        "tp": 8
+      },
+      "same_raw_other": {
+        "fp": 25,
+        "tp": 80
+      }
+    },
+    "unit_or_pack_only_title_keys": {},
+    "witnesses": []
+  },
+  "B": {
+    "scopes": {
+      "discarded_direct": {
+        "fp": 4,
+        "tp": 74
+      },
+      "disconnected": {
+        "fp": 40243,
+        "tp": 18
+      },
+      "same_raw_other": {
+        "fp": 33,
+        "tp": 77
+      }
+    },
+    "unit_or_pack_only_title_keys": {},
+    "witnesses": []
+  },
+  "C": {
+    "scopes": {
+      "discarded_direct": {
+        "fp": 4,
+        "tp": 81
+      },
+      "disconnected": {
+        "fp": 793,
+        "tp": 5
+      },
+      "same_raw_other": {
+        "fp": 16,
+        "tp": 83
+      }
+    },
+    "unit_or_pack_only_title_keys": {
+      "fp": 356
+    },
+    "witnesses": [
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD ",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS 10 Pack "
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD ",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS,  New 461135-S21 SAS 5 Pack Wholesale Price 461135-S21-5Pack "
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD ",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD  HP 461135-S21 Part# -461135-S21"
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD ",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS,  New 461135-S21 SAS 10 Pack Wholesale Price 461135-S21-10Pack "
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD ",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD  "
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD ",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS,  New 461135-S21 SAS 2 Pack Wholesale Price 461135-S21-2Pack "
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS 5 Pack  HP 461135-B21 Part# -461135-B21-5Pack",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS 10 Pack "
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS 5 Pack  HP 461135-B21 Part# -461135-B21-5Pack",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS,  New 461135-S21 SAS 5 Pack Wholesale Price 461135-S21-5Pack "
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS 5 Pack  HP 461135-B21 Part# -461135-B21-5Pack",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS HDD  HP 461135-S21 Part# -461135-S21"
+      },
+      {
+        "one": " 461135-B21 HP 750-GB 3G 7.2K 3.5 DP SAS 5 Pack  HP 461135-B21 Part# -461135-B21-5Pack",
+        "shared_title_keys": [
+          "750gb"
+        ],
+        "shared_typed_model": [],
+        "shared_typed_part": [],
+        "two": " 461135-S21 HP 750-GB 3G 7.2K 3.5 DP SAS,  New 461135-S21 SAS 10 Pack Wholesale Price 461135-S21-10Pack "
+      }
+    ]
+  }
+}

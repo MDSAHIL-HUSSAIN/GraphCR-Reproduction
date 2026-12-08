@@ -1,0 +1,77 @@
+{
+  "arm": "minilm",
+  "dataset": "wdc",
+  "edge_count": 4718,
+  "embedding": {
+    "artifact_sha256": "bfe411195c93b0d8602674f551b597dd88da4491672c5737558c48785bfb35c3",
+    "key": "c50ab794a12d81c3f581d5d16ebff895e4192c085751a6acab6950ec88e50024",
+    "original_seconds": 51.298122100066394
+  },
+  "evidence_seconds": 51.39694170001894,
+  "feature_count": 11,
+  "feature_sha256": "34404f15d26417f3b4c24dd4d59c1a2314c57b6b53dd2152786d5a19983c62f0",
+  "fit_seconds": 0.01728000002913177,
+  "fitted_rows": 1988,
+  "historical": {
+    "graphcr": {
+      "f1": 0.97876233418284,
+      "fn": 314,
+      "fp": 11,
+      "precision": 0.9985333333333334,
+      "recall": 0.9597590670255031,
+      "tp": 7489
+    },
+    "robust": {
+      "f1": 0.9803998431987456,
+      "fn": 300,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9615532487504805,
+      "tp": 7503
+    }
+  },
+  "id": "wdc_-1_31",
+  "identity": "873fdb779aaf5c845d0deb301198ad56a615b1e5c69bbffd128bda2cee8bcf89",
+  "input_graph_sha256": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+  "metrics": {
+    "graphcr": {
+      "f1": 0.9784510905054199,
+      "fn": 311,
+      "fp": 19,
+      "precision": 0.9974703767807216,
+      "recall": 0.9601435345379982,
+      "tp": 7492
+    },
+    "robust": {
+      "f1": 0.9803998431987456,
+      "fn": 300,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9615532487504805,
+      "tp": 7503
+    }
+  },
+  "new_queries": 0,
+  "oracle_labels": 2000,
+  "oracle_sha256": "1a48b099ce22926017382b9d34162469f693cf7c6182fd2209ecc4d08fb5a821",
+  "params": {
+    "bootstrap": false,
+    "max_depth": 18,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 7,
+    "n_jobs": 1,
+    "random_state": 31
+  },
+  "params_source": "research/refinement_runs/parallel_stage/logs/wdc_-1_31.log",
+  "prepared_seconds": 2.55368490004912,
+  "records": 5534,
+  "records_with_text": 5534,
+  "repair_seconds": 0.5035979999229312,
+  "seed": 31,
+  "threshold": -1,
+  "training_rows_sha256": "210823b3af0f18a595551febfa85d3c74c141ad600e783391ce8842db507456d",
+  "training_source": "verified classifier-campaign receipt (a8829203a6555728d34f76a8f27f822239a6532c18b4d07115ab1c16b7253493)",
+  "unique_texts": 5452
+}

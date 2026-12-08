@@ -1,0 +1,521 @@
+{
+  "dexter_c0_0.3_31": {
+    "field_strata": {
+      "ledger": {
+        "all": {
+          "pairs": 2000,
+          "precision": 0.592,
+          "true": 1184
+        },
+        "raw_model_agreement": {
+          "pairs": 191,
+          "precision": 0.7958115183246073,
+          "true": 152
+        },
+        "raw_model_disagreement": {
+          "pairs": 103,
+          "precision": 0.5728155339805825,
+          "true": 59
+        },
+        "raw_model_missing": {
+          "pairs": 1706,
+          "precision": 0.5703399765533411,
+          "true": 973
+        }
+      },
+      "retrieved": {
+        "all": {
+          "pairs": 255935,
+          "precision": 0.04787934436478012,
+          "true": 12254
+        },
+        "raw_model_agreement": {
+          "pairs": 3996,
+          "precision": 0.7042042042042042,
+          "true": 2814
+        },
+        "raw_model_disagreement": {
+          "pairs": 78668,
+          "precision": 0.025080083388417145,
+          "true": 1973
+        },
+        "raw_model_missing": {
+          "pairs": 173271,
+          "precision": 0.043094343542774034,
+          "true": 7467
+        }
+      },
+      "verified_implied": {
+        "all": {
+          "pairs": 2999925,
+          "precision": 0.013498004116769586,
+          "true": 40493
+        },
+        "raw_model_agreement": {
+          "pairs": 4184,
+          "precision": 0.6725621414913958,
+          "true": 2814
+        },
+        "raw_model_disagreement": {
+          "pairs": 786884,
+          "precision": 0.006793885756985782,
+          "true": 5346
+        },
+        "raw_model_missing": {
+          "pairs": 2208857,
+          "precision": 0.014637887377951584,
+          "true": 32333
+        }
+      }
+    },
+    "raw_counts": {
+      "<page title>": 21023,
+      "brand": 15333,
+      "brand name": 83,
+      "manufacturer": 1222,
+      "manufacturer part number": 112,
+      "model": 13503,
+      "model id": 416,
+      "model number": 9
+    },
+    "records": 21023,
+    "title_accessory_tokens": 996,
+    "title_bundle_tokens": 3694
+  },
+  "musicbrainz_0.35_31": {
+    "field_strata": {
+      "ledger": {
+        "album_agreement": {
+          "pairs": 293,
+          "precision": 1.0,
+          "true": 293
+        },
+        "album_disagreement": {
+          "pairs": 396,
+          "precision": 0.5050505050505051,
+          "true": 200
+        },
+        "album_missing": {
+          "pairs": 1311,
+          "precision": 0.3707093821510298,
+          "true": 486
+        },
+        "all": {
+          "pairs": 2000,
+          "precision": 0.4895,
+          "true": 979
+        },
+        "artist_agreement": {
+          "pairs": 417,
+          "precision": 0.9592326139088729,
+          "true": 400
+        },
+        "artist_disagreement": {
+          "pairs": 846,
+          "precision": 0.1536643026004728,
+          "true": 130
+        },
+        "artist_missing": {
+          "pairs": 737,
+          "precision": 0.6092265943012212,
+          "true": 449
+        },
+        "length_agreement": {
+          "pairs": 0,
+          "precision": null,
+          "true": 0
+        },
+        "length_disagreement": {
+          "pairs": 1859,
+          "precision": 0.4954276492738031,
+          "true": 921
+        },
+        "length_missing": {
+          "pairs": 141,
+          "precision": 0.41134751773049644,
+          "true": 58
+        },
+        "number_agreement": {
+          "pairs": 639,
+          "precision": 0.9154929577464789,
+          "true": 585
+        },
+        "number_disagreement": {
+          "pairs": 1350,
+          "precision": 0.2896296296296296,
+          "true": 391
+        },
+        "number_missing": {
+          "pairs": 11,
+          "precision": 0.2727272727272727,
+          "true": 3
+        },
+        "title_agreement": {
+          "pairs": 37,
+          "precision": 0.32432432432432434,
+          "true": 12
+        },
+        "title_disagreement": {
+          "pairs": 1951,
+          "precision": 0.495643259866735,
+          "true": 967
+        },
+        "title_missing": {
+          "pairs": 12,
+          "precision": 0.0,
+          "true": 0
+        }
+      },
+      "retrieved": {
+        "album_agreement": {
+          "pairs": 1211,
+          "precision": 0.6696944673823286,
+          "true": 811
+        },
+        "album_disagreement": {
+          "pairs": 146081,
+          "precision": 0.005777616527816759,
+          "true": 844
+        },
+        "album_missing": {
+          "pairs": 76918,
+          "precision": 0.014859980758730075,
+          "true": 1143
+        },
+        "all": {
+          "pairs": 224210,
+          "precision": 0.012479372017305205,
+          "true": 2798
+        },
+        "artist_agreement": {
+          "pairs": 6225,
+          "precision": 0.16899598393574297,
+          "true": 1052
+        },
+        "artist_disagreement": {
+          "pairs": 135585,
+          "precision": 0.002905926171774164,
+          "true": 394
+        },
+        "artist_missing": {
+          "pairs": 82400,
+          "precision": 0.016407766990291263,
+          "true": 1352
+        },
+        "length_agreement": {
+          "pairs": 440,
+          "precision": 0.0,
+          "true": 0
+        },
+        "length_disagreement": {
+          "pairs": 209370,
+          "precision": 0.012504179204279505,
+          "true": 2618
+        },
+        "length_missing": {
+          "pairs": 14400,
+          "precision": 0.0125,
+          "true": 180
+        },
+        "number_agreement": {
+          "pairs": 11906,
+          "precision": 0.12758273139593482,
+          "true": 1519
+        },
+        "number_disagreement": {
+          "pairs": 210428,
+          "precision": 0.00594027410800844,
+          "true": 1250
+        },
+        "number_missing": {
+          "pairs": 1876,
+          "precision": 0.015458422174840085,
+          "true": 29
+        },
+        "title_agreement": {
+          "pairs": 134,
+          "precision": 0.03731343283582089,
+          "true": 5
+        },
+        "title_disagreement": {
+          "pairs": 222681,
+          "precision": 0.01219232893690975,
+          "true": 2715
+        },
+        "title_missing": {
+          "pairs": 1395,
+          "precision": 0.05591397849462366,
+          "true": 78
+        }
+      },
+      "verified_implied": {
+        "album_agreement": {
+          "pairs": 1242,
+          "precision": 0.6529790660225443,
+          "true": 811
+        },
+        "album_disagreement": {
+          "pairs": 257649,
+          "precision": 0.0033145868992311245,
+          "true": 854
+        },
+        "album_missing": {
+          "pairs": 143176,
+          "precision": 0.00803905682516623,
+          "true": 1151
+        },
+        "all": {
+          "pairs": 402067,
+          "precision": 0.007003807823074264,
+          "true": 2816
+        },
+        "artist_agreement": {
+          "pairs": 6928,
+          "precision": 0.1519919168591224,
+          "true": 1053
+        },
+        "artist_disagreement": {
+          "pairs": 248059,
+          "precision": 0.001604457004180457,
+          "true": 398
+        },
+        "artist_missing": {
+          "pairs": 147080,
+          "precision": 0.00928066358444384,
+          "true": 1365
+        },
+        "length_agreement": {
+          "pairs": 680,
+          "precision": 0.0,
+          "true": 0
+        },
+        "length_disagreement": {
+          "pairs": 374962,
+          "precision": 0.007030045711298745,
+          "true": 2636
+        },
+        "length_missing": {
+          "pairs": 26425,
+          "precision": 0.006811731315042573,
+          "true": 180
+        },
+        "number_agreement": {
+          "pairs": 23602,
+          "precision": 0.06478264553851369,
+          "true": 1529
+        },
+        "number_disagreement": {
+          "pairs": 375164,
+          "precision": 0.003353200200445672,
+          "true": 1258
+        },
+        "number_missing": {
+          "pairs": 3301,
+          "precision": 0.008785216601029992,
+          "true": 29
+        },
+        "title_agreement": {
+          "pairs": 134,
+          "precision": 0.03731343283582089,
+          "true": 5
+        },
+        "title_disagreement": {
+          "pairs": 392930,
+          "precision": 0.006945257424986639,
+          "true": 2729
+        },
+        "title_missing": {
+          "pairs": 9003,
+          "precision": 0.009108075086082417,
+          "true": 82
+        }
+      }
+    },
+    "raw_counts": {
+      "album": 15596,
+      "artist": 15317,
+      "length": 18688,
+      "number": 19295,
+      "title": 19330
+    },
+    "records": 19375
+  },
+  "wdc_-1_31": {
+    "field_strata": {
+      "ledger": {
+        "Capacity_agreement": {
+          "pairs": 1466,
+          "precision": 0.9665757162346521,
+          "true": 1417
+        },
+        "Capacity_disagreement": {
+          "pairs": 46,
+          "precision": 1.0,
+          "true": 46
+        },
+        "Capacity_missing": {
+          "pairs": 488,
+          "precision": 0.9938524590163934,
+          "true": 485
+        },
+        "Spindle Speed_agreement": {
+          "pairs": 1353,
+          "precision": 0.9667405764966741,
+          "true": 1308
+        },
+        "Spindle Speed_disagreement": {
+          "pairs": 15,
+          "precision": 1.0,
+          "true": 15
+        },
+        "Spindle Speed_missing": {
+          "pairs": 632,
+          "precision": 0.9889240506329114,
+          "true": 625
+        },
+        "all": {
+          "pairs": 2000,
+          "precision": 0.974,
+          "true": 1948
+        },
+        "typed_part_agreement": {
+          "pairs": 234,
+          "precision": 1.0,
+          "true": 234
+        },
+        "typed_part_disagreement": {
+          "pairs": 1343,
+          "precision": 0.964259121370067,
+          "true": 1295
+        },
+        "typed_part_missing": {
+          "pairs": 423,
+          "precision": 0.9905437352245863,
+          "true": 419
+        }
+      },
+      "retrieved": {
+        "Capacity_agreement": {
+          "pairs": 23458,
+          "precision": 0.010827862562878337,
+          "true": 254
+        },
+        "Capacity_disagreement": {
+          "pairs": 18238,
+          "precision": 0.0008224586029169865,
+          "true": 15
+        },
+        "Capacity_missing": {
+          "pairs": 19588,
+          "precision": 0.0007147232999795794,
+          "true": 14
+        },
+        "Spindle Speed_agreement": {
+          "pairs": 27987,
+          "precision": 0.009218565762675528,
+          "true": 258
+        },
+        "Spindle Speed_disagreement": {
+          "pairs": 7873,
+          "precision": 0.0,
+          "true": 0
+        },
+        "Spindle Speed_missing": {
+          "pairs": 25424,
+          "precision": 0.0009833228445563246,
+          "true": 25
+        },
+        "all": {
+          "pairs": 61284,
+          "precision": 0.004617844788199204,
+          "true": 283
+        },
+        "typed_part_agreement": {
+          "pairs": 6,
+          "precision": 1.0,
+          "true": 6
+        },
+        "typed_part_disagreement": {
+          "pairs": 48574,
+          "precision": 0.00485856631119529,
+          "true": 236
+        },
+        "typed_part_missing": {
+          "pairs": 12704,
+          "precision": 0.003227329974811083,
+          "true": 41
+        }
+      },
+      "verified_implied": {
+        "Capacity_agreement": {
+          "pairs": 50314,
+          "precision": 0.005107922248280797,
+          "true": 257
+        },
+        "Capacity_disagreement": {
+          "pairs": 52338,
+          "precision": 0.00028659864725438496,
+          "true": 15
+        },
+        "Capacity_missing": {
+          "pairs": 57404,
+          "precision": 0.00026130583234617796,
+          "true": 15
+        },
+        "Spindle Speed_agreement": {
+          "pairs": 63770,
+          "precision": 0.0040614709110867175,
+          "true": 259
+        },
+        "Spindle Speed_disagreement": {
+          "pairs": 24876,
+          "precision": 0.0,
+          "true": 0
+        },
+        "Spindle Speed_missing": {
+          "pairs": 71410,
+          "precision": 0.0003921019465060916,
+          "true": 28
+        },
+        "all": {
+          "pairs": 160056,
+          "precision": 0.0017931224071574949,
+          "true": 287
+        },
+        "typed_part_agreement": {
+          "pairs": 6,
+          "precision": 1.0,
+          "true": 6
+        },
+        "typed_part_disagreement": {
+          "pairs": 124187,
+          "precision": 0.001932569431583016,
+          "true": 240
+        },
+        "typed_part_missing": {
+          "pairs": 35863,
+          "precision": 0.0011432395505116693,
+          "true": 41
+        }
+      }
+    },
+    "raw_counts": {
+      "Capacity": 3877,
+      "Part Number": 5534,
+      "Spindle Speed": 3420,
+      "brand": 5534,
+      "description": 4922,
+      "title": 5534
+    },
+    "raw_mismatches": {
+      "Capacity": 0,
+      "Part Number": 0,
+      "Spindle Speed": 0,
+      "brand": 0,
+      "description": 0,
+      "title": 0
+    },
+    "records": 5534,
+    "usable_parts": 4814
+  }
+}

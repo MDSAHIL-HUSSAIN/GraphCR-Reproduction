@@ -1,0 +1,121 @@
+{
+  "blocked_reconciliation": {
+    "clip_official_code_found_but_integration_unverified": 39,
+    "mscd_no_official_implementation_found": 156,
+    "total": 663,
+    "unpublished_feature_combinations_f05_f08": 468
+  },
+  "current_canonical_state": {
+    "blocked": 663,
+    "completed": 125,
+    "completed_preexisting": 8,
+    "postprocessing_pending": 1,
+    "queued": 1008,
+    "running": 12
+  },
+  "group_state": {
+    "E01": {
+      "completed": 13
+    },
+    "E02": {
+      "blocked": 468,
+      "completed": 49,
+      "queued": 419
+    },
+    "E03": {
+      "completed": 24,
+      "completed_preexisting": 8,
+      "queued": 202
+    },
+    "E04F6": {
+      "completed": 11,
+      "completed_preexisting": 5,
+      "queued": 101
+    },
+    "E04T4": {
+      "completed": 1,
+      "queued": 8
+    },
+    "E05": {
+      "blocked": 195,
+      "completed": 11,
+      "completed_preexisting": 5,
+      "queued": 179
+    },
+    "E06": {
+      "postprocessing_pending": 1
+    },
+    "E07": {
+      "completed": 49,
+      "completed_preexisting": 5,
+      "queued": 402,
+      "running": 12
+    },
+    "E08": {
+      "completed": 3,
+      "completed_preexisting": 3,
+      "queued": 33
+    }
+  },
+  "limitations": [
+    "The original three random seeds are unpublished; 31, 41 and 59 are declared deterministic replacements.",
+    "WDC was reconstructed from the published linkage protocol and public ALMSER features.",
+    "Cross-platform GraphCR numerical differences, including the material MusicBrainz difference, remain documented.",
+    "A complete Figure 8 cannot be claimed while CLIP/MSCD rows remain blocked."
+  ],
+  "logical_dispositions": {
+    "blocked_no_official_implementation": 156,
+    "blocked_official_code_integration_unverified": 39,
+    "blocked_unpublished_feature_definition": 468,
+    "completed_preexisting_kaggle": 8,
+    "completed_valid_shard": 125,
+    "postprocessing_pending_e05": 1,
+    "queued_cloud": 930,
+    "queued_official_followup": 78,
+    "running_cloud": 12,
+    "scientific_duplicate_reused": 390
+  },
+  "manifest_reconciliation": {
+    "canonical_blocked": 663,
+    "canonical_executable": 1154,
+    "canonical_unique_rows": 1817,
+    "current_graphcr_campaign_scope": 1054,
+    "difference_1544_minus_1054": {
+      "e01_dataset_validations": 13,
+      "e06_postprocessing": 1,
+      "err_louvain_followup": 78,
+      "preexisting_kaggle_completed": 8,
+      "scientific_duplicates": 390,
+      "total": 490
+    },
+    "expanded_reproduction_only_canonical": 189,
+    "logical_blocked_original": 663,
+    "logical_rows": 2207,
+    "logical_runnable_original": 1544,
+    "paper_required_blocked": 663,
+    "paper_required_canonical": 1628,
+    "paper_required_executable": 965,
+    "scientific_duplicates_removed": 390
+  },
+  "official_evidence": {
+    "clip": "https://github.com/dbs-leipzig/FAMER_Clustering",
+    "graphcr": "https://github.com/vicolinho/graphCR",
+    "mscd_ap_paper": "https://pubs.dbs.uni-leipzig.de/research/publications/extended-affinity-propagation-clustering-for-multi-source-entity-resolution",
+    "mscd_hac_paper": "https://www.scitepress.org/Papers/2021/106496/106496.pdf"
+  },
+  "paper_coverage": {
+    "Figure 4": "E02 GraphCR feature combinations f01-f04 runnable; f05-f08 blocked because definitions are unpublished.",
+    "Figure 5": "E03 bootstrap and bootstrap-ext GraphCR configurations scheduled.",
+    "Figure 6": "Perfect-oracle GraphCR portion scheduled; GPT-3.5 base/fine-tuned arms excluded without released labels/models.",
+    "Figure 7": "GraphCR scheduled; official err-louvain variants queued as follow-up; CLIP integration unverified; MSCD implementations unavailable.",
+    "Figure 8": "E06 Bayesian decision matrix remains partial until all Figure 7 methods are reproducible.",
+    "Figure 9": "E07 noise experiments scheduled for all expanded datasets; paper display focuses on MusicBrainz and Dexter C0.",
+    "Table 2 / Table 3 / Appendix A": "E01 dataset/linkage validation complete; published summary values mapped.",
+    "Table 4": "Perfect-oracle GraphCR portion scheduled; proprietary LLM oracle values are reference-only.",
+    "Table 5": "E08 budget-2000 runtime configurations scheduled for all 13 graphs."
+  },
+  "proprietary_llm_scope": {
+    "reason": "Prompts are described, but cached labels, exact API snapshots, fine-tuned models, and original stochastic outputs are not released; exact experiment count is not fabricated.",
+    "status": "excluded_not_enumerated_in_2207"
+  }
+}

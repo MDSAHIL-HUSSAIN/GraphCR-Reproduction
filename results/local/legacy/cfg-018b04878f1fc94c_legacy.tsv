@@ -1,0 +1,1 @@
+DS-C0	True	0.0	perfect	bootstrap_comb	0.7	500	20	1.0	0.852	['pagerank', 'closeness', 'betweenness', 'cluster_coefficient', 'normal_link_ratio', 'strong_link_ratio', 'sim', 'bridges', 'betweenness', 'complete_ratio']	368546	314919	74972	53627	0.8077103600749953	0.8544903485589316	0.8304420802255164

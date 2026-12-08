@@ -1,0 +1,33 @@
+{
+  "config": {
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "comparison": "Seed-31 candidates, full verified atom windows and endpoint order are immutable. The continuation gate is measured on C vs frozen V1 partitions and seeded diagnostics, not on the proposal-pool macro precision.",
+    "development_seed": 31,
+    "max_musicbrainz_loss_vs_A_pp": 0.25,
+    "max_single_graph_loss_pp": 0.5,
+    "min_macro_gain_pp": 0.5,
+    "min_product_macro_gain_pp": 0.2,
+    "min_product_variants_improved": 2,
+    "pathological_cluster_min_size": 500,
+    "pathological_merge_max_precision": 0.1,
+    "pathological_merge_min_pairs": 10000,
+    "recovery_arm": "f1",
+    "retrieval_policy": "Do not expand candidates within this controlled comparison.",
+    "support_neighbors": 5,
+    "support_quantile": 0.95,
+    "support_scale_floor": 0.1,
+    "typed_policy": "Products require observable typed support and ledger neighborhood support. Discarded original record edges can supply the support anchor. MusicBrainz retains the native title, artist, album, duration and track verifier because no catalogue identifier semantics apply.",
+    "unknown_evidence": "Score exactly zero for abstained individual comparisons. Keep the original fragment windows, counts, exposure caps and optimizer.",
+    "version": "2.1.0-development"
+  },
+  "frozen_recovery": "e9a075d9a631a014c2d951fde6f927b35ce044e9d6b480ce59154e7be8de0fe5",
+  "source": {
+    "local.py": "f1bf9c8b4e2577ef780ae5ba99fe46c5ed0456d693ca2dc77363f16678c21fbe",
+    "protocol.json": "b69ab4c51b371f7104243cf4c9d527a63ea6f5a37144a13ecc73a6fcce9ebd72",
+    "verifier.py": "db1308859be1aed948aa50928c6f98864b56855719a8855b8489897190ed1045"
+  }
+}

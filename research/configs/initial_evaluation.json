@@ -1,0 +1,15 @@
+{
+  "method": "Impact GraphCR",
+  "version": "0.1.0",
+  "phase": "initial",
+  "seeds": [31],
+  "labeling_budget": 2000,
+  "oracle": "perfect",
+  "noise_ratio": 0.0,
+  "observed_pilot": 600,
+  "missing_pilot": 200,
+  "trees": 64,
+  "audit_sample": 12,
+  "sweeps": 3,
+  "minimum_available_gib": 2.0
+}

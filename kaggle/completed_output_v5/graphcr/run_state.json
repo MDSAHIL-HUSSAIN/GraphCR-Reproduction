@@ -1,0 +1,37 @@
+{
+  "completed": {
+    "e03-dexter_c0-0p3-f01-bootstrap_comb-2000-0p0-graphcr-41": {
+      "configuration_hash": "557db6817e49c15a4ba1b810b1dba54d70a1b18cccdab94491b116c35281f021",
+      "finished": 1796589869.2103324
+    },
+    "e03-dexter_c100-0p3-f01-bootstrap_comb-1500-0p0-graphcr-59": {
+      "configuration_hash": "930a33bf386e263b394d68f557d46e06fa3d93f89ae8628a36b70d6ad50f27e1",
+      "finished": 1796590107.84386
+    },
+    "e03-musicbrainz-0p4-f01-bootstrap-2000-0p0-graphcr-41": {
+      "configuration_hash": "807cc96a571c9b7a424548681bda0c07ace920ba33957644958d396b5c3617a1",
+      "finished": 1796590277.0922308
+    },
+    "e03-wdc--1-f01-bootstrap-2000-0p0-graphcr-31": {
+      "configuration_hash": "422a2c921ed7919c2763bcf038123e331237ef36c373d936bdcf677b1ab46901",
+      "finished": 1796590506.614514
+    },
+    "e03-wdc--1-f01-bootstrap_comb-1500-0p0-graphcr-31": {
+      "configuration_hash": "5d7673b99dad2bd69e9cd0dbc15e2f18de5161d148da903b04298758cc4456a1",
+      "finished": 1796590396.1540623
+    }
+  },
+  "environment": {
+    "cpu_count": 4,
+    "networkx": "3.7",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1"
+  },
+  "failed": {},
+  "running": {}
+}

@@ -1,0 +1,79 @@
+{
+  "baseline": {
+    "graphcr": {
+      "f1": 0.97876233418284,
+      "fn": 314,
+      "fp": 11,
+      "precision": 0.9985333333333334,
+      "recall": 0.9597590670255031,
+      "tp": 7489
+    },
+    "robust": {
+      "f1": 0.9803998431987456,
+      "fn": 300,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9615532487504805,
+      "tp": 7503
+    }
+  },
+  "cached_features_sha256": null,
+  "components": 1817,
+  "dataset": "wdc",
+  "edge_diagnostics": {
+    "average_precision": 0.9980138838478445,
+    "bins": [
+      [
+        9,
+        2718,
+        0.9979245447374885,
+        0.9970566593083149
+      ]
+    ],
+    "brier": 0.002941650702633859,
+    "expected_calibration_error": 0.0008678854291735983,
+    "f1": 0.9985261606484893,
+    "fn": 0,
+    "fp": 8,
+    "log_loss": 0.021030001909629028,
+    "positives": 2710,
+    "precision": 0.9970566593083149,
+    "recall": 1.0,
+    "roc_auc": 0.5464944649446495,
+    "tp": 2710,
+    "unqueried_edges": 2718
+  },
+  "feature_seconds": 8.283595676000019,
+  "feature_sha256": "34404f15d26417f3b4c24dd4d59c1a2314c57b6b53dd2152786d5a19983c62f0",
+  "fit_seconds": 0.15371234599999184,
+  "graphcr": {
+    "f1": 0.9771778821074596,
+    "fn": 310,
+    "fp": 40,
+    "precision": 0.9946900305323244,
+    "recall": 0.9602716903754966,
+    "tp": 7493
+  },
+  "id": "wdc_-1_31",
+  "inference_resolution_seconds": 0.22568915100001163,
+  "input_graph_checksum": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+  "model": "lightgbm",
+  "new_queries": 0,
+  "oracle_labels": 2000,
+  "original_config_hash": "6885543defdbf5a5525450ffc6c1868b5f591767d0434c8c3351c934a174516b",
+  "peak_worker_bytes": 247439360,
+  "records": 5534,
+  "reference_sha256": "4db9b9f3694189d4c296237e9d7aacf5336969e8081c2ddcc99c73462ff13a2a",
+  "refine_seconds": 1.0740161479999983,
+  "robust": {
+    "f1": 0.9803998431987456,
+    "fn": 300,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.9615532487504805,
+    "tp": 7503
+  },
+  "seed": 31,
+  "supervised_rows": 1988,
+  "threshold": -1
+}

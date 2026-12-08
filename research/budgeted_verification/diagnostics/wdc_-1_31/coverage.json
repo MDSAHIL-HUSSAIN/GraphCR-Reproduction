@@ -1,0 +1,11 @@
+{
+  "candidate_connected_additional_true_pair_ceiling": 259,
+  "candidate_fragment_pairs": 42,
+  "direct_candidate_true_pair_mass": 259,
+  "id": "wdc_-1_31",
+  "identity": "8dbf16cd4c97de1d9b61ba470487ef1aad95ac9bb1b08c028c2bee5708d47bf7",
+  "missed_across_filtered_within_raw": 259,
+  "missed_across_raw": 41,
+  "missed_within_filtered": 0,
+  "raw_component_recall_ceiling": 0.9947456106625657
+}

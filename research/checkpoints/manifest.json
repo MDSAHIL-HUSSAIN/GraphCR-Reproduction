@@ -1,0 +1,460 @@
+{
+  "jobs": [
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "ba9331ee4dd41545b853686d51290893ba2d753c92328ca42dd0dae114bf0bb0",
+      "dataset": "wdc",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "wdc_-1_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-WDC/threshold_-1",
+      "input_graph_checksum": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": -1
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "41ddfd532c73c0661e4bf506799aafe6ac888ac721a1a0e028fa39597068de16",
+      "dataset": "musicbrainz",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "musicbrainz_0.35_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.35",
+      "input_graph_checksum": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.35
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "2a1fee77591bbee569fe09738d6da06a20d3460f09fd4c9db59b2f108630eeff",
+      "dataset": "musicbrainz",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "musicbrainz_0.4_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.40",
+      "input_graph_checksum": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.4
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "0a1ea674b7b0498a1f22ae838921b3184b1a3e493b0f868793ab0e9369fca5c5",
+      "dataset": "musicbrainz",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "musicbrainz_0.45_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.45",
+      "input_graph_checksum": "462d5e267123a396b0d0484375469aa1a67ca95e5ac72630a5793b82f5c787fd",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.45
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "bf73db901b3d3311189e7ca4531b367fe550b804258943350e17313fe0e40651",
+      "dataset": "dexter_c100",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c100_0.3_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.3",
+      "input_graph_checksum": "a133290d87ff6678b491fa3bc08d8701f177c2c365230bf31ca37dca9f68259f",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.3
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "14e4db4233a3eb148d74cf175d7d925f090686b33bf5796d39a51775c3ac3bcd",
+      "dataset": "dexter_c100",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c100_0.5_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.5",
+      "input_graph_checksum": "eb9bf99fade91c2561e9a9cae038d07dc624986ca9f38b6a5c79e031ddbbd2b9",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.5
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "600574a08f7078958111d6d519a133c1a0759295793e3b94fea9f34058e91483",
+      "dataset": "dexter_c100",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c100_0.7_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C100/DS-C100/SW_0.7",
+      "input_graph_checksum": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.7
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "98eab61ca97a214bbe9b5e3a264da3096b1a3959daee6de92261aebb3a373f76",
+      "dataset": "dexter_c50",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c50_0.3_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.3",
+      "input_graph_checksum": "2bbd25982bb69cc3a10324026718bedfdd1d16d64759df7cb4da1195f335b5fb",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.3
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "20b72ad9058701d8b889d4db326ce306818961d6890dc40dff0ed1708f252184",
+      "dataset": "dexter_c50",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c50_0.5_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.5",
+      "input_graph_checksum": "97985ae92fb1560aa7cefb916910307222be444232ae00da1e3bc6e23dc0c37d",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.5
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "74257dea8078cc9340625c58fb48b1eabaf25994f3302b57491444e7d2ffc139",
+      "dataset": "dexter_c50",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c50_0.7_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C50/DS-C50/SW_0.7",
+      "input_graph_checksum": "2700de65637c4fd4aa0ea9cad386fb88c0460cb4b2d9d63b92954fae81f48c6c",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.7
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "795bfc029ef1c7da5de8090b011dcfd77c73d574bdf6698b9444fa495a0a43cc",
+      "dataset": "dexter_c0",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c0_0.3_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.3",
+      "input_graph_checksum": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.3
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "ba187f26bb3e0308a175e75596f84076eb35578ce1df3e7a13bee41b86a68584",
+      "dataset": "dexter_c0",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c0_0.5_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.5",
+      "input_graph_checksum": "fd9a3b883f097e900a9307cbed8ddb0eb7302619ca683f8b8427d63756e4ae19",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.5
+    },
+    {
+      "config": {
+        "audit_sample": 12,
+        "labeling_budget": 2000,
+        "method": "Impact GraphCR",
+        "minimum_available_gib": 2.0,
+        "missing_pilot": 200,
+        "noise_ratio": 0.0,
+        "observed_pilot": 600,
+        "oracle": "perfect",
+        "phase": "initial",
+        "seed": 31,
+        "seeds": [
+          31
+        ],
+        "sweeps": 3,
+        "trees": 64,
+        "version": "0.1.0"
+      },
+      "config_hash": "1a9487d6010a71e7b8b51bf349d25d55ac02d3846fdeea7d99215f4c5b0ba18a",
+      "dataset": "dexter_c0",
+      "dependencies": {
+        "networkx": "2.8.7",
+        "numpy": "1.23.3",
+        "psutil": "5.9.5",
+        "scikit-learn": "1.1.2"
+      },
+      "id": "dexter_c0_0.7_31",
+      "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+      "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.7",
+      "input_graph_checksum": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+      "python": "3.10.11",
+      "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+      "threshold": 0.7
+    }
+  ],
+  "schema": 1
+}

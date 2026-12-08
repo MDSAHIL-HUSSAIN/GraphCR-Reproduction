@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0-development",
+  "seed": 31,
+  "labeling_budget": 2000,
+  "draws": 96,
+  "exact_limit": 5,
+  "restarts": 3,
+  "sweeps": 2,
+  "minimum_gain": 0.000001,
+  "models": [
+    {"center": 0.48, "strength": 0.85, "size_penalty": 0.04},
+    {"center": 0.50, "strength": 1.00, "size_penalty": 0.08},
+    {"center": 0.52, "strength": 1.15, "size_penalty": 0.12}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "inherits": "initial_evaluation.json",
+  "phase": "confirmed",
+  "seeds": [31, 41, 59],
+  "status": "draft_not_authorized_or_frozen",
+  "reuse_seed_31_only_if": "The method and protocol are unchanged and independent of initial outcomes."
+}

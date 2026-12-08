@@ -1,0 +1,2 @@
+DS-WDC	True	0.0	perfect	bootstrap	-1.0	1000	20	1.0	0.966	['pagerank', 'closeness', 'betweenness', 'cluster_coefficient', 'normal_link_ratio', 'strong_link_ratio', 'sim', 'bridges', 'betweenness', 'complete_ratio']	7803	7497	91	306	0.9880073800738007	0.9607843137254902	0.9742057046325776
+DS-WDC	True	0.0	perfect	bootstrap	-1.0	1000	20	1.0	0.966	['pagerank', 'closeness', 'betweenness', 'cluster_coefficient', 'normal_link_ratio', 'strong_link_ratio', 'sim', 'bridges', 'betweenness', 'complete_ratio']	7803	7497	94	306	0.9876169147674878	0.9607843137254902	0.974015850331298

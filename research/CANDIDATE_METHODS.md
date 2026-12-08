@@ -1,0 +1,4 @@
+# Candidate methods
+
+1. **Impact GraphCR, selected for this run.** Preserve recoverable connectors, use local F1-directed operations, and spend labels on uncertainty about the cross-pair mass of particular operations. Sparse aggregation makes the method practical on the laptop. Major risks are weak missing-pair priors, noisy residual corrections, and local search getting stuck. A same-pool and same-budget model-only cut ablation isolates the research claim.
+2. **F1-aware probabilistic partition repair, separate design.** Generate several full partitions and select queries by their expected effect on estimated F1. This can coordinate repairs across more than two groups. It depends heavily on candidate coverage and calibrated weights and costs more per component. It remains a separate candidate.

@@ -1,0 +1,21 @@
+{
+  "version": "2.1.0-development",
+  "development_seed": 31,
+  "arms": ["A", "B", "C"],
+  "recovery_arm": "f1",
+  "support_neighbors": 5,
+  "support_quantile": 0.95,
+  "support_scale_floor": 0.1,
+  "min_macro_gain_pp": 0.5,
+  "min_product_macro_gain_pp": 0.2,
+  "min_product_variants_improved": 2,
+  "max_single_graph_loss_pp": 0.5,
+  "max_musicbrainz_loss_vs_A_pp": 0.25,
+  "pathological_merge_min_pairs": 10000,
+  "pathological_merge_max_precision": 0.1,
+  "pathological_cluster_min_size": 500,
+  "typed_policy": "Products require observable typed support and ledger neighborhood support. Discarded original record edges can supply the support anchor. MusicBrainz retains the native title, artist, album, duration and track verifier because no catalogue identifier semantics apply.",
+  "unknown_evidence": "Score exactly zero for abstained individual comparisons. Keep the original fragment windows, counts, exposure caps and optimizer.",
+  "comparison": "Seed-31 candidates, full verified atom windows and endpoint order are immutable. The continuation gate is measured on C vs frozen V1 partitions and seeded diagnostics, not on the proposal-pool macro precision.",
+  "retrieval_policy": "Do not expand candidates within this controlled comparison."
+}

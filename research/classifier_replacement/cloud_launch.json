@@ -1,0 +1,33 @@
+{
+  "project": "graphcr-reproduction",
+  "instance": "graphcr-worker",
+  "zone": "us-central1-a",
+  "worker_service": "graphcr-classifiers.service",
+  "launch_main_pid": 2173,
+  "deadline_ist": "2026-12-09T13:52:30+05:30",
+  "soft_audit_deadline_ist": "2026-12-09T13:47:30+05:30",
+  "authorized_compute_usd": 16.39,
+  "estimate_rate_usd_per_hour": 0.683025,
+  "planned_classifier_experiments": 156,
+  "planned_partitions": 312,
+  "first_snapshot": {
+    "workers": 12,
+    "cpu_pct": 100,
+    "available_ram_bytes": 61155647488,
+    "completed": 0,
+    "queued_graph_seed_jobs": 40,
+    "failed_graph_seed_jobs": 0,
+    "estimated_remaining_seconds": 423.41219091415405
+  },
+  "freeze_sha256": "573579859bcd22c99c4513218103bb30756cbb1f8252be57d0a9399dc7926d10",
+  "bundle_sha256": "2b33063e1c8a732de5afb7e874727702388e36d56753a50ad5899a6cee4e6422",
+  "guest_paths": {
+    "results": "/home/sahil/GraphCR-Reproduction/research/classifier_replacement/cloud_runs",
+    "progress": "progress.json",
+    "report": "scientific_report.json",
+    "csv": "comparison.csv",
+    "audit": "final_audit.log",
+    "shutdown": "shutdown.json"
+  },
+  "setup_note": "Installed Ubuntu libgomp1 for LightGBM. Model packages installed into an isolated target."
+}

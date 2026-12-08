@@ -1,0 +1,9364 @@
+[
+  {
+    "group": "E01",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E01",
+    "dataset": "wdc",
+    "threshold": -1,
+    "method": "input_graph",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 1,
+    "seeds": [],
+    "f1_mean": null,
+    "f1_std": null
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8842487252445768,
+    "f1_std": 0.009288498340875775
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8836096872395351,
+    "f1_std": 0.004320440033108335
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8850303850213305,
+    "f1_std": 0.013682011515102873
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8717084626778784,
+    "f1_std": 0.030790154541713046
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8680780936723154,
+    "f1_std": 0.03657884488282662
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8958160516736928,
+    "f1_std": 0.010019227738350211
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8918659303632844,
+    "f1_std": 0.007394058344659097
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8764981838842107,
+    "f1_std": 0.021010755989130964
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8994048239368247,
+    "f1_std": 0.0035898405369239757
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8836095393171257,
+    "f1_std": 0.0034295193078897283
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8819406100118523,
+    "f1_std": 0.008054145985242959
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8857193492391607,
+    "f1_std": 0.0067355447430100844
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8708052276546709,
+    "f1_std": 0.043549265595405375
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8928235883475714,
+    "f1_std": 0.0032199285491478526
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8922113371511797,
+    "f1_std": 0.020412342141660787
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8811847749168978,
+    "f1_std": 0.017754207628840384
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8984821677050076,
+    "f1_std": 0.00221277921653586
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8979333271132022,
+    "f1_std": 0.010176828875248012
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8828232307158265,
+    "f1_std": 0.0013685974740358733
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8929049804781822,
+    "f1_std": 0.0015723440306491482
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9055122180799876,
+    "f1_std": 0.007435181564094231
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8734836589644653,
+    "f1_std": 0.028105867561802344
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8412980696354065,
+    "f1_std": 0.07622169734907407
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8688527140142182,
+    "f1_std": 0.02102151335904253
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8498232280489867,
+    "f1_std": 0.0024933619756639146
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8709197596856655,
+    "f1_std": 0.019255669585032373
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8883634213461655,
+    "f1_std": 0.019184176990364357
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8759493672906387,
+    "f1_std": 0.027945854364657945
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8818225396027352,
+    "f1_std": 0.025168677298730853
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8992309126300874,
+    "f1_std": 0.002055037358792215
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.861844920793932,
+    "f1_std": 0.02687607979618658
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8680894167422983,
+    "f1_std": 0.022969331695557812
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8983435857154118,
+    "f1_std": 0.010262886898872121
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.837139012342926,
+    "f1_std": 0.006089088078180075
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8374117265513016,
+    "f1_std": 0.005600637213408859
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8367059025789636,
+    "f1_std": 0.004391013314790029
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8991331000859278,
+    "f1_std": 0.0035558355569291476
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9133790016851548,
+    "f1_std": 0.0008147330777143246
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9240925029726808,
+    "f1_std": 0.0017862626356955629
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8983734387812948,
+    "f1_std": 0.004531766137764031
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.910895408835901,
+    "f1_std": 0.004870290649964956
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9275371986099301,
+    "f1_std": 0.0019215360518192958
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9016403951226794,
+    "f1_std": 0.0020418634958036187
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9116454565164496,
+    "f1_std": 0.004728656207758684
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9218384539590013,
+    "f1_std": 0.0007289312737475736
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8705309490125109,
+    "f1_std": 0.008605068781344033
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8889064230167318,
+    "f1_std": 0.007779308276801752
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8868848327231527,
+    "f1_std": 0.006343271467725308
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9030618226837315,
+    "f1_std": 0.0015620518498609853
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9213261471153504,
+    "f1_std": 0.003478294393886755
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.931670195123721,
+    "f1_std": 0.0024697738864903457
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9038815369802091,
+    "f1_std": 0.0019112872841414868
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9233911920938633,
+    "f1_std": 0.001032729903420991
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9306185259997595,
+    "f1_std": 0.0012020574019693108
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8999771495241543,
+    "f1_std": 0.005420092292618744
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9183354741926866,
+    "f1_std": 0.003028876498811554
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9260019853201231,
+    "f1_std": 0.0005692285181123538
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8587515452615572,
+    "f1_std": 0.018115015507930304
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8771330380304113,
+    "f1_std": 0.01780957682756797
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8899703958244334,
+    "f1_std": 0.009373596562984853
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9094737147929574,
+    "f1_std": 0.0014402177619735857
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9148149283128383,
+    "f1_std": 0.0012097586344268778
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9154605278067859,
+    "f1_std": 0.004359706036922585
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9100586154376737,
+    "f1_std": 0.00032126027663472026
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.913524019252885,
+    "f1_std": 0.0005105295308510458
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9159024580862091,
+    "f1_std": 0.0007366095193899515
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9093818829886157,
+    "f1_std": 0.0007921036957271077
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9132271447597535,
+    "f1_std": 0.00392324878564418
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.916968220150041,
+    "f1_std": 0.0025438251289705218
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8461655011474332,
+    "f1_std": 0.007351324677072455
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8654363614151916,
+    "f1_std": 0.022157656120079465
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8859792204618423,
+    "f1_std": 0.0025939111120121946
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8941414786041623,
+    "f1_std": 0.010396008056656109
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.908396278659968,
+    "f1_std": 0.005293099705949944
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9183488424215607,
+    "f1_std": 0.004527503720417833
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8897125109976977,
+    "f1_std": 0.009255292276817637
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9095101308570054,
+    "f1_std": 0.005758893378504187
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9197122546415708,
+    "f1_std": 0.0040600721183295775
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8871461271416803,
+    "f1_std": 0.017752106829446567
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9116514973166802,
+    "f1_std": 0.006134158710372388
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.922193168078244,
+    "f1_std": 0.0029726393464753567
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8732184325009175,
+    "f1_std": 0.016241365067771924
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.879304962098806,
+    "f1_std": 0.009869015224167992
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8757856047442778,
+    "f1_std": 0.014222152696915713
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.904403468080289,
+    "f1_std": 0.0034377358250080856
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9137182003554322,
+    "f1_std": 0.003912984525018292
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9222605454004547,
+    "f1_std": 0.005487191609143779
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9010601514372003,
+    "f1_std": 0.003509635561931625
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9117418906207421,
+    "f1_std": 0.008144712155315724
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9273892806444296,
+    "f1_std": 0.0031111336109831906
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8896833445282692,
+    "f1_std": 0.012645713715256855
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9142852453152059,
+    "f1_std": 0.005441193706273168
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9240943257924235,
+    "f1_std": 0.003052296380931164
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8823912914766805,
+    "f1_std": 0.010866107282192169
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8850303660540898,
+    "f1_std": 0.016023052996703688
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8745909635372611,
+    "f1_std": 0.012484346914069319
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.895049225922957,
+    "f1_std": 0.024116492598988053
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9155387073282939,
+    "f1_std": 0.0027037764632174294
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9212610133560099,
+    "f1_std": 0.0008871191849231971
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9077151742476136,
+    "f1_std": 0.0031957424015247927
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9176028649617607,
+    "f1_std": 0.0020411287794151146
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9212005549030147,
+    "f1_std": 0.0004590180555343723
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.905912050279416,
+    "f1_std": 0.0028156799551226214
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9172269288679945,
+    "f1_std": 0.003352768672188112
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9203792918483263,
+    "f1_std": 0.0006778308424060618
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.86210458168433,
+    "f1_std": 0.0012216094642768312
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.875704580467289,
+    "f1_std": 0.02104938806846785
+  },
+  {
+    "group": "E02",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8966193080551719,
+    "f1_std": 0.0035493954007421915
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8429873697042809,
+    "f1_std": 0.0055692411873999636
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8520883752278552,
+    "f1_std": 0.00982202217291972
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8632960851979212,
+    "f1_std": 0.003366829148311136
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.843082082588644,
+    "f1_std": 0.003500756912771236
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8531403485238536,
+    "f1_std": 0.010115475521240702
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8636397453626743,
+    "f1_std": 0.002001079608147774
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8400875619066254,
+    "f1_std": 0.0036499539808932655
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8546984855640649,
+    "f1_std": 0.003556958619602656
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8640784348498844,
+    "f1_std": 0.0020682443150313143
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7737289550761973,
+    "f1_std": 0.006062783702057921
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7976842353796367,
+    "f1_std": 0.01021174202628241
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.777007458454646,
+    "f1_std": 0.005362461517407197
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8409922469518388,
+    "f1_std": 0.0011602824483962606
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8475111017297717,
+    "f1_std": 0.001648488381511128
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8468868865555699,
+    "f1_std": 0.006417252870922838
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8425423071824242,
+    "f1_std": 0.0016195302033394528
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8480591472351661,
+    "f1_std": 0.002955107887521779
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.849421039498191,
+    "f1_std": 0.006230171148986968
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8380896585387194,
+    "f1_std": 0.0010785833551241752
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8456687211172784,
+    "f1_std": 0.002035816638344399
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8472479385267535,
+    "f1_std": 0.0034676305984246295
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7951645174354642,
+    "f1_std": 0.007691596611430726
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7888703666658132,
+    "f1_std": 0.015181480677815449
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7827247259217472,
+    "f1_std": 0.012458828818189306
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.812335189190994,
+    "f1_std": 0.001471975837082966
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8063820127881022,
+    "f1_std": 0.005884583370758714
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8109916546424449,
+    "f1_std": 0.0032738110870914237
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.811927297673,
+    "f1_std": 0.0007638788898177002
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8136080313223604,
+    "f1_std": 0.0009390373044934768
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8115140869102965,
+    "f1_std": 0.0014985403098165418
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8104293172617595,
+    "f1_std": 0.0013487380879943188
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.806799905387585,
+    "f1_std": 0.003960376062562285
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8027572215404839,
+    "f1_std": 0.0021381589142176805
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7798828147654201,
+    "f1_std": 0.004166308788042857
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7766140145322864,
+    "f1_std": 0.003804424608909507
+  },
+  {
+    "group": "E02",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7789944672225748,
+    "f1_std": 0.0011009238420918936
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9753477791760519,
+    "f1_std": 0.0022552853132196014
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.978255641559631,
+    "f1_std": 0.0003476855269403164
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9791842073594295,
+    "f1_std": 0.00072992310625844
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9762701510263176,
+    "f1_std": 0.002827651472388634
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9763943675177897,
+    "f1_std": 0.00306102546525363
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f02",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9787230447478037,
+    "f1_std": 0.0008199535998034025
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9758535527454242,
+    "f1_std": 0.0011971164474258854
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9777042957612841,
+    "f1_std": 0.00026470994280306496
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f03",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9769218263697805,
+    "f1_std": 0.002179920719181537
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9622537526612229,
+    "f1_std": 0.0015660200122331917
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9628317795184895,
+    "f1_std": 0.002241120039033454
+  },
+  {
+    "group": "E02",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f04",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9622537526612229,
+    "f1_std": 0.0015660200122331917
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8842487252445768,
+    "f1_std": 0.009288498340875775
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8836096872395351,
+    "f1_std": 0.004320440033108335
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8850303850213305,
+    "f1_std": 0.013682011515102873
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8917747148358584,
+    "f1_std": 0.003776398114836761
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8981652028639876,
+    "f1_std": 0.0016796996292514532
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9011314583836579,
+    "f1_std": 0.0006979227443236612
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8708052276546709,
+    "f1_std": 0.043549265595405375
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8928235883475714,
+    "f1_std": 0.0032199285491478526
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8922113371511797,
+    "f1_std": 0.020412342141660787
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8965180339510581,
+    "f1_std": 0.0013386807047399993
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9023002650192423,
+    "f1_std": 0.0011173909491969806
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9027236173589636,
+    "f1_std": 0.0032110958426880957
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8498232280489867,
+    "f1_std": 0.0024933619756639146
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8709197596856655,
+    "f1_std": 0.019255669585032373
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8883634213461655,
+    "f1_std": 0.019184176990364357
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8598163237449751,
+    "f1_std": 0.028333788120500105
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8962730068510532,
+    "f1_std": 0.008492443282420182
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8996479368838258,
+    "f1_std": 0.0074276884780247075
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8991006769141703,
+    "f1_std": 0.003517147037417849
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9133790016851548,
+    "f1_std": 0.0008147330777143246
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9240925029726808,
+    "f1_std": 0.0017862626356955629
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8886192578895707,
+    "f1_std": 0.0028683815617436036
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9035878015004728,
+    "f1_std": 0.0044062159483703785
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.915835854374957,
+    "f1_std": 0.0031488433909583305
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9030618226837315,
+    "f1_std": 0.0015620518498609853
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9213261471153504,
+    "f1_std": 0.003478294393886755
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.931670195123721,
+    "f1_std": 0.0024697738864903457
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8909618159863748,
+    "f1_std": 0.0053324921463903385
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.910561773909999,
+    "f1_std": 0.0030541556858862595
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9215733161303516,
+    "f1_std": 0.0015624911750376134
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9094737147929574,
+    "f1_std": 0.0014402177619735857
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9148149283128383,
+    "f1_std": 0.0012097586344268778
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9154605278067859,
+    "f1_std": 0.004359706036922585
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9061524775666444,
+    "f1_std": 0.0010405754001562265
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9119446280942443,
+    "f1_std": 0.0004663102179686873
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9172273115896948,
+    "f1_std": 0.0018391759659722004
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8941414786041623,
+    "f1_std": 0.010396008056656109
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.908396278659968,
+    "f1_std": 0.005293099705949944
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9183488424215607,
+    "f1_std": 0.004527503720417833
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8926492070609305,
+    "f1_std": 0.0019171966956879017
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9064272118709172,
+    "f1_std": 0.00234336264362842
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9136300448296589,
+    "f1_std": 0.00045323051725016647
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.904403468080289,
+    "f1_std": 0.0034377358250080856
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9137182003554322,
+    "f1_std": 0.003912984525018292
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9222605454004547,
+    "f1_std": 0.005487191609143779
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8973536257344155,
+    "f1_std": 0.0004746110587019041
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9063569389466481,
+    "f1_std": 0.0031332248239892622
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9157655021565527,
+    "f1_std": 0.0014427526286657358
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9083065429803047,
+    "f1_std": 0.0018879938195681934
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9155387073282939,
+    "f1_std": 0.0027037764632174294
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9212610133560099,
+    "f1_std": 0.0008871191849231971
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8965096542556831,
+    "f1_std": 0.0008397869785924554
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9117753332316935,
+    "f1_std": 0.0016579075944800747
+  },
+  {
+    "group": "E03",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9194353304824504,
+    "f1_std": 0.002343263744977511
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8429873697042809,
+    "f1_std": 0.0055692411873999636
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8520883752278552,
+    "f1_std": 0.00982202217291972
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8632960851979212,
+    "f1_std": 0.003366829148311136
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8370075932186669,
+    "f1_std": 0.0025602454112904406
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8524227669284339,
+    "f1_std": 0.0028780143409546832
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8631217405091154,
+    "f1_std": 0.0022450115754546005
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8409922469518388,
+    "f1_std": 0.0011602824483962606
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8475111017297717,
+    "f1_std": 0.001648488381511128
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8508775589782019,
+    "f1_std": 0.0016316380108537339
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.832921033879255,
+    "f1_std": 0.0012481360661026335
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8433777415193099,
+    "f1_std": 0.0034601032151193663
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8500254794640136,
+    "f1_std": 0.0013743657628041545
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.812335189190994,
+    "f1_std": 0.001471975837082966
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8099620537422542,
+    "f1_std": 0.005186344605047865
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8109916546424449,
+    "f1_std": 0.0032738110870914237
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8096830575556766,
+    "f1_std": 0.0004356463521634955
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8104213621722981,
+    "f1_std": 0.004103682548362443
+  },
+  {
+    "group": "E03",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8087765536491185,
+    "f1_std": 0.003133845805301575
+  },
+  {
+    "group": "E03",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9762750710222484,
+    "f1_std": 0.0019079815117901975
+  },
+  {
+    "group": "E03",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9769843388655928,
+    "f1_std": 0.001479518545869244
+  },
+  {
+    "group": "E03",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9783747994058745,
+    "f1_std": 0.00034220057352580657
+  },
+  {
+    "group": "E03",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.975325606020882,
+    "f1_std": 0.0011962030729729576
+  },
+  {
+    "group": "E03",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9761616584303127,
+    "f1_std": 0.0004159553312753381
+  },
+  {
+    "group": "E03",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9770857875250283,
+    "f1_std": 0.0008353489177617908
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8917747148358584,
+    "f1_std": 0.003776398114836761
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8981652028639876,
+    "f1_std": 0.0016796996292514532
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9011314583836579,
+    "f1_std": 0.0006979227443236612
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8965180339510581,
+    "f1_std": 0.0013386807047399993
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9023002650192423,
+    "f1_std": 0.0011173909491969806
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9027236173589636,
+    "f1_std": 0.0032110958426880957
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8598163237449751,
+    "f1_std": 0.028333788120500105
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8962730068510532,
+    "f1_std": 0.008492443282420182
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8996479368838258,
+    "f1_std": 0.0074276884780247075
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8991006769141703,
+    "f1_std": 0.003517147037417849
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9133790016851548,
+    "f1_std": 0.0008147330777143246
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9240925029726808,
+    "f1_std": 0.0017862626356955629
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9030618226837315,
+    "f1_std": 0.0015620518498609853
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9213261471153504,
+    "f1_std": 0.003478294393886755
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.931670195123721,
+    "f1_std": 0.0024697738864903457
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9094737147929574,
+    "f1_std": 0.0014402177619735857
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9148149283128383,
+    "f1_std": 0.0012097586344268778
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9154605278067859,
+    "f1_std": 0.004359706036922585
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8926492070609305,
+    "f1_std": 0.0019171966956879017
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9064272118709172,
+    "f1_std": 0.00234336264362842
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9136300448296589,
+    "f1_std": 0.00045323051725016647
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8973536257344155,
+    "f1_std": 0.0004746110587019041
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9063569389466481,
+    "f1_std": 0.0031332248239892622
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9157655021565527,
+    "f1_std": 0.0014427526286657358
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8965096542556831,
+    "f1_std": 0.0008397869785924554
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9117753332316935,
+    "f1_std": 0.0016579075944800747
+  },
+  {
+    "group": "E04F6",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9194353304824504,
+    "f1_std": 0.002343263744977511
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8429873697042809,
+    "f1_std": 0.0055692411873999636
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8520883752278552,
+    "f1_std": 0.00982202217291972
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8632960851979212,
+    "f1_std": 0.003366829148311136
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8409922469518388,
+    "f1_std": 0.0011602824483962606
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8475111017297717,
+    "f1_std": 0.001648488381511128
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8508775589782019,
+    "f1_std": 0.0016316380108537339
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.812335189190994,
+    "f1_std": 0.001471975837082966
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8099620537422542,
+    "f1_std": 0.005186344605047865
+  },
+  {
+    "group": "E04F6",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8109916546424449,
+    "f1_std": 0.0032738110870914237
+  },
+  {
+    "group": "E04F6",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9762750710222484,
+    "f1_std": 0.0019079815117901975
+  },
+  {
+    "group": "E04F6",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9769843388655928,
+    "f1_std": 0.001479518545869244
+  },
+  {
+    "group": "E04F6",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9783747994058745,
+    "f1_std": 0.00034220057352580657
+  },
+  {
+    "group": "E04T4",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8827378126742411,
+    "f1_std": 0.009303601987844093
+  },
+  {
+    "group": "E04T4",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.885848649734721,
+    "f1_std": 0.0028760223046721454
+  },
+  {
+    "group": "E04T4",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8385518984584585,
+    "f1_std": 0.00887823516576996
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7835738234922038,
+    "f1_std": 0.0014111538898400732
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8834269555270906,
+    "f1_std": 0.0007337786867535113
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8917747148358584,
+    "f1_std": 0.003776398114836761
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8981652028639876,
+    "f1_std": 0.0016796996292514532
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9011314583836579,
+    "f1_std": 0.0006979227443236612
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8633576450923953,
+    "f1_std": 0.000910700475339301
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8912129013234557,
+    "f1_std": 0.00016487795198958584
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8965180339510581,
+    "f1_std": 0.0013386807047399993
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9023002650192423,
+    "f1_std": 0.0011173909491969806
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9027236173589636,
+    "f1_std": 0.0032110958426880957
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8915331189658784,
+    "f1_std": 0.00014786861173635176
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8898623378960225,
+    "f1_std": 0.0001592698653353621
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8598163237449751,
+    "f1_std": 0.028333788120500105
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8962730068510532,
+    "f1_std": 0.008492443282420182
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8996479368838258,
+    "f1_std": 0.0074276884780247075
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7300947932654969,
+    "f1_std": 0.007271211311769587
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8322451895691692,
+    "f1_std": 0.0012427661101645912
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8991006769141703,
+    "f1_std": 0.003517147037417849
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9133790016851548,
+    "f1_std": 0.0008147330777143246
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9240925029726808,
+    "f1_std": 0.0017862626356955629
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8075550315349863,
+    "f1_std": 0.0002441218569298974
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8371826722529115,
+    "f1_std": 0.00040502852515703064
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9030618226837315,
+    "f1_std": 0.0015620518498609853
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9213261471153504,
+    "f1_std": 0.003478294393886755
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.931670195123721,
+    "f1_std": 0.0024697738864903457
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8349272607670533,
+    "f1_std": 0.0002685039876708174
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8346329427435824,
+    "f1_std": 0.0013298199410634532
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9094737147929574,
+    "f1_std": 0.0014402177619735857
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9148149283128383,
+    "f1_std": 0.0012097586344268778
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9154605278067859,
+    "f1_std": 0.004359706036922585
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7778111814332542,
+    "f1_std": 0.0005672505912411045
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8626125493609358,
+    "f1_std": 0.0006984863512761707
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8926492070609305,
+    "f1_std": 0.0019171966956879017
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9064272118709172,
+    "f1_std": 0.00234336264362842
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9136300448296589,
+    "f1_std": 0.00045323051725016647
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8396463056727131,
+    "f1_std": 0.00027556659935329923
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8715623557124057,
+    "f1_std": 0.0004697877564109365
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8973536257344155,
+    "f1_std": 0.0004746110587019041
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9063569389466481,
+    "f1_std": 0.0031332248239892622
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9157655021565527,
+    "f1_std": 0.0014427526286657358
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8681426853544655,
+    "f1_std": 0.0024341631145861162
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8658002050264003,
+    "f1_std": 0.0019436066050900868
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8965096542556831,
+    "f1_std": 0.0008397869785924554
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9117753332316935,
+    "f1_std": 0.0016579075944800747
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9194353304824504,
+    "f1_std": 0.002343263744977511
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7047525161509388,
+    "f1_std": 0.00012858519030670598
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.4395302723553706,
+    "f1_std": 0.0012189484070264395
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8429873697042809,
+    "f1_std": 0.0055692411873999636
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8520883752278552,
+    "f1_std": 0.00982202217291972
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8632960851979212,
+    "f1_std": 0.003366829148311136
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7675161166572532,
+    "f1_std": 0.0007414124032864091
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.5172196563402287,
+    "f1_std": 0.001581998045451679
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8409922469518388,
+    "f1_std": 0.0011602824483962606
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8475111017297717,
+    "f1_std": 0.001648488381511128
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8508775589782019,
+    "f1_std": 0.0016316380108537339
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7557120234901908,
+    "f1_std": 0.0003619809138298479
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.5513870588209695,
+    "f1_std": 0.0014375852734140391
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.812335189190994,
+    "f1_std": 0.001471975837082966
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8099620537422542,
+    "f1_std": 0.005186344605047865
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8109916546424449,
+    "f1_std": 0.0032738110870914237
+  },
+  {
+    "group": "E05",
+    "dataset": "wdc",
+    "threshold": -1,
+    "method": "err_louvain",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.811798832399789,
+    "f1_std": 0.002309223553055043
+  },
+  {
+    "group": "E05",
+    "dataset": "wdc",
+    "threshold": -1,
+    "method": "err_louvain_sim",
+    "features": null,
+    "strategy": null,
+    "budget": 0,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8593225618594972,
+    "f1_std": 0.00018654759094298613
+  },
+  {
+    "group": "E05",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9762750710222484,
+    "f1_std": 0.0019079815117901975
+  },
+  {
+    "group": "E05",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9769843388655928,
+    "f1_std": 0.001479518545869244
+  },
+  {
+    "group": "E05",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9783747994058745,
+    "f1_std": 0.00034220057352580657
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8917747148358584,
+    "f1_std": 0.003776398114836761
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.882013831562815,
+    "f1_std": 0.0054075180255815794
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8717198112968073,
+    "f1_std": 0.005604614045423389
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8524644227072051,
+    "f1_std": 0.004665104423222425
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8981652028639876,
+    "f1_std": 0.0016796996292514532
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8854251915858372,
+    "f1_std": 0.004590150132125277
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8783669085320973,
+    "f1_std": 0.002938245366529698
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8524568532436585,
+    "f1_std": 0.007542525899798199
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9011314583836579,
+    "f1_std": 0.0006979227443236612
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8864093292600073,
+    "f1_std": 0.005316451555740742
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8800585714612668,
+    "f1_std": 0.0031165184587459973
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.856348570530561,
+    "f1_std": 0.004363477603481185
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8965180339510581,
+    "f1_std": 0.0013386807047399993
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8855994012397277,
+    "f1_std": 0.003344722481460325
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8666613619099129,
+    "f1_std": 0.021331676217883476
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8481616230022463,
+    "f1_std": 0.009567867040669724
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9023002650192423,
+    "f1_std": 0.0011173909491969806
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8907564162300144,
+    "f1_std": 0.001979446032668154
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.870343588602192,
+    "f1_std": 0.025615802841969626
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8348949957491492,
+    "f1_std": 0.010334062526927892
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9027236173589636,
+    "f1_std": 0.0032110958426880957
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8967754663947515,
+    "f1_std": 0.0030472925728880227
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8568248241164395,
+    "f1_std": 0.02252076824361849
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8430508622835063,
+    "f1_std": 0.03607646361135471
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8598163237449751,
+    "f1_std": 0.028333788120500105
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8593119117178362,
+    "f1_std": 0.02255192633252821
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8488372346930915,
+    "f1_std": 0.004864963589824433
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8735271523753827,
+    "f1_std": 0.03133572141109477
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8962730068510532,
+    "f1_std": 0.008492443282420182
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8521482477649581,
+    "f1_std": 0.0007342419785445624
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8639399391100465,
+    "f1_std": 0.022812817359402646
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8773447661226027,
+    "f1_std": 0.0294214768642324
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8996479368838258,
+    "f1_std": 0.0074276884780247075
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8817352230730664,
+    "f1_std": 0.017607591183689944
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8805396150147952,
+    "f1_std": 0.021234264474427163
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8810277343352522,
+    "f1_std": 0.0268334965432525
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8991006769141703,
+    "f1_std": 0.003517147037417849
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8682988687127291,
+    "f1_std": 0.007108765899328054
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.854583332527192,
+    "f1_std": 0.012581230493706692
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8031866319835298,
+    "f1_std": 0.005238775879159035
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9133790016851548,
+    "f1_std": 0.0008147330777143246
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8959637898655425,
+    "f1_std": 0.005244152203866751
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.881106500689408,
+    "f1_std": 0.0027355355091965607
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8221064835810459,
+    "f1_std": 0.004953913664329089
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9240925029726808,
+    "f1_std": 0.0017862626356955629
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9166327184222621,
+    "f1_std": 0.003558232563985366
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8985225719016217,
+    "f1_std": 0.00065825546256546
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8471945045269184,
+    "f1_std": 0.0016434827072039659
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9030618226837315,
+    "f1_std": 0.0015620518498609853
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8879212901092057,
+    "f1_std": 0.0064524460981648995
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8685603813511976,
+    "f1_std": 0.010316730856644604
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8232772142605865,
+    "f1_std": 0.018993610188401025
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9213261471153504,
+    "f1_std": 0.003478294393886755
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8487081922346148,
+    "f1_std": 0.10804064638712807
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8972019832071576,
+    "f1_std": 0.008639278393137282
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7834363508321053,
+    "f1_std": 0.13961726377799166
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.931670195123721,
+    "f1_std": 0.0024697738864903457
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9235055519646,
+    "f1_std": 0.002327122348181928
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9133347837343123,
+    "f1_std": 0.004161435908467812
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8814627023199065,
+    "f1_std": 0.014785333655235985
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9094737147929574,
+    "f1_std": 0.0014402177619735857
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9077085069125853,
+    "f1_std": 0.002356963021817009
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9014234445060505,
+    "f1_std": 0.004360089544943442
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8827220967221311,
+    "f1_std": 0.024260244193771985
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9148149283128383,
+    "f1_std": 0.0012097586344268778
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9149110995213016,
+    "f1_std": 0.0008360177999352348
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9128384536797484,
+    "f1_std": 0.001554814068119967
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8821051701138111,
+    "f1_std": 0.04749481373341991
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9154605278067859,
+    "f1_std": 0.004359706036922585
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9180905481269772,
+    "f1_std": 0.0005688894339425096
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9154604083149652,
+    "f1_std": 0.0018411973421091216
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9130607183814815,
+    "f1_std": 0.0024488117131389402
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8926492070609305,
+    "f1_std": 0.0019171966956879017
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8762222094079495,
+    "f1_std": 0.0042412211984034776
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8619650236047797,
+    "f1_std": 0.0028889657374047482
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8331794880572844,
+    "f1_std": 0.00653617990225314
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9064272118709172,
+    "f1_std": 0.00234336264362842
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8833461201908376,
+    "f1_std": 0.0008616689811590161
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.870471513031877,
+    "f1_std": 0.0028396988520753954
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.838272799582432,
+    "f1_std": 0.004493035929411849
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9136300448296589,
+    "f1_std": 0.00045323051725016647
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8886365255755877,
+    "f1_std": 0.0040833932600597535
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8803784651611576,
+    "f1_std": 0.006135600933389016
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8459704295853036,
+    "f1_std": 0.0017005025974419464
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8973536257344155,
+    "f1_std": 0.0004746110587019041
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8820933435302064,
+    "f1_std": 0.0021102796717178953
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8750658499622503,
+    "f1_std": 0.0033672646800671367
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8475110102501778,
+    "f1_std": 0.006574002524501999
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9063569389466481,
+    "f1_std": 0.0031332248239892622
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.892128643911856,
+    "f1_std": 0.001666263596525757
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.880107964367958,
+    "f1_std": 0.0068725510454115514
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8622278999031127,
+    "f1_std": 0.00475172881221005
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9157655021565527,
+    "f1_std": 0.0014427526286657358
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9006732633770419,
+    "f1_std": 0.002038004613590641
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8909760861586089,
+    "f1_std": 0.0037079576650431
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.871193538286739,
+    "f1_std": 0.000741351558237125
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8965096542556831,
+    "f1_std": 0.0008397869785924554
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8946258430514697,
+    "f1_std": 0.00439309305029597
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8886905620660939,
+    "f1_std": 0.0002732351785568994
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.887790891969464,
+    "f1_std": 0.004435396316208206
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9117753332316935,
+    "f1_std": 0.0016579075944800747
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9068629665829168,
+    "f1_std": 0.0002367545619564948
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8974023161387679,
+    "f1_std": 0.003074214836451462
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8953731338057019,
+    "f1_std": 0.0037170157548029343
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9194353304824504,
+    "f1_std": 0.002343263744977511
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9146768577102928,
+    "f1_std": 0.0006895739109936425
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9092026790752078,
+    "f1_std": 0.0026757004285802794
+  },
+  {
+    "group": "E07",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.899685219390002,
+    "f1_std": 0.001848484844620295
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8429873697042809,
+    "f1_std": 0.0055692411873999636
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8146321659533793,
+    "f1_std": 0.01888505517644595
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7372694981203901,
+    "f1_std": 0.04138352536427839
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.6834142307564521,
+    "f1_std": 0.0670010571082446
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8520883752278552,
+    "f1_std": 0.00982202217291972
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8439671839444454,
+    "f1_std": 0.006338081868362875
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8355815696897275,
+    "f1_std": 0.005035643410965842
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7194139026693847,
+    "f1_std": 0.07125988611743572
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8632960851979212,
+    "f1_std": 0.003366829148311136
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8596533701133195,
+    "f1_std": 0.0027466398682412987
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8508509517298392,
+    "f1_std": 0.002977580400236246
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7798649682963522,
+    "f1_std": 0.04023939035975009
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8409922469518388,
+    "f1_std": 0.0011602824483962606
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8304999676202482,
+    "f1_std": 0.012166137345978786
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.787987940304003,
+    "f1_std": 0.03849276141227655
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8157279833545704,
+    "f1_std": 0.00510757398735186
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8475111017297717,
+    "f1_std": 0.001648488381511128
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8363184746053983,
+    "f1_std": 0.00712740102100581
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7651186659938259,
+    "f1_std": 0.0648198320581353
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8192430918234361,
+    "f1_std": 0.008576030454620081
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8508775589782019,
+    "f1_std": 0.0016316380108537339
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8476109652651066,
+    "f1_std": 0.001368080994115969
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8454820366573917,
+    "f1_std": 0.0011202837359198207
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8265902243363594,
+    "f1_std": 0.011137291031190969
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.812335189190994,
+    "f1_std": 0.001471975837082966
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8054883157094258,
+    "f1_std": 0.0015149415079694412
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8101723763638862,
+    "f1_std": 0.0010453172594055262
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7982057710138233,
+    "f1_std": 0.0072985142000134085
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8099620537422542,
+    "f1_std": 0.005186344605047865
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8125328458078692,
+    "f1_std": 0.0009001008112842957
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8050506298204766,
+    "f1_std": 0.0005065938651177249
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7982100516816126,
+    "f1_std": 0.009333255186388854
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8109916546424449,
+    "f1_std": 0.0032738110870914237
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8071359045591912,
+    "f1_std": 0.005174554636535658
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8054849215655007,
+    "f1_std": 0.0043542811770687605
+  },
+  {
+    "group": "E07",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.7996653153745147,
+    "f1_std": 0.003373352628600057
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9762750710222484,
+    "f1_std": 0.0019079815117901975
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9740996982023821,
+    "f1_std": 0.0016337533264735716
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9711927076993253,
+    "f1_std": 0.00265055334493384
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9718549881393317,
+    "f1_std": 0.001356914567582633
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9769843388655928,
+    "f1_std": 0.001479518545869244
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9738417600195167,
+    "f1_std": 0.0031820479397733836
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9734459966475276,
+    "f1_std": 0.0029234879471283196
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 1500,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9676788635441335,
+    "f1_std": 0.004746556162866307
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9783747994058745,
+    "f1_std": 0.00034220057352580657
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.1,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9750688090707459,
+    "f1_std": 0.0036591114199010922
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.2,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9711469394625645,
+    "f1_std": 0.002231367913161809
+  },
+  {
+    "group": "E07",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.5,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9687991538400319,
+    "f1_std": 0.004159723524286119
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9011314583836579,
+    "f1_std": 0.0006979227443236612
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9027236173589636,
+    "f1_std": 0.0032110958426880957
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8996479368838258,
+    "f1_std": 0.0074276884780247075
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9240925029726808,
+    "f1_std": 0.0017862626356955629
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.931670195123721,
+    "f1_std": 0.0024697738864903457
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9154605278067859,
+    "f1_std": 0.004359706036922585
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9136300448296589,
+    "f1_std": 0.00045323051725016647
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9157655021565527,
+    "f1_std": 0.0014427526286657358
+  },
+  {
+    "group": "E08",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9194353304824504,
+    "f1_std": 0.002343263744977511
+  },
+  {
+    "group": "E08",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8632960851979212,
+    "f1_std": 0.003366829148311136
+  },
+  {
+    "group": "E08",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8508775589782019,
+    "f1_std": 0.0016316380108537339
+  },
+  {
+    "group": "E08",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8109916546424449,
+    "f1_std": 0.0032738110870914237
+  },
+  {
+    "group": "E08",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9783747994058745,
+    "f1_std": 0.00034220057352580657
+  }
+]

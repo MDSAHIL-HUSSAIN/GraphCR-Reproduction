@@ -1,0 +1,96 @@
+{
+  "comparisons": [
+    {
+      "cloud_elapsed_seconds": 396.5498721599579,
+      "cloud_execution_status": "completed",
+      "configuration_hash_matches": true,
+      "dataset": "dexter_c0",
+      "experiment_id": "cfg-018b04878f1fc94c",
+      "input_checksum_matches": true,
+      "local_elapsed_seconds": 199.1325798034668,
+      "metric_deltas_cloud_minus_local": {
+        "f1": 0.00550432248812216,
+        "fn": 581,
+        "fp": -5803,
+        "precision": 0.011930480900527951,
+        "recall": -0.0015764653530360162,
+        "tp": -581
+      },
+      "metrics_exact": false
+    },
+    {
+      "cloud_elapsed_seconds": 93.77807688713074,
+      "cloud_execution_status": "completed",
+      "configuration_hash_matches": true,
+      "dataset": "dexter_c50",
+      "experiment_id": "cfg-01395eeebc3e7021",
+      "input_checksum_matches": true,
+      "local_elapsed_seconds": 59.94635057449341,
+      "metric_deltas_cloud_minus_local": {
+        "f1": 0.0005873777592798612,
+        "fn": -278,
+        "fp": 293,
+        "precision": -0.007630276241109568,
+        "recall": 0.007299653397752404,
+        "tp": 278
+      },
+      "metrics_exact": false
+    },
+    {
+      "cloud_elapsed_seconds": 82.62394046783447,
+      "cloud_execution_status": "completed",
+      "configuration_hash_matches": true,
+      "dataset": "dexter_c100",
+      "experiment_id": "cfg-01e2528d2a7a730d",
+      "input_checksum_matches": true,
+      "local_elapsed_seconds": 54.72282552719116,
+      "metric_deltas_cloud_minus_local": {
+        "f1": 0.003425629204280911,
+        "fn": -382,
+        "fp": 372,
+        "precision": -0.023179977992877077,
+        "recall": 0.023854127638316514,
+        "tp": 382
+      },
+      "metrics_exact": false
+    },
+    {
+      "cloud_elapsed_seconds": 158.90619206428528,
+      "cloud_execution_status": "completed",
+      "configuration_hash_matches": true,
+      "dataset": "musicbrainz",
+      "experiment_id": "cfg-03d34ae1b1b8f885",
+      "input_checksum_matches": true,
+      "local_elapsed_seconds": 87.96824598312378,
+      "metric_deltas_cloud_minus_local": {
+        "f1": 0.04600631157799295,
+        "fn": -971,
+        "fp": 72,
+        "precision": 0.009919058572345207,
+        "recall": 0.05975384615384616,
+        "tp": 971
+      },
+      "metrics_exact": false
+    },
+    {
+      "cloud_elapsed_seconds": 54.70433163642883,
+      "cloud_execution_status": "completed",
+      "configuration_hash_matches": true,
+      "dataset": "wdc",
+      "experiment_id": "cfg-0244687e70d6b626",
+      "input_checksum_matches": true,
+      "local_elapsed_seconds": 34.45138740539551,
+      "metric_deltas_cloud_minus_local": {
+        "f1": 0.002404160090796803,
+        "fn": 2,
+        "fp": -40,
+        "precision": 0.005229819899355448,
+        "recall": -0.00025631167499684526,
+        "tp": -2
+      },
+      "metrics_exact": false
+    }
+  ],
+  "interpretation": "Dependency-stack numerical differences are reported, never algorithmically forced.",
+  "valid": true
+}

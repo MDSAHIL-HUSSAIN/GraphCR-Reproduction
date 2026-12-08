@@ -1,0 +1,311 @@
+{
+  "candidate_banks": [
+    {
+      "bank": "A",
+      "candidates": 5706,
+      "job": "dexter_c0_0.3_31",
+      "true_records": 3689
+    },
+    {
+      "bank": "B",
+      "candidates": 255935,
+      "job": "dexter_c0_0.3_31",
+      "true_records": 12254
+    },
+    {
+      "bank": "C",
+      "candidates": 56714,
+      "job": "dexter_c0_0.3_31",
+      "true_records": 4888
+    },
+    {
+      "bank": "A",
+      "candidates": 6682,
+      "job": "dexter_c0_0.5_31",
+      "true_records": 4429
+    },
+    {
+      "bank": "B",
+      "candidates": 256642,
+      "job": "dexter_c0_0.5_31",
+      "true_records": 13100
+    },
+    {
+      "bank": "C",
+      "candidates": 56030,
+      "job": "dexter_c0_0.5_31",
+      "true_records": 5648
+    },
+    {
+      "bank": "A",
+      "candidates": 5742,
+      "job": "dexter_c0_0.7_31",
+      "true_records": 4402
+    },
+    {
+      "bank": "B",
+      "candidates": 255571,
+      "job": "dexter_c0_0.7_31",
+      "true_records": 16158
+    },
+    {
+      "bank": "C",
+      "candidates": 63977,
+      "job": "dexter_c0_0.7_31",
+      "true_records": 7395
+    },
+    {
+      "bank": "A",
+      "candidates": 56,
+      "job": "dexter_c50_0.3_31",
+      "true_records": 3
+    },
+    {
+      "bank": "B",
+      "candidates": 113057,
+      "job": "dexter_c50_0.3_31",
+      "true_records": 755
+    },
+    {
+      "bank": "C",
+      "candidates": 50279,
+      "job": "dexter_c50_0.3_31",
+      "true_records": 164
+    },
+    {
+      "bank": "A",
+      "candidates": 31,
+      "job": "dexter_c50_0.5_31",
+      "true_records": 3
+    },
+    {
+      "bank": "B",
+      "candidates": 113138,
+      "job": "dexter_c50_0.5_31",
+      "true_records": 847
+    },
+    {
+      "bank": "C",
+      "candidates": 49872,
+      "job": "dexter_c50_0.5_31",
+      "true_records": 165
+    },
+    {
+      "bank": "A",
+      "candidates": 20,
+      "job": "dexter_c50_0.7_31",
+      "true_records": 3
+    },
+    {
+      "bank": "B",
+      "candidates": 112817,
+      "job": "dexter_c50_0.7_31",
+      "true_records": 1497
+    },
+    {
+      "bank": "C",
+      "candidates": 51537,
+      "job": "dexter_c50_0.7_31",
+      "true_records": 321
+    },
+    {
+      "bank": "A",
+      "candidates": 12,
+      "job": "dexter_c100_0.3_31",
+      "true_records": 0
+    },
+    {
+      "bank": "B",
+      "candidates": 94917,
+      "job": "dexter_c100_0.3_31",
+      "true_records": 397
+    },
+    {
+      "bank": "C",
+      "candidates": 50184,
+      "job": "dexter_c100_0.3_31",
+      "true_records": 116
+    },
+    {
+      "bank": "A",
+      "candidates": 6,
+      "job": "dexter_c100_0.5_31",
+      "true_records": 0
+    },
+    {
+      "bank": "B",
+      "candidates": 94911,
+      "job": "dexter_c100_0.5_31",
+      "true_records": 439
+    },
+    {
+      "bank": "C",
+      "candidates": 50081,
+      "job": "dexter_c100_0.5_31",
+      "true_records": 127
+    },
+    {
+      "bank": "A",
+      "candidates": 5,
+      "job": "dexter_c100_0.7_31",
+      "true_records": 0
+    },
+    {
+      "bank": "B",
+      "candidates": 94713,
+      "job": "dexter_c100_0.7_31",
+      "true_records": 823
+    },
+    {
+      "bank": "C",
+      "candidates": 51770,
+      "job": "dexter_c100_0.7_31",
+      "true_records": 254
+    },
+    {
+      "bank": "A",
+      "candidates": 820,
+      "job": "musicbrainz_0.35_31",
+      "true_records": 3
+    },
+    {
+      "bank": "B",
+      "candidates": 224210,
+      "job": "musicbrainz_0.35_31",
+      "true_records": 2798
+    },
+    {
+      "bank": "C",
+      "candidates": 133585,
+      "job": "musicbrainz_0.35_31",
+      "true_records": 1595
+    },
+    {
+      "bank": "A",
+      "candidates": 291,
+      "job": "musicbrainz_0.4_31",
+      "true_records": 1
+    },
+    {
+      "bank": "B",
+      "candidates": 224289,
+      "job": "musicbrainz_0.4_31",
+      "true_records": 3604
+    },
+    {
+      "bank": "C",
+      "candidates": 137146,
+      "job": "musicbrainz_0.4_31",
+      "true_records": 2073
+    },
+    {
+      "bank": "A",
+      "candidates": 94,
+      "job": "musicbrainz_0.45_31",
+      "true_records": 0
+    },
+    {
+      "bank": "B",
+      "candidates": 223870,
+      "job": "musicbrainz_0.45_31",
+      "true_records": 4670
+    },
+    {
+      "bank": "C",
+      "candidates": 144140,
+      "job": "musicbrainz_0.45_31",
+      "true_records": 2729
+    },
+    {
+      "bank": "A",
+      "candidates": 135,
+      "job": "wdc_-1_31",
+      "true_records": 125
+    },
+    {
+      "bank": "B",
+      "candidates": 61284,
+      "job": "wdc_-1_31",
+      "true_records": 283
+    },
+    {
+      "bank": "C",
+      "candidates": 20887,
+      "job": "wdc_-1_31",
+      "true_records": 170
+    }
+  ],
+  "csv_budget_rows": 195,
+  "csv_candidate_rows": 39,
+  "pilot_proofs": {
+    "dexter_c100_0.7_31": {
+      "A_legacy": {
+        "added_false_pairs": 0,
+        "added_true_pairs": 0,
+        "fn": 2174,
+        "fp": 167,
+        "query_count": 4,
+        "tp": 13840
+      },
+      "A_reranked": {
+        "added_false_pairs": 0,
+        "added_true_pairs": 0,
+        "fn": 2174,
+        "fp": 167,
+        "query_count": 4,
+        "tp": 13840
+      },
+      "B": {
+        "added_false_pairs": 0,
+        "added_true_pairs": 20,
+        "fn": 2154,
+        "fp": 167,
+        "query_count": 200,
+        "tp": 13860
+      },
+      "C": {
+        "added_false_pairs": 0,
+        "added_true_pairs": 29,
+        "fn": 2145,
+        "fp": 167,
+        "query_count": 200,
+        "tp": 13869
+      }
+    },
+    "wdc_-1_31": {
+      "A_legacy": {
+        "added_false_pairs": 0,
+        "added_true_pairs": 259,
+        "fn": 44,
+        "fp": 2,
+        "query_count": 140,
+        "tp": 7759
+      },
+      "A_reranked": {
+        "added_false_pairs": 0,
+        "added_true_pairs": 259,
+        "fn": 44,
+        "fp": 2,
+        "query_count": 140,
+        "tp": 7759
+      },
+      "B": {
+        "added_false_pairs": 0,
+        "added_true_pairs": 48,
+        "fn": 255,
+        "fp": 2,
+        "query_count": 200,
+        "tp": 7548
+      },
+      "C": {
+        "added_false_pairs": 0,
+        "added_true_pairs": 159,
+        "fn": 144,
+        "fp": 2,
+        "query_count": 200,
+        "tp": 7659
+      }
+    }
+  },
+  "status": "verified"
+}

@@ -1,0 +1,93 @@
+{
+  "calibration": "out_of_bag_logistic",
+  "config": {
+    "audit_sample": 12,
+    "labeling_budget": 2000,
+    "method": "Impact GraphCR",
+    "minimum_available_gib": 2.0,
+    "missing_pilot": 200,
+    "noise_ratio": 0.0,
+    "observed_pilot": 600,
+    "oracle": "perfect",
+    "phase": "initial",
+    "seed": 31,
+    "seeds": [
+      31
+    ],
+    "sweeps": 3,
+    "trees": 64,
+    "version": "0.1.0"
+  },
+  "config_hash": "41ddfd532c73c0661e4bf506799aafe6ac888ac721a1a0e028fa39597068de16",
+  "dataset": "musicbrainz",
+  "dependencies": {
+    "networkx": "2.8.7",
+    "numpy": "1.23.3",
+    "psutil": "5.9.5",
+    "scikit-learn": "1.1.2"
+  },
+  "f1": 0.038498129830185975,
+  "finished_epoch": 1796658552.304027,
+  "fn": 2957,
+  "fp": 661036,
+  "id": "musicbrainz_0.35_31",
+  "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+  "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.35",
+  "input_graph_checksum": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+  "labels_by_phase": {
+    "missing_pilot": 200,
+    "observed_pilot": 600,
+    "repair_audit": 1200
+  },
+  "labels_used": 2000,
+  "missing_pair_prior": 0.0024875621890547263,
+  "observed_edges": 18738,
+  "original_components": 8881,
+  "peak_working_set_bytes": 181911552,
+  "pid": 119584,
+  "precision": 0.019712929445419077,
+  "python": "3.10.11",
+  "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+  "recall": 0.8180307692307692,
+  "records": 19375,
+  "repair_sweeps": [
+    {
+      "accepted": 244,
+      "audit_label_count": 400,
+      "audited": 34,
+      "boundary": 0.018537562088894517,
+      "candidates": 7261,
+      "sweep": 1
+    },
+    {
+      "accepted": 100,
+      "audit_label_count": 400,
+      "audited": 34,
+      "boundary": 0.018962525091023086,
+      "candidates": 7263,
+      "sweep": 2
+    },
+    {
+      "accepted": 81,
+      "audit_label_count": 400,
+      "audited": 35,
+      "boundary": 0.019327617905889997,
+      "candidates": 7295,
+      "sweep": 3
+    }
+  ],
+  "runtime_seconds": 6.245329600060359,
+  "stage_seconds": {
+    "evaluation": 0.061435600044205785,
+    "features": 0.4697379998397082,
+    "inference": 0.05048249987885356,
+    "load_and_checksum": 1.8935732999816537,
+    "missing_pair_pilot": 0.015208600088953972,
+    "repair": 3.591943599982187,
+    "training": 0.05648269993253052
+  },
+  "started_epoch": 1796658546.05811,
+  "status": "completed",
+  "threshold": 0.35,
+  "tp": 13293
+}

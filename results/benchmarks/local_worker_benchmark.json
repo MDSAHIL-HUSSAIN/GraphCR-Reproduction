@@ -1,0 +1,135 @@
+{
+  "batches": [
+    {
+      "cpu_temperature": "unavailable via Windows ACPI/WMI",
+      "disk_read_gb": 0.0008697509765625,
+      "disk_write_gb": 0.009415626525878906,
+      "elapsed_seconds": 37.5553514957428,
+      "experiments": [
+        {
+          "dataset": "wdc",
+          "elapsed_seconds": 34.45138740539551,
+          "exit_code": 0,
+          "experiment_id": "cfg-0244687e70d6b626",
+          "f1": 0.974015850331298,
+          "peak_worker_gb": 0.2074432373046875
+        }
+      ],
+      "experiments_per_hour": 95.85850901723258,
+      "gpu_temperature_c_max": 40.0,
+      "mean_cpu_percent": 9.16,
+      "peak_system_ram_gb": 13.274574279785156,
+      "thermal_throttling": "not exposed by available sensors",
+      "workers_requested": 1,
+      "workers_started": 1
+    },
+    {
+      "cpu_temperature": "unavailable via Windows ACPI/WMI",
+      "disk_read_gb": 2.200875759124756,
+      "disk_write_gb": 0.13913869857788086,
+      "elapsed_seconds": 63.699554204940796,
+      "experiments": [
+        {
+          "dataset": "dexter_c50",
+          "elapsed_seconds": 59.94635057449341,
+          "exit_code": 0,
+          "experiment_id": "cfg-01395eeebc3e7021",
+          "f1": 0.8988452911693848,
+          "peak_worker_gb": 0.5243568420410156
+        },
+        {
+          "dataset": "dexter_c100",
+          "elapsed_seconds": 54.72282552719116,
+          "exit_code": 0,
+          "experiment_id": "cfg-01e2528d2a7a730d",
+          "f1": 0.8749789441768014,
+          "peak_worker_gb": 0.48241424560546875
+        }
+      ],
+      "experiments_per_hour": 113.03061834366085,
+      "gpu_temperature_c_max": 41.0,
+      "mean_cpu_percent": 16.440677966101696,
+      "peak_system_ram_gb": 15.179855346679688,
+      "thermal_throttling": "not exposed by available sensors",
+      "workers_requested": 2,
+      "workers_started": 2
+    },
+    {
+      "admission_status": "rejected",
+      "experiments": [],
+      "measured_prior_peak_system_ram_gb": 15.179855346679688,
+      "physical_ram_gb": 15.726432800292969,
+      "reason": "Measured lower-worker peak leaves less than the required 2.5 GiB physical-RAM reserve",
+      "workers_requested": 4,
+      "workers_started": 0
+    },
+    {
+      "admission_status": "rejected",
+      "experiments": [],
+      "measured_prior_peak_system_ram_gb": 15.179855346679688,
+      "physical_ram_gb": 15.726432800292969,
+      "reason": "Measured lower-worker peak leaves less than the required 2.5 GiB physical-RAM reserve",
+      "workers_requested": 12,
+      "workers_started": 0
+    }
+  ],
+  "finished_utc": 1796595493.272185,
+  "manifest": "configs/experiment_manifest_audited.yaml",
+  "per_dataset_peak_worker_gb": {
+    "dexter_c0": 1.66827392578125,
+    "dexter_c100": 0.48241424560546875,
+    "dexter_c50": 0.5243568420410156,
+    "musicbrainz": 0.6741828918457031,
+    "wdc": 0.2074432373046875
+  },
+  "recommended_workers": 1,
+  "started_utc": 1796595290.9540308,
+  "supplemental_single_worker": [
+    {
+      "cpu_temperature": "unavailable via Windows ACPI/WMI",
+      "disk_read_gb": 0.11178207397460938,
+      "disk_write_gb": 0.06439924240112305,
+      "elapsed_seconds": 202.60605192184448,
+      "experiments": [
+        {
+          "dataset": "dexter_c0",
+          "elapsed_seconds": 199.1325798034668,
+          "exit_code": 0,
+          "experiment_id": "cfg-018b04878f1fc94c",
+          "f1": 0.8304420802255164,
+          "peak_worker_gb": 1.66827392578125
+        }
+      ],
+      "experiments_per_hour": 17.768472194447103,
+      "gpu_temperature_c_max": 40.0,
+      "mean_cpu_percent": 9.54973544973545,
+      "peak_system_ram_gb": 14.51694107055664,
+      "thermal_throttling": "not exposed by available sensors",
+      "workers_requested": 1,
+      "workers_started": 1
+    },
+    {
+      "cpu_temperature": "unavailable via Windows ACPI/WMI",
+      "disk_read_gb": 0.01267242431640625,
+      "disk_write_gb": 0.01416921615600586,
+      "elapsed_seconds": 92.09883260726929,
+      "experiments": [
+        {
+          "dataset": "musicbrainz",
+          "elapsed_seconds": 87.96824598312378,
+          "exit_code": 0,
+          "experiment_id": "cfg-03d34ae1b1b8f885",
+          "f1": 0.6411594638230766,
+          "peak_worker_gb": 0.6741828918457031
+        }
+      ],
+      "experiments_per_hour": 39.08844333946373,
+      "gpu_temperature_c_max": 36.0,
+      "mean_cpu_percent": 9.284883720930232,
+      "peak_system_ram_gb": 13.45956802368164,
+      "thermal_throttling": "not exposed by available sensors",
+      "workers_requested": 1,
+      "workers_started": 1
+    }
+  ]
+}

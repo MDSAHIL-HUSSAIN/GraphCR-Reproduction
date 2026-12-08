@@ -1,0 +1,12 @@
+[Unit]
+Description=Validate GraphCR results and safely power off the VM
+After=graphcr-cloud.service
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/home/sahil/GraphCR-Reproduction
+ExecStart=/home/sahil/GraphCR-Reproduction/.venv-cloud/bin/python scripts/finalize_cloud_run.py --reason auto --shutdown --max-drain-minutes 120
+TimeoutStartSec=7500
+StandardOutput=append:/home/sahil/GraphCR-Reproduction/logs/cloud/finalizer.out.log
+StandardError=append:/home/sahil/GraphCR-Reproduction/logs/cloud/finalizer.err.log

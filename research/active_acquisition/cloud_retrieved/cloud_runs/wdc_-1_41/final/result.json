@@ -1,0 +1,68 @@
+{
+  "config_hash": "d8b2b67335dcb4f3e280c00a8ab2eefc7d3f9cc96439c3f798f7a2fc2d6bb73a",
+  "dataset": "wdc",
+  "id": "wdc_-1_41",
+  "input_graph_checksum": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+  "learning": {
+    "counterfactual_cache_hits": 479,
+    "counterfactual_computations": 3258,
+    "counterfactual_seconds": 27.67481218800185,
+    "feature_cache_reused": true,
+    "feature_seconds": 0.5753814859999693,
+    "labels": 2000,
+    "model_search_fallback": false,
+    "seed_fallback": true,
+    "stage_seconds": {
+      "active_learning": 67.57013189100007,
+      "classifier_training": 56.992479148999564,
+      "cluster_resolution_and_predictions": 2.7843897409888996,
+      "feature_generation": 0.00040880100004869746
+    },
+    "training_rows": 2000,
+    "wall_seconds": 128.22655700200016
+  },
+  "metrics": {
+    "graphcr_cpal": {
+      "f1": 0.9792932262068065,
+      "fn": 307,
+      "fp": 10,
+      "precision": 0.9986677324806821,
+      "recall": 0.9606561578879917,
+      "tp": 7496
+    },
+    "graphcr_cpal_v1": {
+      "f1": 0.9801999607920016,
+      "fn": 303,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9611687812379854,
+      "tp": 7500
+    }
+  },
+  "oracle_labels": 2000,
+  "original": {
+    "graphcr": {
+      "f1": 0.9783617702817546,
+      "fn": 320,
+      "fp": 11,
+      "precision": 0.9985321590605818,
+      "recall": 0.9589901320005126,
+      "tp": 7483
+    },
+    "robust": {
+      "f1": 0.9800718719372754,
+      "fn": 303,
+      "fp": 2,
+      "precision": 0.9997334044254865,
+      "recall": 0.9611687812379854,
+      "tp": 7500
+    }
+  },
+  "peak_memory_bytes": 173506560,
+  "records": 5534,
+  "refinement_oracle_queries": 0,
+  "refinement_seconds": 0.6675881189999018,
+  "seed": 41,
+  "threshold": -1,
+  "warm_start_verified": true
+}

@@ -1,0 +1,81 @@
+{
+  "baseline_method": "graphcr",
+  "bootstrap_classifier_count": 100,
+  "budget": 1500,
+  "canonical_hash": "09f948a24a2520da10947fc61f1f8927017939af70a9bd5dd08c63df7a1fa6af",
+  "completed_source_experiment_ids": [],
+  "dataset": "wdc",
+  "duplicate_count": 0,
+  "edge_features": [
+    "bridges",
+    "betweenness",
+    "complete_ratio"
+  ],
+  "elapsed_seconds": 59.32776761054993,
+  "execution_dependencies": [
+    "dataset_verified"
+  ],
+  "execution_environment": {
+    "GRAPHCR_COSINE_BLOCK_ROWS": "4096",
+    "GRAPHCR_INNER_JOBS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "execution_finished_utc": 1796596183.2986083,
+  "execution_hardware": {
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13500HX",
+    "hostname": "Senpai",
+    "logical_cpu_count": 20,
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.11 (main, May  7 2023, 18:05:05) [MSC v.1929 64 bit (AMD64)]"
+  },
+  "execution_implementation_hash": "6a8dad8ba50dba3a3a00f3b1ba6319e16cd52df2f579e654a770df52a28886ef",
+  "execution_started_utc": 1796596123.9708407,
+  "execution_status": "completed",
+  "expected_output_artifacts": [
+    "results/raw/e02.jsonl"
+  ],
+  "experiment_id": "cfg-09f948a24a2520da",
+  "f1": 0.9783843792855743,
+  "feature_combination": "f01",
+  "feature_ids": "0/1/2/3/4/5/6/7/8/9",
+  "fn": 312,
+  "fp": 19,
+  "graph_features": [
+    "pagerank",
+    "closeness",
+    "betweenness",
+    "cluster_coefficient"
+  ],
+  "implementation_dataset_label": "DS-WDC",
+  "implementation_hash": "b5bed73d9b4e3719e20f3099b8946fc4c34f22592b279ba1d8ac13a9079881aa",
+  "initial_training_size": 20,
+  "input_graph": "data/graphs/DS-WDC/threshold_-1",
+  "input_graph_checksum": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+  "iteration_budget": 20,
+  "labeling_budget": 1500,
+  "noise_ratio": 0.0,
+  "oracle": "perfect",
+  "oracle_type": "perfect",
+  "paper_targets": [
+    {
+      "group": "E02",
+      "paper_section": "5.2 / Figure 4"
+    }
+  ],
+  "precision": 0.9974700399467377,
+  "recall": 0.9600153787004998,
+  "repetition": 3,
+  "runtime_profile_required": false,
+  "runtime_seconds": 42.050109199946746,
+  "seed": 59,
+  "selection_strategy": "bootstrap",
+  "source_commit": "68c0df6c774b2ff08edc9ae2491301deb00cc583",
+  "source_experiment_ids": [
+    "e02-wdc--1-f01-bootstrap-1500-0p0-graphcr-59"
+  ],
+  "status": "pending",
+  "threshold": -1.0,
+  "tp": 7491
+}

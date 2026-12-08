@@ -1,0 +1,1 @@
+DS-C100	True	0.2	perfect	bootstrap	0.5	1500	20	1.0	0.5026666666666667	['pagerank', 'closeness', 'betweenness', 'cluster_coefficient', 'normal_link_ratio', 'strong_link_ratio', 'sim', 'bridges', 'betweenness', 'complete_ratio']	16014	13689	718	2325	0.9501631151523565	0.8548145372798801	0.8999704151737287

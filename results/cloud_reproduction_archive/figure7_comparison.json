@@ -1,0 +1,275 @@
+[
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9011314583836579,
+    "f1_std": 0.0006979227443236612,
+    "published_f1": 0.8961001348547941,
+    "digitization_tolerance": 0.001,
+    "delta_pp": 0.5031323528863818
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9027236173589636,
+    "f1_std": 0.0032110958426880957,
+    "published_f1": 0.9063200823256155,
+    "digitization_tolerance": 0.001,
+    "delta_pp": -0.3596464966651891
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c0",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8996479368838258,
+    "f1_std": 0.0074276884780247075,
+    "published_f1": 0.9008195322706098,
+    "digitization_tolerance": 0.001,
+    "delta_pp": -0.1171595386784019
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9136300448296589,
+    "f1_std": 0.00045323051725016647,
+    "published_f1": 0.9172552960252081,
+    "digitization_tolerance": 0.001,
+    "delta_pp": -0.36252511955491284
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9157655021565527,
+    "f1_std": 0.0014427526286657358,
+    "published_f1": 0.9079263678320957,
+    "digitization_tolerance": 0.001,
+    "delta_pp": 0.7839134324457042
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c50",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap_comb",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9194353304824504,
+    "f1_std": 0.002343263744977511,
+    "published_f1": 0.9203079770867713,
+    "digitization_tolerance": 0.001,
+    "delta_pp": -0.0872646604320848
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.3,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9240925029726808,
+    "f1_std": 0.0017862626356955629,
+    "published_f1": 0.9156105697850059,
+    "digitization_tolerance": 0.001,
+    "delta_pp": 0.8481933187674873
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.5,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.931670195123721,
+    "f1_std": 0.0024697738864903457,
+    "published_f1": 0.9287788711732502,
+    "digitization_tolerance": 0.001,
+    "delta_pp": 0.2891323950470759
+  },
+  {
+    "group": "E05",
+    "dataset": "dexter_c100",
+    "threshold": 0.7,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9154605278067859,
+    "f1_std": 0.004359706036922585,
+    "published_f1": 0.9189823592954999,
+    "digitization_tolerance": 0.001,
+    "delta_pp": -0.3521831488713989
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.35,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8632960851979212,
+    "f1_std": 0.003366829148311136,
+    "published_f1": 0.8644004279578349,
+    "digitization_tolerance": 0.001,
+    "delta_pp": -0.11043427599136679
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.4,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8508775589782019,
+    "f1_std": 0.0016316380108537339,
+    "published_f1": 0.8504345233107296,
+    "digitization_tolerance": 0.001,
+    "delta_pp": 0.04430356674723912
+  },
+  {
+    "group": "E05",
+    "dataset": "musicbrainz",
+    "threshold": 0.45,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.8109916546424449,
+    "f1_std": 0.0032738110870914237,
+    "published_f1": 0.8098075358072917,
+    "digitization_tolerance": 0.001,
+    "delta_pp": 0.11841188351532361
+  },
+  {
+    "group": "E05",
+    "dataset": "wdc",
+    "threshold": -1.0,
+    "method": "graphcr",
+    "features": "f01",
+    "strategy": "bootstrap",
+    "budget": 2000,
+    "noise": 0.0,
+    "repetitions": 3,
+    "seeds": [
+      31,
+      41,
+      59
+    ],
+    "f1_mean": 0.9783747994058745,
+    "f1_std": 0.00034220057352580657,
+    "published_f1": 0.9128713395021143,
+    "digitization_tolerance": 0.001,
+    "delta_pp": 6.550345990376016
+  }
+]

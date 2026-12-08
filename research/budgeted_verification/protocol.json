@@ -1,0 +1,11 @@
+{
+  "baseline_labels": 2000,
+  "learning_labels": 1800,
+  "verification_labels": 200,
+  "max_queries_per_join": 20,
+  "candidate_source": "raw_edges_between_filtered_components",
+  "candidate_order": "descending_max_raw_similarity_then_ascending_record_ids",
+  "verification": "complete_positive_oracle_closure",
+  "development_seed": 31,
+  "repeated_seeds": [41, 59, 71]
+}

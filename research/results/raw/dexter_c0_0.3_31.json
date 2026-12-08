@@ -1,0 +1,93 @@
+{
+  "calibration": "out_of_bag_logistic",
+  "config": {
+    "audit_sample": 12,
+    "labeling_budget": 2000,
+    "method": "Impact GraphCR",
+    "minimum_available_gib": 2.0,
+    "missing_pilot": 200,
+    "noise_ratio": 0.0,
+    "observed_pilot": 600,
+    "oracle": "perfect",
+    "phase": "initial",
+    "seed": 31,
+    "seeds": [
+      31
+    ],
+    "sweeps": 3,
+    "trees": 64,
+    "version": "0.1.0"
+  },
+  "config_hash": "795bfc029ef1c7da5de8090b011dcfd77c73d574bdf6698b9444fa495a0a43cc",
+  "dataset": "dexter_c0",
+  "dependencies": {
+    "networkx": "2.8.7",
+    "numpy": "1.23.3",
+    "psutil": "5.9.5",
+    "scikit-learn": "1.1.2"
+  },
+  "f1": 0.8231021071033278,
+  "finished_epoch": 1796658422.0167856,
+  "fn": 50259,
+  "fp": 86551,
+  "id": "dexter_c0_0.3_31",
+  "implementation_hash": "624e67ee868f4ee894ccd5ed3042a59c997fee2fb3b460d5d89f1ad820e6cfea",
+  "input_graph": "data/graphs/DS-C0/DS-C0/SW_0.3",
+  "input_graph_checksum": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+  "labels_by_phase": {
+    "missing_pilot": 200,
+    "observed_pilot": 600,
+    "repair_audit": 1200
+  },
+  "labels_used": 2000,
+  "missing_pair_prior": 0.017412935323383085,
+  "observed_edges": 442772,
+  "original_components": 2851,
+  "peak_working_set_bytes": 1657286656,
+  "pid": 110772,
+  "precision": 0.7862083104846878,
+  "python": "3.10.11",
+  "reader_hash": "a53af7494025976b9de8563215e54d2da0376190a9a68912e0c8af89426e05d9",
+  "recall": 0.8636289635486479,
+  "records": 21023,
+  "repair_sweeps": [
+    {
+      "accepted": 392,
+      "audit_label_count": 400,
+      "audited": 33,
+      "boundary": 0.37211579659834904,
+      "candidates": 9720,
+      "sweep": 1
+    },
+    {
+      "accepted": 225,
+      "audit_label_count": 400,
+      "audited": 34,
+      "boundary": 0.4150827819308049,
+      "candidates": 8943,
+      "sweep": 2
+    },
+    {
+      "accepted": 169,
+      "audit_label_count": 400,
+      "audited": 37,
+      "boundary": 0.4261869398149546,
+      "candidates": 8235,
+      "sweep": 3
+    }
+  ],
+  "runtime_seconds": 50.50683180009946,
+  "stage_seconds": {
+    "evaluation": 0.06517890002578497,
+    "features": 8.722090899944305,
+    "inference": 2.7146660001017153,
+    "load_and_checksum": 18.17302060010843,
+    "missing_pair_pilot": 0.05859109992161393,
+    "repair": 20.560244800057262,
+    "training": 0.11075919982977211
+  },
+  "started_epoch": 1796658371.5095847,
+  "status": "completed",
+  "threshold": 0.3,
+  "tp": 318287
+}

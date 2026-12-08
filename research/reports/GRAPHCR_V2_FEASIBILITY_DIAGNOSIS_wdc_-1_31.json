@@ -1,0 +1,1308 @@
+{
+  "atom_proposals": {
+    "all_true": 55,
+    "any_true": 55,
+    "n": 18146,
+    "some_true": 0,
+    "verified": 18146
+  },
+  "curves": {
+    "consistency": [
+      {
+        "coverage": 6.247813265357125e-06,
+        "exposure": 1,
+        "precision": 1.0,
+        "proposals": 1,
+        "recovery": 0.0033333333333333335,
+        "true": 1
+      },
+      {
+        "coverage": 4.9982506122857e-05,
+        "exposure": 8,
+        "precision": 0.5,
+        "proposals": 5,
+        "recovery": 0.013333333333333334,
+        "true": 4
+      },
+      {
+        "coverage": 0.0001436997051032139,
+        "exposure": 23,
+        "precision": 0.30434782608695654,
+        "proposals": 10,
+        "recovery": 0.023333333333333334,
+        "true": 7
+      },
+      {
+        "coverage": 0.00046233818163642727,
+        "exposure": 74,
+        "precision": 0.17567567567567569,
+        "proposals": 25,
+        "recovery": 0.043333333333333335,
+        "true": 13
+      },
+      {
+        "coverage": 0.0010121457489878543,
+        "exposure": 162,
+        "precision": 0.08024691358024691,
+        "proposals": 42,
+        "recovery": 0.043333333333333335,
+        "true": 13
+      },
+      {
+        "coverage": 0.0012620582796021393,
+        "exposure": 202,
+        "precision": 0.06435643564356436,
+        "proposals": 50,
+        "recovery": 0.043333333333333335,
+        "true": 13
+      },
+      {
+        "coverage": 0.002661568451042135,
+        "exposure": 426,
+        "precision": 0.03051643192488263,
+        "proposals": 100,
+        "recovery": 0.043333333333333335,
+        "true": 13
+      },
+      {
+        "coverage": 0.007035037736792123,
+        "exposure": 1126,
+        "precision": 0.011545293072824156,
+        "proposals": 250,
+        "recovery": 0.043333333333333335,
+        "true": 13
+      },
+      {
+        "coverage": 0.010033988104163543,
+        "exposure": 1606,
+        "precision": 0.0136986301369863,
+        "proposals": 340,
+        "recovery": 0.07333333333333333,
+        "true": 22
+      },
+      {
+        "coverage": 0.015057229969510671,
+        "exposure": 2410,
+        "precision": 0.009128630705394191,
+        "proposals": 500,
+        "recovery": 0.07333333333333333,
+        "true": 22
+      },
+      {
+        "coverage": 0.03325711001149598,
+        "exposure": 5323,
+        "precision": 0.004133007702423445,
+        "proposals": 1000,
+        "recovery": 0.07333333333333333,
+        "true": 22
+      },
+      {
+        "coverage": 0.050007497375918426,
+        "exposure": 8004,
+        "precision": 0.002748625687156422,
+        "proposals": 1430,
+        "recovery": 0.07333333333333333,
+        "true": 22
+      },
+      {
+        "coverage": 0.10001499475183685,
+        "exposure": 16008,
+        "precision": 0.0017491254372813594,
+        "proposals": 2879,
+        "recovery": 0.09333333333333334,
+        "true": 28
+      },
+      {
+        "coverage": 0.25000624781326536,
+        "exposure": 40015,
+        "precision": 0.0009246532550293639,
+        "proposals": 7278,
+        "recovery": 0.12333333333333334,
+        "true": 37
+      },
+      {
+        "coverage": 0.5000312390663267,
+        "exposure": 80033,
+        "precision": 0.002873814551497507,
+        "proposals": 11797,
+        "recovery": 0.7666666666666667,
+        "true": 230
+      },
+      {
+        "coverage": 0.7500312390663267,
+        "exposure": 120047,
+        "precision": 0.0023824002265779238,
+        "proposals": 15136,
+        "recovery": 0.9533333333333334,
+        "true": 286
+      },
+      {
+        "coverage": 0.9000224921277553,
+        "exposure": 144054,
+        "precision": 0.0019923084398905965,
+        "proposals": 17115,
+        "recovery": 0.9566666666666667,
+        "true": 287
+      },
+      {
+        "coverage": 1.0,
+        "exposure": 160056,
+        "precision": 0.0017931224071574949,
+        "proposals": 18146,
+        "recovery": 0.9566666666666667,
+        "true": 287
+      }
+    ],
+    "disjoint": [
+      {
+        "coverage": 0.019613759806879905,
+        "exposure": 195,
+        "precision": 0.0,
+        "proposals": 1,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.052705693019513174,
+        "exposure": 524,
+        "precision": 0.0,
+        "proposals": 4,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.06175819754576544,
+        "exposure": 614,
+        "precision": 0.0,
+        "proposals": 5,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.09223496278414806,
+        "exposure": 917,
+        "precision": 0.0,
+        "proposals": 10,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.10350030175015087,
+        "exposure": 1029,
+        "precision": 0.0,
+        "proposals": 12,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.16887950110641722,
+        "exposure": 1679,
+        "precision": 0.0,
+        "proposals": 25,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.25015087507543754,
+        "exposure": 2487,
+        "precision": 0.0,
+        "proposals": 45,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.26825588412794205,
+        "exposure": 2667,
+        "precision": 0.0,
+        "proposals": 50,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.411888955944478,
+        "exposure": 4095,
+        "precision": 0.0,
+        "proposals": 100,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.5011064172198753,
+        "exposure": 4982,
+        "precision": 0.0,
+        "proposals": 141,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.6682760008046671,
+        "exposure": 6644,
+        "precision": 0.002408187838651415,
+        "proposals": 250,
+        "recovery": 0.05333333333333334,
+        "true": 16
+      },
+      {
+        "coverage": 0.7500502916918125,
+        "exposure": 7457,
+        "precision": 0.004559474319431407,
+        "proposals": 337,
+        "recovery": 0.11333333333333333,
+        "true": 34
+      },
+      {
+        "coverage": 0.8453027559847113,
+        "exposure": 8404,
+        "precision": 0.00475963826749167,
+        "proposals": 500,
+        "recovery": 0.13333333333333333,
+        "true": 40
+      },
+      {
+        "coverage": 0.900020116676725,
+        "exposure": 8948,
+        "precision": 0.004470272686633884,
+        "proposals": 636,
+        "recovery": 0.13333333333333333,
+        "true": 40
+      },
+      {
+        "coverage": 1.0,
+        "exposure": 9942,
+        "precision": 0.005632669483001408,
+        "proposals": 891,
+        "recovery": 0.18666666666666668,
+        "true": 56
+      }
+    ],
+    "utility": [
+      {
+        "coverage": 0.0012183235867446393,
+        "exposure": 195,
+        "precision": 0.0,
+        "proposals": 1,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.004648373069425701,
+        "exposure": 744,
+        "precision": 0.0,
+        "proposals": 5,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.008053431299045333,
+        "exposure": 1289,
+        "precision": 0.0,
+        "proposals": 10,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.010402609086819612,
+        "exposure": 1665,
+        "precision": 0.0,
+        "proposals": 14,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.01633803168890888,
+        "exposure": 2615,
+        "precision": 0.0,
+        "proposals": 25,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.027415404608387064,
+        "exposure": 4388,
+        "precision": 0.0,
+        "proposals": 50,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.0457714799820063,
+        "exposure": 7326,
+        "precision": 0.0,
+        "proposals": 100,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.05031364022592093,
+        "exposure": 8053,
+        "precision": 0.0,
+        "proposals": 114,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.08854400959664117,
+        "exposure": 14172,
+        "precision": 0.0,
+        "proposals": 250,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.10010246413755186,
+        "exposure": 16022,
+        "precision": 0.0,
+        "proposals": 295,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.14553656220322886,
+        "exposure": 23294,
+        "precision": 0.0,
+        "proposals": 500,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.2322812015794472,
+        "exposure": 37178,
+        "precision": 0.0,
+        "proposals": 1000,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.25011870845204176,
+        "exposure": 40033,
+        "precision": 0.0,
+        "proposals": 1118,
+        "recovery": 0.0,
+        "true": 0
+      },
+      {
+        "coverage": 0.5000437346928575,
+        "exposure": 80035,
+        "precision": 0.00019991253826450928,
+        "proposals": 3487,
+        "recovery": 0.05333333333333334,
+        "true": 16
+      },
+      {
+        "coverage": 0.7500249912530614,
+        "exposure": 120046,
+        "precision": 0.0018742815254152575,
+        "proposals": 8426,
+        "recovery": 0.75,
+        "true": 225
+      },
+      {
+        "coverage": 0.9000037486879592,
+        "exposure": 144051,
+        "precision": 0.0016035987254514026,
+        "proposals": 14010,
+        "recovery": 0.77,
+        "true": 231
+      },
+      {
+        "coverage": 1.0,
+        "exposure": 160056,
+        "precision": 0.0017931224071574949,
+        "proposals": 18146,
+        "recovery": 0.9566666666666667,
+        "true": 287
+      }
+    ]
+  },
+  "dataset": "wdc",
+  "disjoint": {
+    "exposure": 9942,
+    "n": 891,
+    "precision": 0.005632669483001408,
+    "true": 56
+  },
+  "eligible": {
+    "count": 18146,
+    "exposure": 160056,
+    "precision": 0.0017931224071574949,
+    "true": 287
+  },
+  "grouped_ap": 0.9756208140544804,
+  "id": "wdc_-1_31",
+  "ledger_positive": 1948,
+  "ledger_size": 2000,
+  "ledger_support_reference": 0.7167136675535113,
+  "model": {
+    "coefficients": {
+      "attribute_cosine": 0.15774660041194255,
+      "brand_jaccard": 1.1026789882078394,
+      "brand_missing": 0.0,
+      "description_jaccard": -1.8115488846046626,
+      "identifier_agreement": 0.0,
+      "identifier_conflict": 0.0,
+      "identifier_missing": 3.36832817965838e-05,
+      "numeric_agreement": 0.0,
+      "numeric_missing": 3.36832817965838e-05,
+      "rare_token_overlap": 1.6725024498855983,
+      "title_cosine": 0.21854067398511534,
+      "title_exact": 1.167094040110384,
+      "title_missing": 0.0,
+      "track_agreement": 0.0
+    },
+    "intercept": 3.062533965763533
+  },
+  "motifs": {
+    "brand_or_artist_overlap": {
+      "mean_score": 0.9661570305155271,
+      "n": 3819,
+      "precision": 0.0013092432573972245
+    },
+    "description_or_album_overlap": {
+      "mean_score": 0.9605203107118588,
+      "n": 3185,
+      "precision": 0.0012558869701726845
+    },
+    "exact_identifier": {
+      "mean_score": null,
+      "n": 0,
+      "precision": null
+    },
+    "exact_title": {
+      "mean_score": 0.9983269924616182,
+      "n": 1,
+      "precision": 0.0
+    },
+    "exact_title_without_brand": {
+      "mean_score": null,
+      "n": 0,
+      "precision": null
+    },
+    "identifier_conflict": {
+      "mean_score": null,
+      "n": 0,
+      "precision": null
+    },
+    "identifier_missing": {
+      "mean_score": 0.9645465415555395,
+      "n": 4096,
+      "precision": 0.001220703125
+    },
+    "title_artist_duration": {
+      "mean_score": null,
+      "n": 0,
+      "precision": null
+    },
+    "track_agreement": {
+      "mean_score": null,
+      "n": 0,
+      "precision": null
+    }
+  },
+  "observed": 300,
+  "overlap": {
+    "incidence_top_1pct": 0.06723244792240714,
+    "max_fragment_degree": 75
+  },
+  "records": 5534,
+  "retrieved": {
+    "n": 61284,
+    "precision": 0.004617844788199204,
+    "true": 283
+  },
+  "sample_false_positives": [
+    {
+      "features": {
+        "attribute_cosine": 0.9999999403953552,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.40824830532073975,
+        "title_cosine": 1.0000001192092896,
+        "title_exact": 1.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " HP Intel Xeon L5420 - Prijzen @NL Tweakers@NL"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " HP Intel Xeon L5420 - Prijzen @NL Tweakers@NL"
+      },
+      "score": 0.9983269924616182
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.4246916174888611,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.5773502588272095,
+        "title_cosine": 0.5357121229171753,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " HP Midline 500GB (659341-B21), - Prijzen @NL (659341-B21) Tweakers@NL"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " HP Midline (659337-B21), 1TB - Prijzen @NL (659337-B21) Tweakers@NL"
+      },
+      "score": 0.995106629613292
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.752230703830719,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.5,
+        "title_cosine": 0.7868707776069641,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Enterprise Capacity 3.5 HDD SAS 512n Secure, 6Gb/s (2016), 4TB - Prijzen @NL Secure Tweakers@NL (2016)"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Enterprise Capacity 3.5 HDD SAS 512n, 6Gb/s (2016), 3TB - Prijzen @NL 512n Tweakers@NL (2016)"
+      },
+      "score": 0.9949942845920512
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.4387993812561035,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.4472135901451111,
+        "title_cosine": 0.5489549040794373,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " HP DL380p Gen8 Intel Xeon E5-2637v2 (3.5GHz/4-core/15MB/130W) - Prijzen @NL Tweakers@NL"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " HP DL560 Gen8 Intel Xeon E5-4617 (2.9GHz/6-core/15MB/130W) - Prijzen @NL Tweakers@NL"
+      },
+      "score": 0.9939548424629242
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.5874881148338318,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.40824830532073975,
+        "title_cosine": 0.5217485427856445,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " HP Intel Xeon L5506 - Prijzen @NL Tweakers@NL"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " HP Xeon L5506 Boxed - Prijzen @NL Tweakers@NL"
+      },
+      "score": 0.9936616239777128
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.762169361114502,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3162277638912201,
+        "title_cosine": 0.7542650699615479,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Constellation ES.3 ST1000NM0023, 1TB - Prijzen @NL Tweakers@NL ST1000NM0023"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Constellation ES.3 ST2000NM0023, 2TB - Prijzen @NL Tweakers@NL ST2000NM0023"
+      },
+      "score": 0.9931677073782683
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.30051249265670776,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.37796446681022644,
+        "title_cosine": 0.2655041813850403,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Savvio 15K.3 ST9146753SS, 146GB - Prijzen @NL Tweakers@NL ST9146753SS"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Savvio ST973402SS, 73.4GB - Prijzen @NL ST973402SS Tweakers@NL"
+      },
+      "score": 0.9926293768527757
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.31081706285476685,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.28867512941360474,
+        "title_cosine": 0.36516714096069336,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Constellation.2 ST91000642SS, 1TB - Prijzen @NL ST91000642SS Tweakers@NL"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Constellation ES.2 ST33000650SS, 3TB - Prijzen @NL Tweakers@NL ST33000650SS"
+      },
+      "score": 0.9916484738581952
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.5814559459686279,
+        "brand_jaccard": 0.5,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.5773502588272095,
+        "title_cosine": 0.44585317373275757,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " HP DL380p Gen8 Intel Xeon E5-2695v2 (2.4GHz/12-core/30MB/115W) - Prijzen @NL Tweakers@NL"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " 712771-B21 HP Xeon E5-2695v2 2.4GHz DL360p G8 "
+      },
+      "score": 0.9915802546299262
+    },
+    {
+      "features": {
+        "attribute_cosine": 0.30626505613327026,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.0,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.2773500978946686,
+        "title_cosine": 0.40699777007102966,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "left": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Enterprise Capacity 3.5 HDD (Helium) SAS 12Gb/s, 4Kn SED, 10TB - Prijzen @NL Tweakers@NL 12Gb/s SED"
+      },
+      "right": {
+        "model": "",
+        "numeric": "",
+        "title": " Seagate Enterprise Capacity 3.5 HDD SAS 512n, 6Gb/s (2016), 3TB - Prijzen @NL 512n Tweakers@NL (2016)"
+      },
+      "score": 0.9915609182155289
+    }
+  ],
+  "skipped": {},
+  "source_fields_nonempty": {
+    "brand": 5534,
+    "catalogue": 0,
+    "description": 4922,
+    "model": 0,
+    "numeric": 0,
+    "title": 5534
+  },
+  "threshold": -1,
+  "transfer": {
+    "discarded_cross_filtered": {
+      "ap": 0.9773702439504447,
+      "auc": 0.784,
+      "brier": 0.06955951735819792,
+      "feature_means": {
+        "attribute_cosine": 0.8634445071220398,
+        "brand_jaccard": 0.9407407641410828,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.8820652365684509,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3637513220310211,
+        "title_cosine": 0.8975427746772766,
+        "title_exact": 0.1111111119389534,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "mean_score": 0.9708782799359117,
+      "n": 135,
+      "negative_feature_means": {
+        "attribute_cosine": 0.878731369972229,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.9821526408195496,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3338126540184021,
+        "title_cosine": 0.8956259489059448,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "outside_ledger_support": 0.007407407407407408,
+      "population_n": 135,
+      "population_prevalence": 0.9259259259259259,
+      "population_true": 125,
+      "positive_feature_means": {
+        "attribute_cosine": 0.8622216582298279,
+        "brand_jaccard": 0.9359999895095825,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.8740583658218384,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3661464750766754,
+        "title_cosine": 0.8976962566375732,
+        "title_exact": 0.11999999731779099,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "prevalence": 0.9259259259259259,
+      "score_quantiles": [
+        0.9553465393033277,
+        0.9605938896357361,
+        0.9698063226896158,
+        0.9868067984992573,
+        0.991296663720119,
+        0.9922381420394846
+      ],
+      "support_distance_median": 0.1822153983910079,
+      "true": 125
+    },
+    "discarded_original_all": {
+      "ap": 0.9835112755363725,
+      "auc": 0.6974403075677863,
+      "brier": 0.03642366585027986,
+      "feature_means": {
+        "attribute_cosine": 0.8263732194900513,
+        "brand_jaccard": 0.8957765698432922,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.8347042202949524,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3466172516345978,
+        "title_cosine": 0.8706115484237671,
+        "title_exact": 0.08038146793842316,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "mean_score": 0.9696460071223817,
+      "n": 734,
+      "negative_feature_means": {
+        "attribute_cosine": 0.8583194017410278,
+        "brand_jaccard": 0.9642857313156128,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.9303604364395142,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3189377784729004,
+        "title_cosine": 0.8966529965400696,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "outside_ledger_support": 0.014986376021798364,
+      "population_n": 734,
+      "population_prevalence": 0.9618528610354223,
+      "population_true": 706,
+      "positive_feature_means": {
+        "attribute_cosine": 0.8251060843467712,
+        "brand_jaccard": 0.893059492111206,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.8309109210968018,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.34771502017974854,
+        "title_cosine": 0.8695785999298096,
+        "title_exact": 0.08356940746307373,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "prevalence": 0.9618528610354223,
+      "score_quantiles": [
+        0.9280210643063735,
+        0.9590516414549328,
+        0.9680723191373175,
+        0.9862604588370858,
+        0.9913254617535894,
+        0.9941608201979883
+      ],
+      "support_distance_median": 0.19808659565394393,
+      "true": 706
+    },
+    "ledger_in_sample": {
+      "ap": 0.9902315475073938,
+      "auc": 0.7367418259358711,
+      "brier": 0.02495194377542326,
+      "feature_means": {
+        "attribute_cosine": 0.779156506061554,
+        "brand_jaccard": 0.8757500052452087,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.6991226673126221,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3787824213504791,
+        "title_cosine": 0.8068721890449524,
+        "title_exact": 0.057999998331069946,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "mean_score": 0.9740021303593929,
+      "n": 2000,
+      "negative_feature_means": {
+        "attribute_cosine": 0.7950448393821716,
+        "brand_jaccard": 0.8653846383094788,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.8401865363121033,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.32242095470428467,
+        "title_cosine": 0.8265301585197449,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "outside_ledger_support": null,
+      "positive_feature_means": {
+        "attribute_cosine": 0.778732180595398,
+        "brand_jaccard": 0.8760266900062561,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.6953569650650024,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3802868127822876,
+        "title_cosine": 0.8063475489616394,
+        "title_exact": 0.05954825505614281,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "prevalence": 0.974,
+      "score_quantiles": [
+        0.9231609342886882,
+        0.9608996687419853,
+        0.9716818796906458,
+        0.9911895940235254,
+        0.9948515679208643,
+        0.9964682934585815
+      ],
+      "support_distance_median": null,
+      "true": 1948
+    },
+    "new_retrieval_disconnected_raw": {
+      "ap": 0.004237669579605408,
+      "auc": 0.8069125549584758,
+      "brier": 0.9311936443536445,
+      "feature_means": {
+        "attribute_cosine": 0.39673545956611633,
+        "brand_jaccard": 0.955322265625,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.5488172769546509,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.11640165001153946,
+        "title_cosine": 0.29683029651641846,
+        "title_exact": 0.0009765625,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "mean_score": 0.9650917064195562,
+      "n": 8192,
+      "negative_feature_means": {
+        "attribute_cosine": 0.39650967717170715,
+        "brand_jaccard": 0.9553004503250122,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.548698365688324,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.11625329405069351,
+        "title_cosine": 0.2965448796749115,
+        "title_exact": 0.0008549096528440714,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "outside_ledger_support": 0.90576171875,
+      "population_n": 60963,
+      "population_prevalence": 0.000442891589980808,
+      "population_true": 27,
+      "positive_feature_means": {
+        "attribute_cosine": 0.8588575720787048,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.7924069762229919,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.42009323835372925,
+        "title_cosine": 0.8812136650085449,
+        "title_exact": 0.25,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "prevalence": 0.00048828125,
+      "score_quantiles": [
+        0.9003241608060515,
+        0.9419013383129936,
+        0.9666116532657966,
+        0.9863695353841699,
+        0.9922665257499101,
+        0.9984323793376553
+      ],
+      "support_distance_median": 2.415000419643312,
+      "true": 4
+    },
+    "new_retrieval_same_raw": {
+      "ap": 0.7099171962228604,
+      "auc": 0.5050659264399723,
+      "brier": 0.2783611077316654,
+      "feature_means": {
+        "attribute_cosine": 0.8719213604927063,
+        "brand_jaccard": 0.9892473220825195,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.8955941200256348,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.35724616050720215,
+        "title_cosine": 0.892522394657135,
+        "title_exact": 0.02688172087073326,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "mean_score": 0.9692057228128912,
+      "n": 186,
+      "negative_feature_means": {
+        "attribute_cosine": 0.8669853210449219,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.8714935183525085,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.34257522225379944,
+        "title_cosine": 0.8801357746124268,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "outside_ledger_support": 0.0,
+      "population_n": 186,
+      "population_prevalence": 0.7043010752688172,
+      "population_true": 131,
+      "positive_feature_means": {
+        "attribute_cosine": 0.8739938139915466,
+        "brand_jaccard": 0.9847328066825867,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.9057124257087708,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3634057343006134,
+        "title_cosine": 0.8977226614952087,
+        "title_exact": 0.038167938590049744,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "prevalence": 0.7043010752688172,
+      "score_quantiles": [
+        0.9553004916847195,
+        0.9599997940336158,
+        0.9684763290143181,
+        0.9826128719509798,
+        0.9904896721950732,
+        0.9909033942176927
+      ],
+      "support_distance_median": 0.19259769162120932,
+      "true": 131
+    },
+    "retained_unqueried": {
+      "ap": 0.9993082367478953,
+      "auc": 0.8107011070110701,
+      "brier": 0.003340912488868633,
+      "feature_means": {
+        "attribute_cosine": 0.7752925157546997,
+        "brand_jaccard": 0.8839219808578491,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.6990293860435486,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.46808719635009766,
+        "title_cosine": 0.7882902026176453,
+        "title_exact": 0.0956585705280304,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "mean_score": 0.9781875489940701,
+      "n": 2718,
+      "negative_feature_means": {
+        "attribute_cosine": 0.8969953060150146,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.9417308568954468,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.3574908673763275,
+        "title_cosine": 0.8961274027824402,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "outside_ledger_support": 0.11589403973509933,
+      "population_n": 2718,
+      "population_prevalence": 0.9970566593083149,
+      "population_true": 2710,
+      "positive_feature_means": {
+        "attribute_cosine": 0.7749333381652832,
+        "brand_jaccard": 0.8835793137550354,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.6983129382133484,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.4684136211872101,
+        "title_cosine": 0.7879719138145447,
+        "title_exact": 0.095940962433815,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "prevalence": 0.9970566593083149,
+      "score_quantiles": [
+        0.9264893247355559,
+        0.964117797258457,
+        0.9771737003567287,
+        0.9928047465146601,
+        0.9955265877197197,
+        0.9984600160866275
+      ],
+      "support_distance_median": 0.3137308944276598,
+      "true": 2710
+    },
+    "verified_implied_sample": {
+      "ap": 0.10154721576321486,
+      "auc": 0.653825470545099,
+      "brier": 0.9294462633854167,
+      "feature_means": {
+        "attribute_cosine": 0.2436234951019287,
+        "brand_jaccard": 0.8599853515625,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.44758930802345276,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.0797061175107956,
+        "title_cosine": 0.18196949362754822,
+        "title_exact": 0.000244140625,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "mean_score": 0.9645465415555395,
+      "n": 4096,
+      "negative_feature_means": {
+        "attribute_cosine": 0.24283118546009064,
+        "brand_jaccard": 0.8598142266273499,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.44725918769836426,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.07925550639629364,
+        "title_cosine": 0.18107515573501587,
+        "title_exact": 0.0002444390265736729,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "outside_ledger_support": 0.8330078125,
+      "positive_feature_means": {
+        "attribute_cosine": 0.8918994069099426,
+        "brand_jaccard": 1.0,
+        "brand_missing": 0.0,
+        "description_jaccard": 0.7177139520645142,
+        "identifier_agreement": 0.0,
+        "identifier_conflict": 0.0,
+        "identifier_missing": 1.0,
+        "numeric_agreement": 0.0,
+        "numeric_missing": 1.0,
+        "rare_token_overlap": 0.44840890169143677,
+        "title_cosine": 0.9137125015258789,
+        "title_exact": 0.0,
+        "title_missing": 0.0,
+        "track_agreement": 0.0
+      },
+      "prevalence": 0.001220703125,
+      "score_quantiles": [
+        0.8520681954351625,
+        0.9402972736517967,
+        0.9679614585168759,
+        0.9829646480317527,
+        0.9899930868773261,
+        0.9983269924616182
+      ],
+      "support_distance_median": 2.2338754820658084,
+      "true": 5
+    }
+  },
+  "verified": {
+    "ap": 0.003123301281746391,
+    "auc": 0.5914485794091701,
+    "exposure": 160056,
+    "mean_score": 0.9644899211040295,
+    "precision": 0.0017931224071574949,
+    "true": 287
+  }
+}

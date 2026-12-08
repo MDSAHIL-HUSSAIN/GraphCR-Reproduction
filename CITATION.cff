@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite this repository and the original GraphCR paper when using these results."
+title: "GraphCR Reproduction and Probabilistic Partition Refinement"
+type: software
+authors:
+  - name: "MDSAHIL-HUSSAIN"
+repository-code: "https://github.com/MDSAHIL-HUSSAIN/GraphCR-Reproduction"
+references:
+  - type: article
+    title: "Graph Metrics-driven Record Cluster Repair meets LLM-based active learning"
+    authors:
+      - family-names: Christen
+        given-names: Victor
+      - family-names: Obraczka
+        given-names: Daniel
+      - family-names: Hofer
+        given-names: Marvin
+      - family-names: Franke
+        given-names: Martin
+      - family-names: Rahm
+        given-names: Erhard
+    journal: "ACM Journal of Data and Information Quality"
+    year: 2025
+    doi: "10.1145/3735511"

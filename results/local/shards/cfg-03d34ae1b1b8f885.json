@@ -1,0 +1,81 @@
+{
+  "baseline_method": "graphcr",
+  "bootstrap_classifier_count": 100,
+  "budget": 1000,
+  "canonical_hash": "03d34ae1b1b8f88529839a75f3d093f45712b8a6722bb57997a125c0cdbb955f",
+  "completed_source_experiment_ids": [],
+  "dataset": "musicbrainz",
+  "duplicate_count": 0,
+  "edge_features": [
+    "bridges",
+    "betweenness",
+    "complete_ratio"
+  ],
+  "elapsed_seconds": 87.96824598312378,
+  "execution_dependencies": [
+    "dataset_verified"
+  ],
+  "execution_environment": {
+    "GRAPHCR_COSINE_BLOCK_ROWS": "4096",
+    "GRAPHCR_INNER_JOBS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "execution_finished_utc": 1796595824.3951862,
+  "execution_hardware": {
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13500HX",
+    "hostname": "Senpai",
+    "logical_cpu_count": 20,
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.11 (main, May  7 2023, 18:05:05) [MSC v.1929 64 bit (AMD64)]"
+  },
+  "execution_implementation_hash": "6a8dad8ba50dba3a3a00f3b1ba6319e16cd52df2f579e654a770df52a28886ef",
+  "execution_started_utc": 1796595736.4269402,
+  "execution_status": "completed",
+  "expected_output_artifacts": [
+    "results/raw/e07.jsonl"
+  ],
+  "experiment_id": "cfg-03d34ae1b1b8f885",
+  "f1": 0.6411594638230766,
+  "feature_combination": "f01",
+  "feature_ids": null,
+  "fn": 7712,
+  "fp": 1845,
+  "graph_features": [
+    "pagerank",
+    "closeness",
+    "betweenness",
+    "cluster_coefficient"
+  ],
+  "implementation_dataset_label": "DS2-MusicBrainz",
+  "implementation_hash": "b5bed73d9b4e3719e20f3099b8946fc4c34f22592b279ba1d8ac13a9079881aa",
+  "initial_training_size": 20,
+  "input_graph": "data/graphs/DS2-MusicBrainz/threshold_0.35",
+  "input_graph_checksum": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+  "iteration_budget": 20,
+  "labeling_budget": 1000,
+  "noise_ratio": 0.5,
+  "oracle": "perfect",
+  "oracle_type": "perfect",
+  "paper_targets": [
+    {
+      "group": "E07",
+      "paper_section": "5.6 / Figure 9"
+    }
+  ],
+  "precision": 0.8223056919965328,
+  "recall": 0.5254153846153846,
+  "repetition": 3,
+  "runtime_profile_required": false,
+  "runtime_seconds": 84.10515079996549,
+  "seed": 59,
+  "selection_strategy": "bootstrap",
+  "source_commit": "68c0df6c774b2ff08edc9ae2491301deb00cc583",
+  "source_experiment_ids": [
+    "e07-musicbrainz-0p35-f01-bootstrap-1000-0p5-graphcr-59"
+  ],
+  "status": "pending",
+  "threshold": 0.35,
+  "tp": 8538
+}

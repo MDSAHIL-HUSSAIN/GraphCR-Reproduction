@@ -1,0 +1,18 @@
+{
+  "counterfactual_cache_hits": 252,
+  "counterfactual_computations": 3708,
+  "counterfactual_seconds": 39.902791505999176,
+  "feature_cache_reused": true,
+  "feature_seconds": 1.3400320040000224,
+  "labels": 2000,
+  "model_search_fallback": false,
+  "seed_fallback": false,
+  "stage_seconds": {
+    "active_learning": 141.48621626299996,
+    "classifier_training": 105.54180377099988,
+    "cluster_resolution_and_predictions": 5.868737828993744,
+    "feature_generation": 0.00019005000012839446
+  },
+  "training_rows": 2000,
+  "wall_seconds": 255.26775959099996
+}

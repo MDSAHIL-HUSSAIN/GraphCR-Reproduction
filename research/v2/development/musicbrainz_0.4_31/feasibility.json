@@ -1,0 +1,120 @@
+{
+  "baseline": {
+    "graphcr": {
+      "f1": 0.8490030462475768,
+      "fn": 3987,
+      "fp": 375,
+      "precision": 0.9703275834783984,
+      "recall": 0.7546461538461539,
+      "tp": 12263
+    },
+    "v1": {
+      "f1": 0.8571725140128711,
+      "fn": 3863,
+      "fp": 265,
+      "precision": 0.9790546949098957,
+      "recall": 0.7622769230769231,
+      "tp": 12387
+    }
+  },
+  "cache": {
+    "cache_seconds": 16.96734860003926,
+    "candidate_channel_counts": {
+      "1": 223998,
+      "4": 107,
+      "5": 184
+    },
+    "candidate_title_cosine": 0.07238864153623581,
+    "candidates": 224289,
+    "evidence_seconds": 15.916512900032103,
+    "evidence_sha256": "37e5c203ea081fa844a6d2643e7fc7bc7cce3deefba0f4a75fb36658db851aea",
+    "fragment_candidates": 114255,
+    "identity": {
+      "config": {
+        "max_atomic_pairs": 16384,
+        "max_group_added_pairs": 100000,
+        "max_identifier_block": 64,
+        "max_ngram_df": 512,
+        "max_verified_pairs": 3000000,
+        "min_candidate_pair_precision": 0.5,
+        "min_feasible_mean_gain_pp": 0.5,
+        "min_label_class": 10,
+        "min_ledger_cv_ap_lift": 0.05,
+        "seed": 31,
+        "tau": 0.5,
+        "top_k": 16,
+        "verifier_c": 1.0
+      },
+      "frozen_artifact": "99045bc9a2ec76d353381c55330e13082a7947263794021236d93ac51f3bbf5f",
+      "graph": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+      "implementation": "e9a075d9a631a014c2d951fde6f927b35ce044e9d6b480ce59154e7be8de0fe5",
+      "job": "bde0daabc67d5cd19eb69631404fc8147740f6e84faa2989edb46e8be272b388"
+    },
+    "ledger_sha256": "7a27eacf37178c44c830301566ce550c59f4bb6a6f6f9288d8f21f237143030d",
+    "pairs": 383697,
+    "peak_ram_bytes": 394309632,
+    "retained_ledger_title_cosine": 0.5049136877059937,
+    "skipped_fragment_candidates": {},
+    "verified_fragment_pairs": 114255,
+    "verifier": {
+      "cv_ap": 0.9988389250246463,
+      "cv_ap_lift": 0.4678389250246463,
+      "cv_brier": 0.012188968848232196,
+      "groups": 701,
+      "labels": 2000,
+      "positive": 1062
+    },
+    "verifier_software": {
+      "numpy": "1.26.4",
+      "scikit-learn": "1.3.2",
+      "scipy": "1.11.4"
+    },
+    "zero_additional_oracle_queries": true
+  },
+  "cross_scope_f1_ceiling": 0.9879894601384889,
+  "dataset": "musicbrainz",
+  "eligible_fragment_tp": 3389,
+  "eligible_implied_pairs": 3898,
+  "eligible_pool_pair_precision": 0.8694202154951257,
+  "empirical_precision_validates_target_distribution": false,
+  "id": "musicbrainz_0.4_31",
+  "identity": {
+    "config": {
+      "max_atomic_pairs": 16384,
+      "max_group_added_pairs": 100000,
+      "max_identifier_block": 64,
+      "max_ngram_df": 512,
+      "max_verified_pairs": 3000000,
+      "min_candidate_pair_precision": 0.5,
+      "min_feasible_mean_gain_pp": 0.5,
+      "min_label_class": 10,
+      "min_ledger_cv_ap_lift": 0.05,
+      "seed": 31,
+      "tau": 0.5,
+      "top_k": 16,
+      "verifier_c": 1.0
+    },
+    "frozen_artifact": "99045bc9a2ec76d353381c55330e13082a7947263794021236d93ac51f3bbf5f",
+    "graph": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+    "implementation": "e9a075d9a631a014c2d951fde6f927b35ce044e9d6b480ce59154e7be8de0fe5",
+    "job": "bde0daabc67d5cd19eb69631404fc8147740f6e84faa2989edb46e8be272b388"
+  },
+  "missed_by_scope": {
+    "discarded_scope": 1,
+    "disconnected_raw": 3735,
+    "inside_filtered": 127
+  },
+  "outside": 3736,
+  "peak_ram_bytes": 394309632,
+  "retrieval_recall": 0.9646680942184154,
+  "retrieved_by_scope": {
+    "discarded_scope": 1,
+    "disconnected_raw": 3603
+  },
+  "retrieved_tp": 3604,
+  "seconds": 18.285982800181955,
+  "threshold": 0.4,
+  "true_pairs_excluded_at_gate": 227,
+  "verified_fragment_tp": 3616,
+  "verified_gate_f1_ceiling": 0.977114366232077
+}

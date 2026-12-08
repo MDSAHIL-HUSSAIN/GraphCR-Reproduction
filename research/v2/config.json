@@ -1,0 +1,15 @@
+{
+  "seed": 31,
+  "top_k": 16,
+  "max_ngram_df": 512,
+  "max_identifier_block": 64,
+  "max_atomic_pairs": 16384,
+  "max_verified_pairs": 3000000,
+  "tau": 0.5,
+  "verifier_c": 1.0,
+  "min_label_class": 10,
+  "min_feasible_mean_gain_pp": 0.5,
+  "min_ledger_cv_ap_lift": 0.05,
+  "min_candidate_pair_precision": 0.5,
+  "max_group_added_pairs": 100000
+}

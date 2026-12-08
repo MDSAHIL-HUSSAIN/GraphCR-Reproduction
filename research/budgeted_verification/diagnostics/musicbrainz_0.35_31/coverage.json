@@ -1,0 +1,11 @@
+{
+  "candidate_connected_additional_true_pair_ceiling": 5,
+  "candidate_fragment_pairs": 671,
+  "direct_candidate_true_pair_mass": 5,
+  "id": "musicbrainz_0.35_31",
+  "identity": "c239d5c3a599e7cb1d688f7368cef4571098b34bc9697a9173af9990a3c5934c",
+  "missed_across_filtered_within_raw": 32,
+  "missed_across_raw": 2894,
+  "missed_within_filtered": 396,
+  "raw_component_recall_ceiling": 0.8219076923076923
+}
