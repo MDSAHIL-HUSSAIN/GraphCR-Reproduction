@@ -1,0 +1,75 @@
+{
+  "cora": {
+    "dataset": "cora",
+    "distinct_eligible_feature_rows": 484,
+    "edges": 13893,
+    "frozen_unique_label_cap": 484,
+    "gold_entities": 182,
+    "gold_entities_of_size_three_or_more": 96,
+    "graph_builder_sha256": "99ec6ed85385b526d41a4fbbafde29068ccfeaf2242e409f6bd8aae55ad9b9a2",
+    "graph_files": {
+      "edges.json": "637c180b0526fb6ae867ea52c0e2a4dbbc1d5dfd06d7379ba8a79809d0f6ae39",
+      "vertices.json": "49268968270c85579702c6eba9de6cd917ea68b9383c5cde92ba62779e6c99d5"
+    },
+    "maximum_gold_entity_size": 238,
+    "maximum_raw_component_size": 232,
+    "protocol_sha256": "1011937d4b46f4efea657a0baa0f3b891e532d5dcc8c3d1bcebd88a7279a92f7",
+    "raw_component_ceiling": {
+      "accessible_gold_pairs": 56946,
+      "recall_ceiling": 0.8818173371736505,
+      "total_gold_pairs": 64578
+    },
+    "raw_components": 112,
+    "raw_inputs": {
+      "CORA.xml": {
+        "sha256": "03b24471e06b0554e13f988930a2fc56a0812d86ce2b2893d96c22b523d42673",
+        "url": "https://raw.githubusercontent.com/cleanzr/cora/70e32d5d2e947407015de334a99bfaf35138d3ed/data-raw/CORA.xml"
+      },
+      "cora_gold.csv": {
+        "sha256": "63249869aea130946d0016db5170c7bb3e3c213c20397f917e4c7088f09f9881",
+        "url": "https://raw.githubusercontent.com/cleanzr/cora/70e32d5d2e947407015de334a99bfaf35138d3ed/data-raw/cora_gold.csv"
+      }
+    },
+    "records": 1879,
+    "reference_sha256": "caf98c71bf7d2dd2e87f86cfd569ecb38eab3c2d87ec49b039d5b398f7467d08",
+    "sources": {
+      "cora": 1879
+    }
+  },
+  "settlements": {
+    "dataset": "settlements",
+    "distinct_eligible_feature_rows": 4093,
+    "edges": 6194,
+    "frozen_unique_label_cap": 2000,
+    "gold_entities": 819,
+    "gold_entities_of_size_three_or_more": 742,
+    "graph_builder_sha256": "99ec6ed85385b526d41a4fbbafde29068ccfeaf2242e409f6bd8aae55ad9b9a2",
+    "graph_files": {
+      "edges.json": "179b84606cf3b31e5bd75c52315971dfd3357f0efa2dd0b8c9c154cc0b131695",
+      "vertices.json": "b2f9b3396b3c9d669584f74f3f2d76d0adea1f45733afb24e752f973aa63a22a"
+    },
+    "maximum_gold_entity_size": 4,
+    "maximum_raw_component_size": 999,
+    "protocol_sha256": "1011937d4b46f4efea657a0baa0f3b891e532d5dcc8c3d1bcebd88a7279a92f7",
+    "raw_component_ceiling": {
+      "accessible_gold_pairs": 4335,
+      "recall_ceiling": 0.987246640856297,
+      "total_gold_pairs": 4391
+    },
+    "raw_components": 488,
+    "raw_inputs": {
+      "geographicalSettelments.zip": {
+        "sha256": "76a5b8d261607f6c77a9cd79eaf4b0bb60e8b4ebfad3802b4bd01a02d97cc02e",
+        "url": "https://dbs.uni-leipzig.de/files/datasets/geographicalSettelments.zip"
+      }
+    },
+    "records": 3054,
+    "reference_sha256": "9789558d8439f15e6604f4ca67c7714b56eafacc55fd5aee346e17b8b32d8270",
+    "sources": {
+      "http://data.nytimes.com/": 755,
+      "http://dbpedia.org/": 774,
+      "http://rdf.freebase.com/": 776,
+      "http://sws.geonames.org/": 749
+    }
+  }
+}

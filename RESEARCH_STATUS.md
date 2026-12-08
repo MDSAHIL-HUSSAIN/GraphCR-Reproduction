@@ -7,3 +7,7 @@ The [research index](RESEARCH_INDEX.md) records historical investigations, inclu
 ## V1 ablation results
 
 The [component ablation report](research/reports/V1_COMPLETE_ABLATION_STUDY.md) covers 39 exact frozen graph-and-seed replays with 156 new and independently scored partitions. The proposal-generation control showed the largest measured loss. See the report for paired precision, recall, individual regressions, and the archived seed-31 limitation.
+
+## Remaining frozen V1 validation
+
+The cached sensitivity campaign and the independent benchmark campaign have separate frozen manifests and result branches. See [execution, progress and artifact retrieval](RESEARCH_HANDOFF.md). The original ablation study is reused.

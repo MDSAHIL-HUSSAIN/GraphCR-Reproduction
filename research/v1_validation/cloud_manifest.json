@@ -1,0 +1,213 @@
+{
+  "additional_original_benchmark_training_runs": 0,
+  "benchmark_training_runs": 8,
+  "blocked_exact_seed31": {
+    "ablation": 52,
+    "reason": "Frozen seed-31 region inputs and Random Forest edge probabilities were not archived. A replacement refit is not a matched downstream ablation.",
+    "sensitivity": 208
+  },
+  "frozen_v1_archive_sha256": "ec5362666d1468a5712c06bc33d76228273ea3850278b7e9c00cbc8bf6661505",
+  "jobs": [
+    {
+      "args": [
+        "research/v1_validation/benchmark/run.py",
+        "--dataset",
+        "settlements",
+        "--seed",
+        "31",
+        "--out",
+        "{output}"
+      ],
+      "estimated_seconds": 180,
+      "exclusive": false,
+      "group": "benchmark:settlements",
+      "id": "benchmark-settlements-31",
+      "inputs": {
+        "edges.json": "179b84606cf3b31e5bd75c52315971dfd3357f0efa2dd0b8c9c154cc0b131695",
+        "vertices.json": "b2f9b3396b3c9d669584f74f3f2d76d0adea1f45733afb24e752f973aa63a22a"
+      },
+      "output_kind": "directory",
+      "peak_gib": 2.0,
+      "stream": "benchmark"
+    },
+    {
+      "args": [
+        "research/v1_validation/benchmark/run.py",
+        "--dataset",
+        "settlements",
+        "--seed",
+        "41",
+        "--out",
+        "{output}"
+      ],
+      "estimated_seconds": 180,
+      "exclusive": false,
+      "group": "benchmark:settlements",
+      "id": "benchmark-settlements-41",
+      "inputs": {
+        "edges.json": "179b84606cf3b31e5bd75c52315971dfd3357f0efa2dd0b8c9c154cc0b131695",
+        "vertices.json": "b2f9b3396b3c9d669584f74f3f2d76d0adea1f45733afb24e752f973aa63a22a"
+      },
+      "output_kind": "directory",
+      "peak_gib": 2.0,
+      "stream": "benchmark"
+    },
+    {
+      "args": [
+        "research/v1_validation/benchmark/run.py",
+        "--dataset",
+        "settlements",
+        "--seed",
+        "59",
+        "--out",
+        "{output}"
+      ],
+      "estimated_seconds": 180,
+      "exclusive": false,
+      "group": "benchmark:settlements",
+      "id": "benchmark-settlements-59",
+      "inputs": {
+        "edges.json": "179b84606cf3b31e5bd75c52315971dfd3357f0efa2dd0b8c9c154cc0b131695",
+        "vertices.json": "b2f9b3396b3c9d669584f74f3f2d76d0adea1f45733afb24e752f973aa63a22a"
+      },
+      "output_kind": "directory",
+      "peak_gib": 2.0,
+      "stream": "benchmark"
+    },
+    {
+      "args": [
+        "research/v1_validation/benchmark/run.py",
+        "--dataset",
+        "settlements",
+        "--seed",
+        "71",
+        "--out",
+        "{output}"
+      ],
+      "estimated_seconds": 180,
+      "exclusive": false,
+      "group": "benchmark:settlements",
+      "id": "benchmark-settlements-71",
+      "inputs": {
+        "edges.json": "179b84606cf3b31e5bd75c52315971dfd3357f0efa2dd0b8c9c154cc0b131695",
+        "vertices.json": "b2f9b3396b3c9d669584f74f3f2d76d0adea1f45733afb24e752f973aa63a22a"
+      },
+      "output_kind": "directory",
+      "peak_gib": 2.0,
+      "stream": "benchmark"
+    },
+    {
+      "args": [
+        "research/v1_validation/benchmark/run.py",
+        "--dataset",
+        "cora",
+        "--seed",
+        "31",
+        "--out",
+        "{output}"
+      ],
+      "estimated_seconds": 180,
+      "exclusive": false,
+      "group": "benchmark:cora",
+      "id": "benchmark-cora-31",
+      "inputs": {
+        "edges.json": "637c180b0526fb6ae867ea52c0e2a4dbbc1d5dfd06d7379ba8a79809d0f6ae39",
+        "vertices.json": "49268968270c85579702c6eba9de6cd917ea68b9383c5cde92ba62779e6c99d5"
+      },
+      "output_kind": "directory",
+      "peak_gib": 2.0,
+      "stream": "benchmark"
+    },
+    {
+      "args": [
+        "research/v1_validation/benchmark/run.py",
+        "--dataset",
+        "cora",
+        "--seed",
+        "41",
+        "--out",
+        "{output}"
+      ],
+      "estimated_seconds": 180,
+      "exclusive": false,
+      "group": "benchmark:cora",
+      "id": "benchmark-cora-41",
+      "inputs": {
+        "edges.json": "637c180b0526fb6ae867ea52c0e2a4dbbc1d5dfd06d7379ba8a79809d0f6ae39",
+        "vertices.json": "49268968270c85579702c6eba9de6cd917ea68b9383c5cde92ba62779e6c99d5"
+      },
+      "output_kind": "directory",
+      "peak_gib": 2.0,
+      "stream": "benchmark"
+    },
+    {
+      "args": [
+        "research/v1_validation/benchmark/run.py",
+        "--dataset",
+        "cora",
+        "--seed",
+        "59",
+        "--out",
+        "{output}"
+      ],
+      "estimated_seconds": 180,
+      "exclusive": false,
+      "group": "benchmark:cora",
+      "id": "benchmark-cora-59",
+      "inputs": {
+        "edges.json": "637c180b0526fb6ae867ea52c0e2a4dbbc1d5dfd06d7379ba8a79809d0f6ae39",
+        "vertices.json": "49268968270c85579702c6eba9de6cd917ea68b9383c5cde92ba62779e6c99d5"
+      },
+      "output_kind": "directory",
+      "peak_gib": 2.0,
+      "stream": "benchmark"
+    },
+    {
+      "args": [
+        "research/v1_validation/benchmark/run.py",
+        "--dataset",
+        "cora",
+        "--seed",
+        "71",
+        "--out",
+        "{output}"
+      ],
+      "estimated_seconds": 180,
+      "exclusive": false,
+      "group": "benchmark:cora",
+      "id": "benchmark-cora-71",
+      "inputs": {
+        "edges.json": "637c180b0526fb6ae867ea52c0e2a4dbbc1d5dfd06d7379ba8a79809d0f6ae39",
+        "vertices.json": "49268968270c85579702c6eba9de6cd917ea68b9383c5cde92ba62779e6c99d5"
+      },
+      "output_kind": "directory",
+      "peak_gib": 2.0,
+      "stream": "benchmark"
+    }
+  ],
+  "original_graphs": {
+    "data/graphs/DS-C0/DS-C0/SW_0.3": "627358d028a4d207124de83054870f0a83d0a996ce9c1674bf5a15dd5f84243d",
+    "data/graphs/DS-C0/DS-C0/SW_0.5": "fd9a3b883f097e900a9307cbed8ddb0eb7302619ca683f8b8427d63756e4ae19",
+    "data/graphs/DS-C0/DS-C0/SW_0.7": "244e93e7b02d7cab3f43b7342a9c15a6540cba7af53edebf081352baf5ae666b",
+    "data/graphs/DS-C100/DS-C100/SW_0.3": "a133290d87ff6678b491fa3bc08d8701f177c2c365230bf31ca37dca9f68259f",
+    "data/graphs/DS-C100/DS-C100/SW_0.5": "eb9bf99fade91c2561e9a9cae038d07dc624986ca9f38b6a5c79e031ddbbd2b9",
+    "data/graphs/DS-C100/DS-C100/SW_0.7": "78e5773910634c008fedfd9fbf1aece64420a6f482dbbcc24baf06874ac17501",
+    "data/graphs/DS-C50/DS-C50/SW_0.3": "2bbd25982bb69cc3a10324026718bedfdd1d16d64759df7cb4da1195f335b5fb",
+    "data/graphs/DS-C50/DS-C50/SW_0.5": "97985ae92fb1560aa7cefb916910307222be444232ae00da1e3bc6e23dc0c37d",
+    "data/graphs/DS-C50/DS-C50/SW_0.7": "2700de65637c4fd4aa0ea9cad386fb88c0460cb4b2d9d63b92954fae81f48c6c",
+    "data/graphs/DS-WDC/threshold_-1": "cabdd8a493cd10b98c30ebfca6bdf2041c1432a2195e8463176cb7df7b1c5b07",
+    "data/graphs/DS2-MusicBrainz/threshold_0.35": "e94759d7231b01bfbff2faaa9528bba438449ed39291e795ec4ec339952d78f0",
+    "data/graphs/DS2-MusicBrainz/threshold_0.40": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+    "data/graphs/DS2-MusicBrainz/threshold_0.45": "462d5e267123a396b0d0484375469aa1a67ca95e5ac72630a5793b82f5c787fd"
+  },
+  "planned_new_partition_evaluations": {
+    "ablation": 156,
+    "benchmark": 24,
+    "sensitivity": 156
+  },
+  "reused_cached_controls": {
+    "A0": 52,
+    "A1": 52,
+    "A2": 52
+  }
+}

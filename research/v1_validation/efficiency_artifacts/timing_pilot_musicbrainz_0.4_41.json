@@ -1,0 +1,60 @@
+{
+  "cpu_platform": "Windows-10-10.0.26300-SP0",
+  "graph_id": "musicbrainz_0.4_41",
+  "input_provenance": {
+    "checkpoint_sha256": "fbf8527bbe3d5211dc28255dea332ab516b9fccae08baf0bed38247f73945d23",
+    "frozen_banks_sha256": "57c6049d86af46a66baa241c36365cc5dce09366599d356ddbfb52e338042289",
+    "kind": "exact_frozen_confirmation_checkpoint",
+    "observed_input_sha256": "f062f541ee66b669cec898a3b91ef3b69f2eab6c9fea53fda8efc8313bc80d01",
+    "oracle_sha256": "ae5b9c5fc68d19782ed9269fe12fc2e3d36b9fbc11e864edbf3c4d3be63c4966",
+    "region_sha256": "1a907621c6fa0733518341459bebe861ee27149bd5574f52130769f6c241ecd5"
+  },
+  "process_peak_rss_bytes": 135663616,
+  "python": "3.10.11 (main, May  7 2023, 18:05:05) [MSC v.1929 64 bit (AMD64)]",
+  "recorded": {
+    "incumbent_materialization": [
+      {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.007127300137653947
+      },
+      {
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.008374599972739816
+      },
+      {
+        "cpu_seconds": 0.015625,
+        "wall_seconds": 0.00709840003401041
+      }
+    ],
+    "robust": [
+      {
+        "cpu_seconds": 1.21875,
+        "wall_seconds": 1.255662500159815
+      },
+      {
+        "cpu_seconds": 1.234375,
+        "wall_seconds": 1.2551432000473142
+      },
+      {
+        "cpu_seconds": 1.25,
+        "wall_seconds": 1.2671954999677837
+      }
+    ],
+    "single_model": [
+      {
+        "cpu_seconds": 1.234375,
+        "wall_seconds": 1.2507327999919653
+      },
+      {
+        "cpu_seconds": 1.25,
+        "wall_seconds": 1.2467902000062168
+      },
+      {
+        "cpu_seconds": 1.25,
+        "wall_seconds": 1.2520477001089603
+      }
+    ]
+  },
+  "repetitions": 3,
+  "scope": "Single-worker downstream replay on preloaded inputs. Incumbent materialization is not end-to-end GraphCR."
+}

@@ -1,0 +1,30 @@
+# Frozen GraphCR V1 computational complexity
+
+The [frozen implementation](../partition_refinement.py) performs repair on the connected components supplied by the GraphCR incumbent adapter. It estimates alternative partitions from observed edge scores and already purchased labels. It creates no dense matrix of all record pairs.
+
+## Notation
+
+Let \(N\) be the total records, \(E\) the number of observed non-self edges, and \(r\) the number of disjoint regions. For region \(i\), let \(n_i\) be its records, \(e_i\) its edges, \(q_i\) its oracle-labeled edges, \(b_i\) its must-link blocks, and \(a_i\) the number of nonzero unordered adjacencies between blocks. Let \(K_i\) be the distinct expanded bank size after connectivity repair and deduplication. Let \(m\) be the number of evidence models, \(D\) the number of simulated draws **per model**, \(R\) the restarts per model, \(s\) the maximum global coordinate sweeps and \(h=8\) the local passes per start. Let \(\mathcal J\) be the regions sent into the coordinate sweeps. \(B_b\) is Bell's number, the number of partitions of \(b\) unconstrained blocks.
+
+## Stages
+
+| Stage | Expected time in Python's hash-table cost model | Additional storage |
+|---|---|---|
+| Materials from GraphCR | At least \(O(N+E)\) to collect probabilities, bought labels and regions. Forest prediction depends on tree count and depth. GraphCR filtering, features, learning and incumbent repair are upstream costs. | \(O(N+E+\sum_iq_i)\) for the supplied regional records, scores and labels. Source GraphCR structures and forest storage are separate. |
+| Must-link closure and cannot-link adjacency | Two ledger passes and a record-to-block map. A conservative bound for path compression with arbitrary root linking is \(O((n_i+q_i)b'_i)\) with maximum raw parent-tree depth \(b'_i\le n_i\). A union-by-rank bound does not apply to this implementation. | \(O(n_i+q_i)\) |
+| Edge signing and graph construction | \(O(m(e_i+q_i)+n_i)\). Degree tempering, query lookup, clipping and log-odds shifts use only observed edges. | \(O(m e_i+n_i+q_i)\) |
+| Exact candidate generation | Exponential in \(b_i\), bounded by \(O(b_i^2 B_{b_i})\) for recursive states, set checks and tuple copies. Constraints can prune the tree. At the frozen cutoff \(b_i\le5\), there are at most 52 raw alternatives. | \(O(b_i B_{b_i})\) for materialized block candidates plus recursion/bookkeeping. |
+| Sparse candidate generation | \(O(mR[b_i+e_i+h(b_i+a_i\log(b_i+1)+C_i)])\), with \(C_i\) the maximum summed cannot-link set-disjointness check cost in a pass. A conservative bound is \(C_i=O(b_i^2)\) because candidate groups are disjoint. Each restart uses two starts and stops early if no moves occur. | \(O(a_i+b_i+q_i+K_i n_i)\), in addition to signed edges. |
+| Connectivity, deduplication, model weights | For \(G_i\) raw candidates, \(O(G_i(b_i+e_i+q_i+n_i)+K_i n_i\log(K_i+1)+mK_i(e_i+n_i))\). Connectivity traverses observed adjacency; scoring scans signed edges per candidate and computes a cluster-size penalty. Bound \(G_i\le B_{b_i}\) under exact search, otherwise \(G_i\le 2+2mR\). | \(O(b_i+e_i+q_i+G_i b_i+K_i n_i+mK_i)\) |
+| Posterior draws and initial global counts | \(O(m(K_i + D\log(K_i+1)+D)+K_i n_i)\) where weighted choice forms a cumulative distribution and searches it. Cluster-size and intersection counts use hash tables over one record-label vector, not all pairs. | \(O(mD+mK_i+K_i n_i)\) working state per region. |
+| Dispute screening | A bank-membership and model-confidence check, \(O(K_i n_i+m)\), followed when needed by a pass over local oracle labels and observed edge scores, \(O(e_i+q_i)\). All non-singleton regions contribute their posterior draws before screening. | \(O(1)\) extra for the screen itself. |
+| Global F1 objective and acceptance | \(O(s[|\mathcal J|\log(|\mathcal J|+1)+\sum_{i\in\mathcal J}(K_i^2 n_i+K_i mD)])\). Scoring each candidate needs counts against all \(K_i\) latent partitions and then vectorized matched before/after F1 across \(mD\) draws. The robust reduction takes the minimum **of model-wise means**. The single-model arm takes the middle mean but currently repeats nearly all the same work. | \(O(mD+K_i n_i)\) temporary scoring state. Retained active banks and draw indices collectively cost \(O(\sum_{i\in\mathcal J}(K_i n_i+mD))\). |
+| Final partition | \(O(N+r)\) to group and materialize decisions across disjoint regions. | \(O(N+r)\) |
+
+The pairwise objective measures \(TP/(P+T)\) up to the factor of two, where \(P\) is the predicted pair count and \(T\) the sampled true-pair count. V1 obtains \(TP\) with \(\sum_{jk}\binom{n_{jk}}2\) from the candidate-by-truth contingency table. The quadratic term in the sweep bound is therefore in the **number of candidate partitions**, not in the number of record pairs. In particular, absent edges are not given a dense probability table.
+
+## Bounds and interpretation
+
+The exact subroutine is combinatorial if its cutoff is allowed to grow. At frozen settings \((m,R,s,D)=(3,3,2,96)\), the heuristic attempts at most 20 raw alternatives per region and exact enumeration at most 52. The accepted candidate comparison permits the original incumbent in addition to the bank, and each sweep can terminate early if no edits occur. These fixed controls bound the number of candidate alternatives and draws, but cannot-link set checks can still become expensive in large regions. Dense inputs can have \(E=\Theta(N^2)\); memory retains region input and the eligible banks until sweeps finish. There is no universal bound based on the average component size.
+
+The potentially expensive terms are edge rescoring during bank construction, repeated signed block optimization, and comparisons among alternative partitions across eligible regions. Runtime also depends on how many regions survive screening and how their observed edges, oracle constraints and bank sizes are distributed. [Historical runtime results](V1_RUNTIME_MEMORY_SCALABILITY.md) document those relationships separately from worst-case bounds.

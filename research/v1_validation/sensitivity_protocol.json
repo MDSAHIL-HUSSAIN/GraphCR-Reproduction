@@ -1,0 +1,26 @@
+{
+  "protocol_id": "frozen-v1-one-factor-sensitivity-v1",
+  "reference_config_sha256": "e6f9ae58fb2bddc8faf14017aff1c76e3f3ea9b72577e0b6aeecbe148923ce66",
+  "reference_seeds": [31, 41, 59, 71],
+  "design": "One parameter or one common perturbation of an existing evidence-model field at a time; no oracle calls and no re-fitting of the GraphCR classifier.",
+  "development_seed": 31,
+  "paired_diagnostics_seeds": [41, 59, 71],
+  "expected_development_trials": 208,
+  "expected_repeat_trials": 156,
+  "family_selection": {
+    "count": 2,
+    "ranking": "Rank by descending maximum over the two levels of mean absolute paired F1 drift over the 13 development configurations. Resolve ties by family name.",
+    "fallback_if_exact_development_unavailable": ["exact_limit", "model_strength"],
+    "fallback_reason": "Prespecified stress tests for the exact-to-sparse search boundary and evidence concentration. The fallback does not identify the most influential development parameters."
+  },
+  "families": [
+    {"id": "draws", "target": "draws", "operator": "replace", "levels": [48, 144], "rationale": "Half and one-and-a-half times the frozen sample budget. The joint random stream can change across regions."},
+    {"id": "exact_limit", "target": "exact_limit", "operator": "replace", "levels": [4, 6], "rationale": "Move the integer cutoff one block in either direction. Exact enumeration at six blocks permits up to 203 raw partitions."},
+    {"id": "restarts", "target": "restarts", "operator": "replace", "levels": [2, 4], "rationale": "One fewer or additional restart per evidence model, with integer counts."},
+    {"id": "sweeps", "target": "sweeps", "operator": "replace", "levels": [1, 3], "rationale": "One fewer or additional global coordinate sweep while preserving early exit."},
+    {"id": "minimum_gain", "target": "minimum_gain", "operator": "replace", "levels": [0.0, 0.0001], "rationale": "Isolate the numerical cutoff and contrast with a positive minimum of 0.01 percentage points of paired objective gain."},
+    {"id": "model_center", "target": "center", "operator": "add_to_model", "levels": [-0.02, 0.02], "rationale": "Shift all centers by two probability points while preserving their spacing and order. The same centers also drive dispute detection."},
+    {"id": "model_strength", "target": "strength", "operator": "scale_model", "levels": [0.75, 1.25], "rationale": "Vary all evidence strengths by 25% while preserving the assumed spread in relative evidence strength."},
+    {"id": "model_size_penalty", "target": "size_penalty", "operator": "scale_model", "levels": [0.75, 1.25], "rationale": "Vary all size penalties by 25% while preserving their relative settings."}
+  ]
+}
